@@ -67,7 +67,9 @@ canonical cover	正则覆盖	与 F 等价、且右边单一且无冗余属性的
 cardinality estimation	基数估计	估计中间结果元组数的方法	16
 Cartesian product	笛卡尔积	×，元组拼接	2
 cascade	级联	把删除或更新传播到引用元组	4
+cascadeless schedule	无级联调度	事务只读取已提交数据，避免级联回滚	17
 cascading revocation	级联收回	收回权限时连带收回经其转授的权限	4
+cascading rollback	级联回滚	一个事务回滚导致依赖它的事务也必须回滚	17
 cascading stylesheet	层叠样式表	控制网页呈现样式的规则集，即 CSS	9
 catalog	目录	命名层次的最上层，可包含模式	4
 centroid	质心	各维坐标取簇内所有点平均值的点	11
@@ -92,6 +94,7 @@ commit	提交	使事务的更新在数据库中永久化	4
 common gateway interface	公共网关接口	早期让 Web 服务器调用外部程序的接口，即 CGI	9
 compaction	合并	把多层、多棵树归并为一棵的过程；本章称 merge。	24
 compatible relation	相容关系	属性数目相同且对应属性类型相同的关系	2
+compensating transaction	补偿事务	撤销已发生的外部动作的事务	17
 completeness constraint	完备性约束	规定高层实体是否必须属于某个低层实体集	6
 complex event processing	复杂事件处理	在事件流上匹配模式并触发动作的技术	10
 composite attribute	复合属性	可再分为若干子属性的属性	6
@@ -101,6 +104,9 @@ compression	压缩	缩减数据体积以节省空间与 I/O	13
 conceptual design	概念设计	用高层模型（如 E-R 模型）刻画企业数据	6
 concurrency-control manager	并发控制管理器	控制并发事务的相互作用	1
 confidence	置信度	前件为真时后件为真的比例	11
+conflict	冲突	两个操作访问同一数据项且至少一个是写	17
+conflict equivalent	冲突等价	可由交换非冲突操作互相转换的两个调度	17
+conflict serializable	冲突可串行化	可由交换非冲突操作得到串行调度的调度	17
 connection pool	连接池	复用数据库连接的缓冲池，避免频繁建立连接	9
 connection pool manager	连接池管理器	统一分配与回收数据库连接的组件	9
 consistency	一致性	事务保持数据库约束	1
@@ -132,6 +138,7 @@ data cube	数据立方体	多维数据按各维子集分组汇总的结果	11
 data definition language (DDL)	数据定义语言	定义、删除和修改关系模式的命令集合。	3
 data dictionary	数据字典	存放元数据的系统表	1
 data inconsistency	数据不一致	同一数据的多个副本不相符	1
+data item	数据项	事务读写的单位，可以是元组、页或关系	17
 data lake	数据湖	可按多种格式存放数据的仓储，不要求统一模式	11
 data manipulation language (DML)	数据操纵语言	查询、插入、删除和修改元组的命令集合。	3
 data mining	数据挖掘	知识发现与大规模高效实现	1
@@ -163,6 +170,7 @@ deduplication	去重	消除重复记录的另一种说法	11
 deep learning	深度学习	构建并训练多层神经网络的机器学习技术	11
 deferred view maintenance	延迟视图维护	事务提交后再批量更新物化视图	16
 degree	度	关系的度，即属性数目，与元数同义	2
+degree of concurrency	并发度	同时执行的事务数量	17
 deletion entry	删除条目	插入 LSM 树以标记某索引条目被删除的条目。	24
 deletion entry / update entry	删除项 / 更新项	LSM 树中表示删除或更新的特殊索引项	14
 demand-driven evaluation	需求驱动求值	由上层运算按需拉取数据的求值方式	15
@@ -182,6 +190,7 @@ dimension table	维表	供事实表外码引用、描述维取值的表	11
 directed acyclic graph	有向无环图	流处理中描述算子与数据流向的图	10
 directory	目录	其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。	24
 dirty bit	脏位	标记块自上次写回后是否被修改	13
+dirty write	脏写	覆盖了未提交数据的写操作	17
 discretized stream	离散化流	把流按小批次切分后当作 RDD 序列处理	10
 discriminator	分辨符	弱实体集用以区分同一标识实体下各实体的属性	6
 disjoint specialization	不相交特化	一个实体至多属于一个子实体集	6
@@ -309,6 +318,8 @@ interval B+-tree	区间 B+ 树	专为一维区间索引设计、复杂性保证�
 inverted index	倒排索引	从词项映射到包含该词项的文档或位置	8
 IOPS	每秒 I/O 操作数	磁盘每秒能满足的随机块访问次数。	12
 ISA relationship	ISA 联系	表示“是一种”的父类与子类联系	6
+isolation	隔离性	并发事务互不干扰，效果如同串行执行	17
+isolation level	隔离级别	可串行化、可重复读、读已提交、读未提交四级	17
 iterator	迭代器	每次调用返回一个元组、支持流水线的接口	15
 Java Persistence API	Java 持久化 API	Java 中对象持久化的标准接口，即 JPA	9
 Java Server Pages	Java 服务器页面	在 HTML 中嵌入 Java 代码的服务端页面技术，即 JSP	9
@@ -347,6 +358,7 @@ linear probing	线性探测	开地址法中按循环顺序找下一个有空位�
 linear regression	线性回归	拟合线性多项式的回归	11
 local depth	局部深度	其他文献对本章 i<sub>j</sub> 的称法，即桶的共同散列前缀长度。	24
 log disk	日志磁盘	按写发生顺序顺序记录写操作的磁盘	13
+log record	日志记录	记录事务标识、数据项、旧值与新值的日志条目	17
 log-structured merge tree (LSM tree)	日志结构合并树	由内存树 L0 与磁盘树 L1…Lk 组成的写优化索引。	24
 log-structured merge tree，LSM	日志结构合并树		24
 log-structured merge tree，LSM tree	日志结构合并树		14
@@ -421,6 +433,7 @@ object orientation	面向对象	以对象、类与继承组织数据的设计方
 object-based data model	基于对象的数据模型	融合封装、方法与对象标识	1
 object-relational mapping	对象-关系映射	在关系元组与程序对象之间自动转换的技术，即 ORM	9
 object-relational system	对象关系系统	在关系数据库中加入对象特性的系统	8
+observable external write	可观察的外部写	数据库之外的实体能看到的输出	17
 occupancy	占用率	结点中实际存放的项数与其容量的比值	14
 ODBC	ODBC	最初面向 C 语言的开放数据库连接 API	5
 OLAP	联机分析处理	online analytical processing，交互式多维分析	11
@@ -461,6 +474,7 @@ platter	盘片	磁盘中两面均覆有磁性材料的扁平圆形盘片。	12
 point query	点查询	检索搜索键取指定值的记录。	24
 population	总体	关联规则所针对的实例集合	11
 PR quadtree	PR 四叉树	按区域而非按点集划分、用于存储点的四叉树。	24
+precedence graph	优先图	用有向边表示事务间冲突先后关系的图	17
 predictive model	预测模型	由训练数据学得、用于预测新实例的模型	11
 prefetching	预取	提前取入预期将要访问的数据。	12
 prefix compression	前缀压缩	非叶结点只存足以区分子树的关键码前缀	14
@@ -503,8 +517,10 @@ ranking	排名	用 rank、dense_rank、row_number 等为行排序编号	5
 RDD	RDD	弹性分布式数据集的简称	10
 read-ahead	预读	访问某块时提前把同磁道后续块读入内存。	12
 record	记录	文件中逻辑上的一条数据，通常小于一个块	13
+recoverable schedule	可恢复调度	事务只在读取过的数据提交之后才提交	17
 recovery	恢复	崩溃后把数据库恢复到一致状态	13
 recovery manager	恢复管理器	检测故障并恢复数据库	1
+recovery system	恢复系统	负责故障后恢复数据库的部件	17
 recursive view	递归视图	在定义中引用自身的视图	5
 redistribution	重新分配	在结点与兄弟之间搬移项以避免分裂或合并	14
 reduce function	reduce 函数	对同一键的一组值做归约的函数	10
@@ -560,7 +576,9 @@ row-oriented	行式	把元组所有属性存放在一起的布局	13
 row-oriented storage	行式存储	一个元组的所有属性连续存放	11
 run	有序段	外部排序中已排好序的一段数据	15
 salt	盐	加密口令时附加的随机值	9
+savepoint	保存点	事务内可回滚到的中间标记	17
 scalar subquery	标量子查询	只返回单个属性、单个元组的子查询，可出现在任何允许返回值表达式的位置。	3
+schedule	调度	多个事务的操作在时间上的交错顺序	17
 schema	模式	数据库的整体设计；与程序的变量声明类比	1
 schema diagram	模式图	显示关系、属性及主码外码的图形	2
 scrubbing	清洗	空闲时扫描所有扇区，发现不可读扇区即从其余磁盘恢复。	12
@@ -579,6 +597,9 @@ semi-structured data model	半结构化数据模型	同类数据项可有不同�
 semijoin	半连接	只保留左关系中存在匹配元组的连接变体	16
 sentiment analysis	情感分析	判定文本的正面、负面或中性倾向	11
 sequential file	顺序文件	按查找键顺序存放并用指针链接记录的文件	13
+serial schedule	串行调度	一个事务执行完再执行另一个事务的调度	17
+serializable	可串行化	与某个串行调度等价的一类并发调度	17
+serializable snapshot isolation	可串行化快照隔离	在快照隔离之上增加串行化检查	17
 servlet	Servlet	Java 中处理 HTTP 请求的服务端组件	9
 servlet container	Servlet 容器	运行 Servlet、管理其生命周期的服务器组件	9
 session	会话	同一用户多次请求之间保持的状态	9
@@ -617,6 +638,7 @@ specialization	特化	在实体集内按区分特征划分出子实体集	6
 SQL environment	SQL 环境	每个连接对应的默认目录、模式与用户标识	4
 SQL injection	SQL 注入	把恶意 SQL 片段注入应用拼接的语句	9
 SSTable	排序字符串表	不可变的有序磁盘表，即本章写到磁盘的 L0 树；保留英文 SSTable。	24
+stable storage	稳定存储	即使发生故障也不会丢失数据的理想存储	17
 star schema	星形模式	一个事实表加多个维表构成的模式	11
 statement-level trigger	语句级触发器	对每条触发语句执行一次	5
 static hashing	静态散列	桶数在索引创建时固定	14
@@ -658,6 +680,7 @@ time interval	时间区间	由起止时间及其开闭性确定的时段	14
 time slot	时间段	一节课的开始时间、结束时间与星期	6
 tombstone	墓碑标记	标记删除的条目，对应本章的删除条目（deletion entry）。	24
 topic	主题	发布-订阅系统中消息的分类通道	10
+topological sort	拓扑排序	把优先图排成线性次序的算法	17
 toss-immediate	立即丢弃	块用完最后一次即释放其缓冲区空间	13
 total participation	全部参与	实体集中的每个实体都参与该联系集	6
 track	磁道	盘片表面逻辑划分出的同心圆。	12
@@ -688,8 +711,10 @@ valid time	有效时间	事实在现实世界中成立的时间区间	7
 variable-length record	变长记录	含变长字段或重复字段、长度可变的记录	13
 vector processing	向量处理	一条 CPU 指令并行作用于多个数组元素	13
 view	视图	由查询定义的虚关系，其定义由 SQL DDL 中的命令给出。	3
+view equivalence	视图等价	对所有可能的初始状态产生相同结果的调度	17
 view level	视图层	只描述数据库的一部分	1
 view maintenance	视图维护	底层关系变化时更新物化视图的过程	4
+view serializability	视图可串行化	与某个串行调度视图等价的调度	17
 virtual private database (VPD)	虚拟专用数据库	Oracle 提供的行级授权机制	4
 volatile	易失	断电或系统崩溃后内容即丢失的性质，如主存。	12
 weak entity set	弱实体集	没有足够属性构成主码、依赖标识性实体集的实体集	6
@@ -702,4 +727,5 @@ with clause	with 子句	为当前查询定义临时关系的子句，由 SQL:199
 word count	词频统计	统计每个词出现次数的经典 MapReduce 示例	10
 workload	工作负载	系统需要处理的一组查询与更新	16
 write amplification	写放大	插入一个条目所写入的总字节数除以条目大小。	24
+write-ahead log	预写日志	先把修改写入日志再写数据库的协议	17
 XML	XML	可扩展标记语言，用标签描述层次结构	8

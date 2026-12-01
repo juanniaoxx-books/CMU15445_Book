@@ -708,7 +708,38 @@ hide:
 | sort–merge | 排序—归并 | 先分段排序再归并的外部排序 | 15 |
 | workload | 工作负载 | 系统需要处理的一组查询与更新 | 16 |
 
-<h2 id="g-vol-7">第七卷　高级专题</h2>
+<h2 id="g-vol-7">第七卷　事务管理</h2>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| cascadeless schedule | 无级联调度 | 事务只读取已提交数据，避免级联回滚 | 17 |
+| cascading rollback | 级联回滚 | 一个事务回滚导致依赖它的事务也必须回滚 | 17 |
+| compensating transaction | 补偿事务 | 撤销已发生的外部动作的事务 | 17 |
+| conflict | 冲突 | 两个操作访问同一数据项且至少一个是写 | 17 |
+| conflict equivalent | 冲突等价 | 可由交换非冲突操作互相转换的两个调度 | 17 |
+| conflict serializable | 冲突可串行化 | 可由交换非冲突操作得到串行调度的调度 | 17 |
+| data item | 数据项 | 事务读写的单位，可以是元组、页或关系 | 17 |
+| degree of concurrency | 并发度 | 同时执行的事务数量 | 17 |
+| dirty write | 脏写 | 覆盖了未提交数据的写操作 | 17 |
+| isolation | 隔离性 | 并发事务互不干扰，效果如同串行执行 | 17 |
+| isolation level | 隔离级别 | 可串行化、可重复读、读已提交、读未提交四级 | 17 |
+| log record | 日志记录 | 记录事务标识、数据项、旧值与新值的日志条目 | 17 |
+| observable external write | 可观察的外部写 | 数据库之外的实体能看到的输出 | 17 |
+| precedence graph | 优先图 | 用有向边表示事务间冲突先后关系的图 | 17 |
+| recoverable schedule | 可恢复调度 | 事务只在读取过的数据提交之后才提交 | 17 |
+| recovery system | 恢复系统 | 负责故障后恢复数据库的部件 | 17 |
+| savepoint | 保存点 | 事务内可回滚到的中间标记 | 17 |
+| schedule | 调度 | 多个事务的操作在时间上的交错顺序 | 17 |
+| serial schedule | 串行调度 | 一个事务执行完再执行另一个事务的调度 | 17 |
+| serializable | 可串行化 | 与某个串行调度等价的一类并发调度 | 17 |
+| serializable snapshot isolation | 可串行化快照隔离 | 在快照隔离之上增加串行化检查 | 17 |
+| stable storage | 稳定存储 | 即使发生故障也不会丢失数据的理想存储 | 17 |
+| topological sort | 拓扑排序 | 把优先图排成线性次序的算法 | 17 |
+| view equivalence | 视图等价 | 对所有可能的初始状态产生相同结果的调度 | 17 |
+| view serializability | 视图可串行化 | 与某个串行调度视图等价的调度 | 17 |
+| write-ahead log | 预写日志 | 先把修改写入日志再写数据库的协议 | 17 |
+
+<h2 id="g-vol-8">第八卷　高级专题</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|

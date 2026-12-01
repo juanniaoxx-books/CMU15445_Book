@@ -13,7 +13,7 @@ hide:
 <div class="cover-meta">
 <span>亚伯拉罕·西尔伯沙茨（Abraham Silberschatz）</span><span>亨利·F·科思（Henry F. Korth）</span><br>
 <span>S. 苏达尔尚（S. Sudarshan）</span><span>著</span><br>
-第七版 · McGraw-Hill, 2020 · 中文译注 · 十七章选译
+第七版 · McGraw-Hill, 2020 · 中文译注 · 十八章选译
 </div>
 <div class="vol-grid">
 <!-- VOLUMES:START -->
@@ -23,12 +23,13 @@ hide:
 <a class="vol-card" href="chapters/ch11/"><div class="vol-no">第四卷</div><div class="vol-title">数据分析</div><div class="vol-en">Data Analytics</div><div class="vol-chap">第 11 章　数据分析</div></a>
 <a class="vol-card" href="chapters/ch12/"><div class="vol-no">第五卷</div><div class="vol-title">存储与索引</div><div class="vol-en">Storage and Indexing</div><div class="vol-chap">第 12 章　物理存储系统<br>第 13 章　数据存储结构<br>第 14 章　索引</div></a>
 <a class="vol-card" href="chapters/ch15/"><div class="vol-no">第六卷</div><div class="vol-title">查询处理</div><div class="vol-en">Query Processing</div><div class="vol-chap">第 15 章　查询处理<br>第 16 章　查询优化</div></a>
-<a class="vol-card" href="chapters/ch24/"><div class="vol-no">第七卷</div><div class="vol-title">高级专题</div><div class="vol-en">Advanced Topics</div><div class="vol-chap">第 24 章　高级索引技术</div></a>
+<a class="vol-card" href="chapters/ch17/"><div class="vol-no">第七卷</div><div class="vol-title">事务管理</div><div class="vol-en">Transaction Management</div><div class="vol-chap">第 17 章　事务</div></a>
+<a class="vol-card" href="chapters/ch24/"><div class="vol-no">第八卷</div><div class="vol-title">高级专题</div><div class="vol-en">Advanced Topics</div><div class="vol-chap">第 24 章　高级索引技术</div></a>
 <!-- VOLUMES:END -->
 </div>
 <div class="cover-stats">
 <!-- STATS:START -->
-<span><b>17</b> 章</span><span><b>139</b> 节</span><span><b>42.2</b> 万字</span><span><b>200</b> 幅插图</span><span><b>41</b> 张表格</span>
+<span><b>18</b> 章</span><span><b>150</b> 节</span><span><b>44.4</b> 万字</span><span><b>215</b> 幅插图</span><span><b>41</b> 张表格</span>
 <!-- STATS:END -->
 </div>
 <div class="cover-actions">

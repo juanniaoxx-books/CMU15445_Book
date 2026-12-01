@@ -214,8 +214,26 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-7">第七卷　高级专题</h2>
-<p class="toc-vol-en">Volume 7 · Advanced Topics</p>
+<h2 id="vol-7">第七卷　事务管理</h2>
+<p class="toc-vol-en">Volume 7 · Transaction Management</p>
+<a class="toc-ch" href="../chapters/ch17/"><span class="toc-ch-no">第 17 章</span><span class="toc-ch-title">事务</span><span class="toc-ch-en">Transactions</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch17/#171-事务的概念">17.1 事务的概念</a>
+<a href="../chapters/ch17/#172-一个简单的事务模型">17.2 一个简单的事务模型</a>
+<a href="../chapters/ch17/#173-存储结构">17.3 存储结构</a>
+<a href="../chapters/ch17/#174-事务的原子性与持久性">17.4 事务的原子性与持久性</a>
+<a href="../chapters/ch17/#175-事务的隔离性">17.5 事务的隔离性</a>
+<a href="../chapters/ch17/#176-可串行化">17.6 可串行化</a>
+<a href="../chapters/ch17/#177-事务隔离性与原子性">17.7 事务隔离性与原子性</a>
+<a href="../chapters/ch17/#178-事务隔离级别">17.8 事务隔离级别</a>
+<a href="../chapters/ch17/#179-隔离级别的实现">17.9 隔离级别的实现</a>
+<a href="../chapters/ch17/#1710-作为-sql-语句的事务">17.10 作为 SQL 语句的事务</a>
+<a href="../chapters/ch17/#1711-小结">17.11 小结</a>
+</div>
+</div>
+<div class="toc-vol">
+<h2 id="vol-8">第八卷　高级专题</h2>
+<p class="toc-vol-en">Volume 8 · Advanced Topics</p>
 <a class="toc-ch" href="../chapters/ch24/"><span class="toc-ch-no">第 24 章</span><span class="toc-ch-title">高级索引技术</span><span class="toc-ch-en">Advanced Indexing Techniques</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch24/#241-布隆过滤器">24.1 布隆过滤器</a>
