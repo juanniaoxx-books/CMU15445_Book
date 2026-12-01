@@ -122,6 +122,7 @@ conflict serializable	冲突可串行化	可由交换非冲突操作得到串行
 connection pool	连接池	复用数据库连接的缓冲池，避免频繁建立连接	9
 connection pool manager	连接池管理器	统一分配与回收数据库连接的组件	9
 consistency	一致性	事务保持数据库约束	1
+consistent hashing	一致性散列	把键与节点散列到同一环上的分区方案	21
 constraint	约束	对数据库状态施加的限制，违反约束的更新会被拒绝。	3
 containment relationship	包含关系	高层实体集包含低层实体集的关系	6
 continuous query	连续查询	持续运行、对新到数据不断求值的查询	10
@@ -156,9 +157,11 @@ data lake	数据湖	可按多种格式存放数据的仓储，不要求统一模
 data manipulation language (DML)	数据操纵语言	查询、插入、删除和修改元组的命令集合。	3
 data mining	数据挖掘	知识发现与大规模高效实现	1
 data model	数据模型	描述数据、关系、语义与约束的概念工具	1
+data partitioning	数据分区	把关系划分为若干部分放到不同节点	21
 data redundancy	数据冗余	同一信息在多地重复	1
 data server	数据服务器	向客户返回页或元组、由客户执行查询的服务器	20
 data sink	数据汇	流处理中接收输出的终点	10
+data skew	数据偏斜	数据在各分区之间分布不均	21
 data type	数据类型	char、varchar、int、numeric 等属性取值类型。	3
 data warehouse	数据仓库	单一站点上按统一模式汇集多个来源数据的仓储	11
 data warehousing	数据仓库技术	构建与维护数据仓库的技术与过程	11
@@ -177,6 +180,7 @@ database-management system (DBMS)	数据库管理系统	相互关联的数据集
 database-management system, DBMS	数据库管理系统		1
 database-system architecture	数据库系统体系结构	数据库系统所依托的硬件与软件结构	20
 dataflow engine	数据流引擎	以有向无环图组织算子、按数据流执行的引擎	10
+datanode	数据节点	HDFS 中存放数据块的节点	21
 deadlock	死锁	多个事务循环等待对方持有的锁	18
 deadlock prevention	死锁预防	通过排序或抢占避免死锁的策略	18
 decision support	决策支持	侧重报表与聚集、不含机器学习的分析	11
@@ -218,6 +222,8 @@ disk block	磁盘块	存储分配和检索的逻辑单位，通常 4 到 16 千�
 disk head / read-write head	磁头／读写头	悬浮于盘片表面上方、用于读写扇区的部件。	12
 disk-arm scheduling	磁盘臂调度	对访问磁道的顺序排序，以减少磁盘臂移动。	12
 distinct type	distinct 类型	不允许隐式相互赋值的用户定义类型	4
+distributed file system	分布式文件系统	跨节点存储文件并提供统一访问的存储层	21
+distributed hash table	分布式散列表	以一致性散列实现的对等路由表	21
 distributed system	分布式系统	地理上分散、通过网络协作的多个站点	20
 Document Object Model	文档对象模型	把 HTML/XML 文档表示为可编程对象树的接口，即 DOM	9
 document store	文档存储	以 JSON/BSON 等文档为单位存放数据的存储	10
@@ -248,6 +254,7 @@ eventual consistency	最终一致性	副本最终收敛	1
 evict	淘汰	把块从缓冲区中移出	13
 except	差	出现在第一个输入而不出现在第二个输入中的元组；except all 按重复数目之差保留重复。	3
 exclusive lock	排他锁	同一时刻只允许一个进程持有的写锁	13
+execution skew	执行偏斜	负载在各节点之间分布不均	21
 existence bitmap	存在位图	第 i 位表示记录 i 是否存在的位图，补运算与删除都要用到。	24
 existence dependent	存在依赖	弱实体集的存在依赖于标识性实体集	6
 extendible hashing	可扩充散列	通过分裂、合并桶并按需加倍桶地址表实现的动态散列。	24
@@ -289,6 +296,9 @@ fuzzy checkpoint	模糊检查点	不停止事务的检查点	19
 fuzzy lookup	模糊查找	借助近似匹配纠正名称、地址等错误	11
 generalization	泛化	把若干实体集的共同特征合并为上层实体集	6
 global depth	全局深度	其他文献对本章 i 的称法，即桶地址表所用的散列位数。	24
+global index	全局索引	覆盖全表、按索引键分区的索引	21
+global primary index	全局主索引	按主码分区、覆盖全表的索引	21
+global secondary index	全局辅助索引	按辅助键分区、覆盖全表的索引	21
 grant	授予	把权限赋予用户或角色	4
 granularity hierarchy	粒度层次	数据库、区域、文件、记录等锁粒度构成的层次	18
 graph database	图数据库	以顶点与边为核心数据模型的数据库	10
@@ -302,6 +312,7 @@ Halloween problem	万圣节问题	更新过程中新写入的元组被再次处�
 hash function	散列函数	从搜索码值集合到桶地址集合的函数	14
 hash index	散列索引	用散列函数把搜索码映射到桶的索引	14
 hash join	散列连接	按连接属性散列分区后逐分区连接的算法	15
+hash partitioning	散列分区	按分区属性的散列值划分数据	21
 having clause	having 子句	在分组形成之后对分组施加条件的子句，其中可以使用聚集函数。	3
 heap file	堆文件	记录可放在文件中任何有空间位置的存储方式	13
 heuristic optimization	启发式优化	按经验规则改写查询、不逐一比较代价的优化方式	16
@@ -391,6 +402,7 @@ linear hashing	线性散列	无需额外一层间接的动态散列，可能有�
 linear probing	线性探测	开地址法中按循环顺序找下一个有空位的桶。	24
 linear regression	线性回归	拟合线性多项式的回归	11
 local depth	局部深度	其他文献对本章 i<sub>j</sub> 的称法，即桶的共同散列前缀长度。	24
+local index	本地索引	每个节点只索引本节点数据的索引	21
 lock	锁	事务访问数据项前必须取得的权限	18
 lock conversion	锁转换	在共享锁与排他锁之间升级或降级	18
 lock point	封锁点	两阶段封锁中事务取得最后一个锁的时刻	18
@@ -453,6 +465,7 @@ multiversion concurrency control	多版本并发控制	为数据项保留多个�
 multiversion timestamp ordering	多版本时间戳排序	按时间戳选择版本的多版本协议	18
 naive Bayes	朴素贝叶斯	假定属性分布相互独立的贝叶斯分类器	11
 naive users	普通用户	通过预定义界面交互	1
+namenode	名字节点	HDFS 中管理元数据的节点	21
 NAND flash	NAND 闪存	主要用于数据存储的闪存变体，按页读取。	12
 natural join	自然连接	对公共属性取相等值的隐式连接	2
 nearest neighbor query	最邻近查询	取回距给定位置最近的对象	14
@@ -499,10 +512,13 @@ overlapping specialization	重叠特化	一个实体可同时属于多个子实�
 PaaS	平台即服务	提供运行环境与数据库平台的云服务模式	20
 page	页	与块同义的存储单位，也指一个缓冲区块	13
 page directory	页目录	记录各页空间使用情况、用于定位空闲页的结构	13
+parallel index	并行索引	分布在多个节点上的索引	21
 parametric query optimization	参数化查询优化	为不同参数预先规划好一组计划	16
 parity	奇偶校验	由一组块按位异或得到的冗余信息，可恢复单个丢失块。	12
 partial participation	部分参与	实体集中只有部分实体参与该联系集	6
+partition table	分区表	记录各分区所在节点的元数据	21
 partitioning	分区	把关系按属性值划分为分别存储的更小关系	13
+partitioning vector	分区向量	记录各分区边界取值的数组	21
 path expression	路径表达式	用路径定位嵌套数据中的字段	8
 pattern matching	模式匹配	用 like 运算符与 %、_ 通配符对字符串进行的匹配。	3
 phantom	幻象	同一查询两次执行得到不同元组集合的现象	18
@@ -563,6 +579,7 @@ query rewrite	查询重写	在不改变结果的前提下改写查询	16
 query-result caching	查询结果缓存	缓存查询结果，减少重复计算与数据库访问	9
 R-tree	R 树	用包围盒组织空间对象的平衡树	14
 RAID	独立磁盘冗余阵列	redundant arrays of independent disks，用多盘冗余与并行提升可靠性和性能。	12
+range partitioning	范围分区	按分区属性的取值区间划分数据	21
 range query	范围查询	检索搜索键值落在给定区间内的记录。	24
 ranking	排名	用 rank、dense_rank、row_number 等为行排序编号	5
 RDD	RDD	弹性分布式数据集的简称	10
@@ -626,6 +643,7 @@ rollup	上卷	按属性前缀逐层生成分组	5
 root	根	树的最顶层结点，至少两个孩子（除非只有一个结点）	14
 rotational latency	旋转延迟	等待目标扇区随盘片旋转到达磁头下方的时间，平均为半圈。	12
 rotational latency time	旋转延迟时间		12
+router	路由器	接收请求并按分区表转发的组件	21
 row constructor	行构造器	(v1, …, vn) 形式的元组记法，可用于元组比较与 in 测试。	3
 row store	行存储	使用行式存储的数据库	13
 row-level authorization	行级授权	在元组（行）粒度上限制访问	4
@@ -735,6 +753,7 @@ symmetric-key encryption	对称密钥加密	加密与解密使用同一密钥	9
 system catalog	系统目录	数据字典的另一种称呼	13
 table	表	关系在 SQL 与商用系统中的通常说法	2
 table function	表函数	返回一张表（多行）的函数	5
+tablet	子表	分区表中的一个分区单位	21
 temporal data	时态数据	带有效时间区间的数据	14
 temporal index	时态索引	为时间点/时间区间查询建立的索引	14
 ternary relationship	三元联系	涉及三个实体集的联系	6
@@ -797,6 +816,7 @@ view equivalence	视图等价	对所有可能的初始状态产生相同结果�
 view level	视图层	只描述数据库的一部分	1
 view maintenance	视图维护	底层关系变化时更新物化视图的过程	4
 view serializability	视图可串行化	与某个串行调度视图等价的调度	17
+virtual node	虚拟节点	用多个虚拟节点均衡数据分布的机制	21
 virtual private database (VPD)	虚拟专用数据库	Oracle 提供的行级授权机制	4
 volatile	易失	断电或系统崩溃后内容即丢失的性质，如主存。	12
 wait-die	等待—死亡	老事务等待、新事务回滚的死锁预防方案	18

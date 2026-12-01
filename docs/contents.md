@@ -273,6 +273,17 @@ hide:
 <a href="../chapters/ch20/#207-基于云的服务">20.7 基于云的服务</a>
 <a href="../chapters/ch20/#208-小结">20.8 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch21/"><span class="toc-ch-no">第 21 章</span><span class="toc-ch-title">并行与分布式存储</span><span class="toc-ch-en">Parallel and Distributed Storage</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch21/#211-概述">21.1 概述</a>
+<a href="../chapters/ch21/#212-数据分区">21.2 数据分区</a>
+<a href="../chapters/ch21/#213-处理分区中的偏斜">21.3 处理分区中的偏斜</a>
+<a href="../chapters/ch21/#214-副本">21.4 副本</a>
+<a href="../chapters/ch21/#215-并行索引">21.5 并行索引</a>
+<a href="../chapters/ch21/#216-分布式文件系统">21.6 分布式文件系统</a>
+<a href="../chapters/ch21/#217-并行键值存储">21.7 并行键值存储</a>
+<a href="../chapters/ch21/#218-小结">21.8 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-9">第九卷　高级专题</h2>

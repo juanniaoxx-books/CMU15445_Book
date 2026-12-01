@@ -99,6 +99,7 @@ nav:
       - 第 19 章　恢复系统: chapters/ch19.md
   - 第八卷　并行与分布式:
       - 第 20 章　数据库系统体系结构: chapters/ch20.md
+      - 第 21 章　并行与分布式存储: chapters/ch21.md
   - 第九卷　高级专题:
       - 第 24 章　高级索引技术: chapters/ch24.md
   - 附录:

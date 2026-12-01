@@ -817,19 +817,39 @@ hide:
 | centralized database system | 集中式数据库系统 | 在单台机器上运行的数据库系统 | 20 |
 | client-server architecture | 客户-服务器体系结构 | 客户进程请求、服务器进程提供数据与服务 | 20 |
 | cloud service | 云服务 | 通过网络按需提供的计算与存储服务 | 20 |
+| consistent hashing | 一致性散列 | 把键与节点散列到同一环上的分区方案 | 21 |
+| data partitioning | 数据分区 | 把关系划分为若干部分放到不同节点 | 21 |
 | data server | 数据服务器 | 向客户返回页或元组、由客户执行查询的服务器 | 20 |
+| data skew | 数据偏斜 | 数据在各分区之间分布不均 | 21 |
 | database-system architecture | 数据库系统体系结构 | 数据库系统所依托的硬件与软件结构 | 20 |
+| datanode | 数据节点 | HDFS 中存放数据块的节点 | 21 |
+| distributed file system | 分布式文件系统 | 跨节点存储文件并提供统一访问的存储层 | 21 |
+| distributed hash table | 分布式散列表 | 以一致性散列实现的对等路由表 | 21 |
 | distributed system | 分布式系统 | 地理上分散、通过网络协作的多个站点 | 20 |
+| execution skew | 执行偏斜 | 负载在各节点之间分布不均 | 21 |
+| global index | 全局索引 | 覆盖全表、按索引键分区的索引 | 21 |
+| global primary index | 全局主索引 | 按主码分区、覆盖全表的索引 | 21 |
+| global secondary index | 全局辅助索引 | 按辅助键分区、覆盖全表的索引 | 21 |
+| hash partitioning | 散列分区 | 按分区属性的散列值划分数据 | 21 |
 | IaaS | 基础设施即服务 | 提供虚拟机与存储的云服务模式 | 20 |
 | interconnection network | 互连网络 | 并行系统中处理器与存储之间的连接结构 | 20 |
+| local index | 本地索引 | 每个节点只索引本节点数据的索引 | 21 |
+| namenode | 名字节点 | HDFS 中管理元数据的节点 | 21 |
 | PaaS | 平台即服务 | 提供运行环境与数据库平台的云服务模式 | 20 |
+| parallel index | 并行索引 | 分布在多个节点上的索引 | 21 |
+| partition table | 分区表 | 记录各分区所在节点的元数据 | 21 |
+| partitioning vector | 分区向量 | 记录各分区边界取值的数组 | 21 |
+| range partitioning | 范围分区 | 按分区属性的取值区间划分数据 | 21 |
+| router | 路由器 | 接收请求并按分区表转发的组件 | 21 |
 | SaaS | 软件即服务 | 直接提供应用软件的云服务模式 | 20 |
 | scaleup | 规模扩展 | 资源与任务规模同比增加时保持性能的能力 | 20 |
 | shared disk | 共享磁盘 | 多个处理器各有内存、共享磁盘的并行结构 | 20 |
 | shared memory | 共享内存 | 多个处理器访问同一内存的并行结构 | 20 |
 | shared nothing | 无共享 | 各处理器各有内存与磁盘、通过网络协作的结构 | 20 |
 | speedup | 加速比 | 增加资源后处理同一任务的提速倍数 | 20 |
+| tablet | 子表 | 分区表中的一个分区单位 | 21 |
 | transaction server | 事务服务器 | 执行事务并返回结果的服务器 | 20 |
+| virtual node | 虚拟节点 | 用多个虚拟节点均衡数据分布的机制 | 21 |
 
 <h2 id="g-vol-9">第九卷　高级专题</h2>
 
