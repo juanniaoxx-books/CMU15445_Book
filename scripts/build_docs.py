@@ -64,6 +64,7 @@ CHAPTERS = [
     {"num": 19, "src": "c19.md", "vol": 6, "zh": "恢复系统", "en": "Recovery System"},
     {"num": 20, "src": "c20.md", "vol": 7, "zh": "数据库系统体系结构", "en": "Database-System Architectures"},
     {"num": 21, "src": "c21.md", "vol": 7, "zh": "并行与分布式存储", "en": "Parallel and Distributed Storage"},
+    {"num": 22, "src": "c22.md", "vol": 7, "zh": "并行与分布式查询处理", "en": "Parallel and Distributed Query Processing"},
     {"num": 24, "src": "c24.md", "vol": 8, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
 ]
 

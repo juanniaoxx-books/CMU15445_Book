@@ -284,6 +284,19 @@ hide:
 <a href="../chapters/ch21/#217-并行键值存储">21.7 并行键值存储</a>
 <a href="../chapters/ch21/#218-小结">21.8 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch22/"><span class="toc-ch-no">第 22 章</span><span class="toc-ch-title">并行与分布式查询处理</span><span class="toc-ch-en">Parallel and Distributed Query Processing</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch22/#221-概述">22.1 概述</a>
+<a href="../chapters/ch22/#222-并行排序">22.2 并行排序</a>
+<a href="../chapters/ch22/#223-并行连接">22.3 并行连接</a>
+<a href="../chapters/ch22/#224-其他运算">22.4 其他运算</a>
+<a href="../chapters/ch22/#225-查询计划的并行求值">22.5 查询计划的并行求值</a>
+<a href="../chapters/ch22/#226-共享内存体系结构上的查询处理">22.6 共享内存体系结构上的查询处理</a>
+<a href="../chapters/ch22/#227-并行执行的查询优化">22.7 并行执行的查询优化</a>
+<a href="../chapters/ch22/#228-流数据的并行处理">22.8 流数据的并行处理</a>
+<a href="../chapters/ch22/#229-分布式查询处理">22.9 分布式查询处理</a>
+<a href="../chapters/ch22/#2210-小结">22.10 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-9">第九卷　高级专题</h2>

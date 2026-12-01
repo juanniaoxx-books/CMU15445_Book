@@ -814,6 +814,8 @@ hide:
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
+| asymmetric fragment-and-replicate | 非对称分片—复制 | 只复制一个关系的分片—复制方案 | 22 |
+| blocking operator | 阻塞运算符 | 必须读完输入才能产生输出的运算符 | 22 |
 | centralized database system | 集中式数据库系统 | 在单台机器上运行的数据库系统 | 20 |
 | client-server architecture | 客户-服务器体系结构 | 客户进程请求、服务器进程提供数据与服务 | 20 |
 | cloud service | 云服务 | 通过网络按需提供的计算与存储服务 | 20 |
@@ -825,8 +827,11 @@ hide:
 | datanode | 数据节点 | HDFS 中存放数据块的节点 | 21 |
 | distributed file system | 分布式文件系统 | 跨节点存储文件并提供统一访问的存储层 | 21 |
 | distributed hash table | 分布式散列表 | 以一致性散列实现的对等路由表 | 21 |
+| distributed query processing | 分布式查询处理 | 跨多个站点的查询处理 | 22 |
 | distributed system | 分布式系统 | 地理上分散、通过网络协作的多个站点 | 20 |
+| exchange operator | 交换运算符 | 在并行计划中重分区数据流的运算符 | 22 |
 | execution skew | 执行偏斜 | 负载在各节点之间分布不均 | 21 |
+| fragment-and-replicate | 分片—复制 | 把一个关系分片、另一个关系复制到各节点的连接方案 | 22 |
 | global index | 全局索引 | 覆盖全表、按索引键分区的索引 | 21 |
 | global primary index | 全局主索引 | 按主码分区、覆盖全表的索引 | 21 |
 | global secondary index | 全局辅助索引 | 按辅助键分区、覆盖全表的索引 | 21 |
@@ -836,17 +841,27 @@ hide:
 | local index | 本地索引 | 每个节点只索引本节点数据的索引 | 21 |
 | namenode | 名字节点 | HDFS 中管理元数据的节点 | 21 |
 | PaaS | 平台即服务 | 提供运行环境与数据库平台的云服务模式 | 20 |
+| parallel external sort-merge | 并行外部排序—归并 | 并行版的外部排序 | 22 |
 | parallel index | 并行索引 | 分布在多个节点上的索引 | 21 |
+| parallel sort | 并行排序 | 在多个节点上完成的排序 | 22 |
 | partition table | 分区表 | 记录各分区所在节点的元数据 | 21 |
+| partitioned join | 分区连接 | 两个关系按连接属性分区后逐分区连接 | 22 |
 | partitioning vector | 分区向量 | 记录各分区边界取值的数组 | 21 |
+| producer-consumer | 生产者—消费者 | 用缓冲区连接相邻运算符的流水线模型 | 22 |
+| query decomposition | 查询分解 | 把分布式查询拆成各站点子查询 | 22 |
+| query plan | 查询计划 | 描述运算顺序与算法的执行方案 | 22 |
 | range partitioning | 范围分区 | 按分区属性的取值区间划分数据 | 21 |
+| range-partitioning sort | 范围分区排序 | 先按范围分区、再各节点局部排序 | 22 |
+| repartitioning | 重分区 | 按新的分区方式重新分布数据 | 22 |
 | router | 路由器 | 接收请求并按分区表转发的组件 | 21 |
 | SaaS | 软件即服务 | 直接提供应用软件的云服务模式 | 20 |
 | scaleup | 规模扩展 | 资源与任务规模同比增加时保持性能的能力 | 20 |
 | shared disk | 共享磁盘 | 多个处理器各有内存、共享磁盘的并行结构 | 20 |
 | shared memory | 共享内存 | 多个处理器访问同一内存的并行结构 | 20 |
 | shared nothing | 无共享 | 各处理器各有内存与磁盘、通过网络协作的结构 | 20 |
+| shared-memory architecture | 共享内存体系结构 | 多处理器共享内存的并行结构 | 22 |
 | speedup | 加速比 | 增加资源后处理同一任务的提速倍数 | 20 |
+| stream routing | 流路由 | 决定流数据发往哪些下游运算符 | 22 |
 | tablet | 子表 | 分区表中的一个分区单位 | 21 |
 | transaction server | 事务服务器 | 执行事务并返回结果的服务器 | 20 |
 | virtual node | 虚拟节点 | 用多个虚拟节点均衡数据分布的机制 | 21 |

@@ -15,6 +15,7 @@ Armstrong's axioms	Armstrong 公理	自反、增广、传递三条推理规则	7
 assertion	断言	要求数据库始终满足的声明式谓词	4
 assignment	赋值	←，把表达式结果赋给临时关系变量	2
 association rule	关联规则	形如“若 A 则 B”的共现规则	11
+asymmetric fragment-and-replicate	非对称分片—复制	只复制一个关系的分片—复制方案	22
 asymmetric-key encryption	非对称密钥加密	加密与解密使用不同密钥	9
 atomic domain	原子域	域中元素被视为不可再分的单位	2
 atomicity	原子性	全做或全不做	1
@@ -43,6 +44,7 @@ block	块	定长存储单元，既是分配单位也是传输单位	13
 block nested-loop join	块嵌套循环连接	以块为单位减少外层扫描次数的嵌套循环连接	15
 block-level striping	块级条带化	把逻辑块按 (i mod n) + 1 分散到多块磁盘上。	12
 blocking operation	阻塞运算	必须读完全部输入才能产生输出的运算	15
+blocking operator	阻塞运算符	必须读完输入才能产生输出的运算符	22
 Bloom filter	布隆过滤器	用位图高效判定某键不在某棵树中	14
 bottom-up construction	自底向上构造	由叶层逐层向上建树，用于初始为空的 B+ 树	14
 bounding box	包围盒	包含结点内全部对象的、平行于坐标轴的最小矩形	14
@@ -224,6 +226,7 @@ disk-arm scheduling	磁盘臂调度	对访问磁道的顺序排序，以减少�
 distinct type	distinct 类型	不允许隐式相互赋值的用户定义类型	4
 distributed file system	分布式文件系统	跨节点存储文件并提供统一访问的存储层	21
 distributed hash table	分布式散列表	以一致性散列实现的对等路由表	21
+distributed query processing	分布式查询处理	跨多个站点的查询处理	22
 distributed system	分布式系统	地理上分散、通过网络协作的多个站点	20
 Document Object Model	文档对象模型	把 HTML/XML 文档表示为可编程对象树的接口，即 DOM	9
 document store	文档存储	以 JSON/BSON 等文档为单位存放数据的存储	10
@@ -253,6 +256,7 @@ evaluation plan	求值计划	查询的底层执行指令序列	1
 eventual consistency	最终一致性	副本最终收敛	1
 evict	淘汰	把块从缓冲区中移出	13
 except	差	出现在第一个输入而不出现在第二个输入中的元组；except all 按重复数目之差保留重复。	3
+exchange operator	交换运算符	在并行计划中重分区数据流的运算符	22
 exclusive lock	排他锁	同一时刻只允许一个进程持有的写锁	13
 execution skew	执行偏斜	负载在各节点之间分布不均	21
 existence bitmap	存在位图	第 i 位表示记录 i 是否存在的位图，补运算与删除都要用到。	24
@@ -284,6 +288,7 @@ forced output	强制输出	为保证一致性而必须立即写盘的块输出	1
 foreign key	外码	引用另一关系主码的属性集	2
 foreign-key constraint	外码约束	外码取值必须存在于被引用关系的主码中	2
 fourth normal form	第四范式	对每个非平凡多值依赖 α →→ β，α 是超码	7
+fragment-and-replicate	分片—复制	把一个关系分片、另一个关系复制到各节点的连接方案	22
 fragmentation	碎片化	文件的块散布在磁盘各处，导致顺序访问需要多次寻道。	12
 frame	帧	缓冲区中存放一个块的槽位	13
 free list	空闲列表	把被删除记录串成链表以复用其空间	13
@@ -512,11 +517,14 @@ overlapping specialization	重叠特化	一个实体可同时属于多个子实�
 PaaS	平台即服务	提供运行环境与数据库平台的云服务模式	20
 page	页	与块同义的存储单位，也指一个缓冲区块	13
 page directory	页目录	记录各页空间使用情况、用于定位空闲页的结构	13
+parallel external sort-merge	并行外部排序—归并	并行版的外部排序	22
 parallel index	并行索引	分布在多个节点上的索引	21
+parallel sort	并行排序	在多个节点上完成的排序	22
 parametric query optimization	参数化查询优化	为不同参数预先规划好一组计划	16
 parity	奇偶校验	由一组块按位异或得到的冗余信息，可恢复单个丢失块。	12
 partial participation	部分参与	实体集中只有部分实体参与该联系集	6
 partition table	分区表	记录各分区所在节点的元数据	21
+partitioned join	分区连接	两个关系按连接属性分区后逐分区连接	22
 partitioning	分区	把关系按属性值划分为分别存储的更小关系	13
 partitioning vector	分区向量	记录各分区边界取值的数组	21
 path expression	路径表达式	用路径定位嵌套数据中的字段	8
@@ -555,6 +563,7 @@ privacy	隐私	个人数据的收集、使用与保护	9
 private key	私钥	非对称加密中保密的密钥	9
 privilege	权限	具体的读、插、改、删等许可	4
 probe input	探测输入	散列连接中用于探测散列表的输入关系	15
+producer-consumer	生产者—消费者	用缓冲区连接相邻运算符的流水线模型	22
 producer-driven pipeline	生产者驱动流水线	由下层主动推送数据的流水线	15
 Progressive Web App	渐进式 Web 应用	具备离线与类原生体验的 Web 应用，即 PWA	9
 projection	投影	Π，保留指定属性并去除重复	2
@@ -569,10 +578,12 @@ quadtree	四叉树	每个结点把二维空间分为四个象限	14
 quaternary relationship set	四元联系集	涉及四个实体集的联系集	6
 query	查询	请求检索信息的语句	1
 query compilation	查询编译	把查询计划编译为机器码以加速执行	15
+query decomposition	查询分解	把分布式查询拆成各站点子查询	22
 query evaluation plan	查询求值计划	由关系代数运算构成的执行方案（算子树）	15
 query execution engine	查询执行引擎	按计划调度运算符、管理缓冲的执行部件	15
 query language	查询语言	DML 中涉及检索的部分	1
 query optimization	查询优化	选择代价最低的求值计划	1
+query plan	查询计划	描述运算顺序与算法的执行方案	22
 query processing	查询处理	把查询解析、优化并求值为结果的全过程	15
 query processor	查询处理器	编译并执行 DDL/DML	1
 query rewrite	查询重写	在不改变结果的前提下改写查询	16
@@ -581,6 +592,7 @@ R-tree	R 树	用包围盒组织空间对象的平衡树	14
 RAID	独立磁盘冗余阵列	redundant arrays of independent disks，用多盘冗余与并行提升可靠性和性能。	12
 range partitioning	范围分区	按分区属性的取值区间划分数据	21
 range query	范围查询	检索搜索键值落在给定区间内的记录。	24
+range-partitioning sort	范围分区排序	先按范围分区、再各节点局部排序	22
 ranking	排名	用 rank、dense_rank、row_number 等为行排序编号	5
 RDD	RDD	弹性分布式数据集的简称	10
 read-ahead	预读	访问某块时提前把同磁道后续块读入内存。	12
@@ -622,6 +634,7 @@ rename	更名	ρ，为关系或属性命名	2
 reordering of writes	写重排	实际写盘顺序与逻辑写顺序不同	13
 reorganization	重组	重建文件或索引以恢复顺序性与空间利用率	14
 repartition	重新分区	改变数据在分区之间分布的操作	10
+repartitioning	重分区	按新的分区方式重新分布数据	22
 repetition of information	信息重复	同一事实在多个元组中重复出现，导致更新异常	7
 replacement strategy	替换策略	决定淘汰哪个块的规则	13
 replication	副本	在多个节点保存数据副本以提高可用性与读吞吐	10
@@ -695,6 +708,7 @@ shared memory	共享内存	多个处理器访问同一内存的并行结构	20
 shared nothing	无共享	各处理器各有内存与磁盘、通过网络协作的结构	20
 shared scan	共享扫描	多条查询共用一次关系扫描	16
 shared-disk architecture	共享磁盘体系结构	多节点共享磁盘的并行结构	19
+shared-memory architecture	共享内存体系结构	多处理器共享内存的并行结构	22
 shared-nothing architecture	无共享体系结构	各节点独立内存与磁盘的并行结构	19
 shrinking phase	收缩阶段	两阶段封锁中只解锁的阶段	18
 shuffle	洗牌	按 key 把 map 输出分发到各 reducer 的过程	10
@@ -736,6 +750,7 @@ storage manager	存储管理器	底层数据与应用程序/查询之间的接�
 storage media	存储介质	承载数据的物理介质，按速度、单位数据成本与可靠性分类。	12
 storage-area network	存储区域网	用专用网络连接存储设备的架构	19
 stored procedure	存储过程	存储在数据库中、可被调用的过程	5
+stream routing	流路由	决定流数据发往哪些下游运算符	22
 streaming data	流数据	持续到达、需即时处理的数据	10
 strict two-phase locking	严格两阶段封锁	事务持有全部排他锁直到提交的两阶段封锁	18
 string operation	字符串运算	连接、取子串、求长度、大小写转换、trim 等字符串函数以及 like 匹配。	3

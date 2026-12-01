@@ -100,6 +100,7 @@ nav:
   - 第八卷　并行与分布式:
       - 第 20 章　数据库系统体系结构: chapters/ch20.md
       - 第 21 章　并行与分布式存储: chapters/ch21.md
+      - 第 22 章　并行与分布式查询处理: chapters/ch22.md
   - 第九卷　高级专题:
       - 第 24 章　高级索引技术: chapters/ch24.md
   - 附录:
