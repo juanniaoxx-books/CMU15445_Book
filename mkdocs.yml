@@ -1,0 +1,123 @@
+# ---------------------------------------------------------------------------
+# 数据库系统概念 · 中文译注 —— MkDocs + Material 配置
+# 文档源目录：docs/（章节页由 scripts/build_docs.py 生成）
+# ---------------------------------------------------------------------------
+site_name: 数据库系统概念
+site_url: https://wearybird.github.io/dbsc-zh/
+site_description: 《Database System Concepts》第七版中文译注 · 关系模型与 SQL / 数据分析 / 存储与索引 / 高级专题
+site_author: WearyBird
+copyright: 译文仅供学习交流 · 原书版权归 Abraham Silberschatz、Henry F. Korth、S. Sudarshan 与 McGraw-Hill 所有
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: zh
+  font: false
+  favicon: assets/favicon.svg
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - toc.follow
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+      separator: '[\s\-\.，。；：、！？（）《》]+'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      title: 本页目录
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      pygments_lang_class: true
+      anchor_linenums: false
+  - pymdownx.inlinehilite
+
+not_in_nav: |
+  /index.md
+  /contents.md
+
+nav:
+  - 第一卷　关系模型与 SQL:
+      - 第 1 章　引言: chapters/ch01.md
+      - 第 2 章　关系模型简介: chapters/ch02.md
+      - 第 3 章　SQL 简介: chapters/ch03.md
+      - 第 4 章　中级 SQL: chapters/ch04.md
+  - 第二卷　数据分析:
+      - 第 11 章　数据分析: chapters/ch11.md
+  - 第三卷　存储与索引:
+      - 第 12 章　物理存储系统: chapters/ch12.md
+      - 第 13 章　数据存储结构: chapters/ch13.md
+      - 第 14 章　索引: chapters/ch14.md
+  - 第四卷　高级专题:
+      - 第 24 章　高级索引技术: chapters/ch24.md
+  - 附录:
+      - 术语表: glossary.md
+      - 关于本书: about.md
+
+extra:
+  generator: false
+  homepage: .
+  repo: https://github.com/WearyBird/dbsc-zh
+  booknav:
+    - text: 首页
+      link: .
+    - text: 目录
+      link: contents/
+    - text: 四卷
+      children:
+        - text: 第一卷　关系模型与 SQL
+          link: chapters/ch01/
+        - text: 第二卷　数据分析
+          link: chapters/ch11/
+        - text: 第三卷　存储与索引
+          link: chapters/ch12/
+        - text: 第四卷　高级专题
+          link: chapters/ch24/
+    - text: 附录
+      children:
+        - text: 术语表
+          link: glossary/
+        - text: 关于本书
+          link: about/
+    - text: GitHub
+      link: https://github.com/WearyBird/dbsc-zh
+
+extra_css:
+  - assets/css/book.css
+
+extra_javascript:
+  - assets/js/book.js

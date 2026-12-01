@@ -1,0 +1,40 @@
+---
+title: 首页
+hide:
+  - navigation
+  - toc
+---
+
+<div class="cover">
+<div class="cover-mark">中 文 译 注</div>
+<h1 id="数据库系统概念">数据库系统概念</h1>
+<div class="cover-en">Database System Concepts</div>
+<div class="cover-rule"></div>
+<div class="cover-meta">
+<span>亚伯拉罕·西尔伯沙茨（Abraham Silberschatz）</span><span>亨利·F·科思（Henry F. Korth）</span><br>
+<span>S. 苏达尔尚（S. Sudarshan）</span><span>著</span><br>
+第七版 · McGraw-Hill, 2020 · 中文译注 · 九章选译
+</div>
+<div class="vol-grid">
+<!-- VOLUMES:START -->
+<a class="vol-card" href="chapters/ch01/"><div class="vol-no">第一卷</div><div class="vol-title">关系模型与 SQL</div><div class="vol-en">Relational Model and SQL</div><div class="vol-chap">第 1 章　引言<br>第 2 章　关系模型简介<br>第 3 章　SQL 简介<br>第 4 章　中级 SQL</div></a>
+<a class="vol-card" href="chapters/ch11/"><div class="vol-no">第二卷</div><div class="vol-title">数据分析</div><div class="vol-en">Data Analytics</div><div class="vol-chap">第 11 章　数据分析</div></a>
+<a class="vol-card" href="chapters/ch12/"><div class="vol-no">第三卷</div><div class="vol-title">存储与索引</div><div class="vol-en">Storage and Indexing</div><div class="vol-chap">第 12 章　物理存储系统<br>第 13 章　数据存储结构<br>第 14 章　索引</div></a>
+<a class="vol-card" href="chapters/ch24/"><div class="vol-no">第四卷</div><div class="vol-title">高级专题</div><div class="vol-en">Advanced Topics</div><div class="vol-chap">第 24 章　高级索引技术</div></a>
+<!-- VOLUMES:END -->
+</div>
+<div class="cover-stats">
+<!-- STATS:START -->
+<span><b>9</b> 章</span><span><b>72</b> 节</span><span><b>18.5</b> 万字</span><span><b>119</b> 幅插图</span><span><b>46</b> 张表格</span>
+<!-- STATS:END -->
+</div>
+<div class="cover-actions">
+<a class="cover-btn primary" href="chapters/ch01/">开始阅读</a>
+<a class="cover-btn" href="contents/">完整目录</a>
+<a class="cover-btn" href="glossary/">术语表</a>
+</div>
+<div class="cover-foot">
+本书译自 McGraw-Hill《Database System Concepts》第七版，供学习使用。图表编号沿用原书。<br>
+排版：Markdown · MkDocs Material（网页）· 阅读时可用右下角 <b>A</b> 调整字号，点击插图可放大。
+</div>
+</div>
