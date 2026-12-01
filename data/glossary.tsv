@@ -2,17 +2,21 @@ en	zh	note	chapter
 access time	访问时间	寻道时间与旋转延迟之和，即从发出请求到数据传输开始的时间。	12
 aggregate function	聚集函数	以值集合（或多重集）为输入、返回单个值的函数，如 avg、min、max、sum、count。	3
 aggregation	聚集	在取值集合或分组上计算函数	2
+application performance	应用性能	应用对请求的响应时间与吞吐能力	9
 application server	应用服务器	承载业务逻辑的中间层	1
 arity	元数	关系的属性数目	2
 Armstrong's axioms	Armstrong 公理	自反、增广、传递三条推理规则	7
 assertion	断言	要求数据库始终满足的声明式谓词	4
 assignment	赋值	←，把表达式结果赋给临时关系变量	2
 association rule	关联规则	形如“若 A 则 B”的共现规则	11
+asymmetric-key encryption	非对称密钥加密	加密与解密使用不同密钥	9
 atomic domain	原子域	域中元素被视为不可再分的单位	2
 atomicity	原子性	全做或全不做	1
 attribute	属性	表中的一列	2
 attribute closure	属性闭包	由属性集 α 在函数依赖集 F 下能推出的全部属性	7
 attribute inheritance	属性继承	子实体集自动拥有上层实体集的属性	6
+audit trail	审计追踪	记录敏感操作的日志链	9
+authentication	认证	确认用户身份的过程	9
 authorization	授权	规定用户可执行何种访问	1
 authorization graph	授权图	表示权限传递关系的有向图	4
 B+-tree	B+ 树	平衡树索引，所有叶结点等深，非叶结点只作导航	14
@@ -45,6 +49,8 @@ buffer tree	缓冲树	每个内部结点带缓冲区、批量下推更新的树	
 buffering	缓冲	把读出的块暂存于内存以服务后续请求的技术。	12
 bulk loading	批量装载	先排序再一次性建索引，避免逐项随机 I/O	14
 business intelligence (BI)	商业智能	与数据分析大体同义的宽泛说法	11
+business logic	业务逻辑	实现业务规则与计算的代码	9
+cache eviction	缓存淘汰	缓存满时按策略移除条目的过程	9
 cache line	缓存行	CPU 缓存与主存之间传输的连续字节块	13
 callable statement	可调用语句	用于调用 SQL 过程或函数的语句	5
 candidate key	候选码	不含仍是超码的真子集的超码	2
@@ -54,8 +60,11 @@ cascade	级联	把删除或更新传播到引用元组	4
 cascading revocation	级联收回	收回权限时连带收回经其转授的权限	4
 catalog	目录	命名层次的最上层，可包含模式	4
 centroid	质心	各维坐标取簇内所有点平均值的点	11
+certification authority	认证机构	签发并管理数字证书的机构	9
+challenge-response	质询-响应	服务器发出随机质询、客户端用密钥应答的认证方式	9
 check clause	check 子句	规定每个元组都必须满足的谓词	4
 classification	分类	预测新实例所属类别的任务	11
+clear text	明文	未加密的原始数据	9
 clob	clob	字符大对象类型（保留原文）	4
 closed addressing / closed hashing	闭地址法 / 闭散列	冲突时在桶内或溢出链中解决的散列方案	14
 cluster key	聚簇键	定义哪些记录存放在一起的属性	13
@@ -77,13 +86,17 @@ compression	压缩	缩减数据体积以节省空间与 I/O	13
 conceptual design	概念设计	用高层模型（如 E-R 模型）刻画企业数据	6
 concurrency-control manager	并发控制管理器	控制并发事务的相互作用	1
 confidence	置信度	前件为真时后件为真的比例	11
+connection pool	连接池	复用数据库连接的缓冲池，避免频繁建立连接	9
 consistency	一致性	事务保持数据库约束	1
 constraint	约束	对数据库状态施加的限制，违反约束的更新会被拒绝。	3
 containment relationship	包含关系	高层实体集包含低层实体集的关系	6
+cookie	Cookie	服务器存放在浏览器中的小段状态数据	9
 correlated subquery	相关子查询	使用外层查询相关名（如 exists 中的 S.course id）的子查询。	3
 correlation name	相关名	给关系起的替代名（如 T、S），亦称表别名、相关变量或元组变量。	3
 covering index	覆盖索引	额外存储非搜索码属性值，使查询无需回表	14
 cross join	交叉连接	笛卡尔积的同义表达，第 4 章介绍。	3
+cross-site request forgery	跨站请求伪造	诱使已登录用户的浏览器发出非预期请求	9
+cross-site scripting	跨站脚本	把脚本注入页面并在他人浏览器中执行	9
 cross-tab	交叉表	一个属性作列标题、另一个作行标题导出的表	11
 cross-tabulation	交叉表	行值与列值交叉汇总得到的表	5
 cube	立方体	按属性所有子集生成分组	5
@@ -132,6 +145,9 @@ derived attribute	派生属性	取值由其他属性计算得到的属性	6
 destination-driven architecture	目的驱动体系结构	由数据仓库周期性向数据源索取新数据	11
 dicing	切块	固定多个维取值时的切片	11
 dictionary	字典	存放元数据与约束名的系统表（数据字典）	4
+dictionary attack	字典攻击	逐一尝试常见口令以猜测用户口令	9
+digital certificate	数字证书	由认证机构签发、绑定身份与公钥的凭证	9
+digital signature	数字签名	用私钥生成、可用公钥验证的签名	9
 dimension attribute	维属性	度量与汇总结果据以分组、观察的维	11
 dimension table	维表	供事实表外码引用、描述维取值的表	11
 directory	目录	其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。	24
@@ -153,6 +169,7 @@ dynamic SQL	动态 SQL	在运行时构造并提交 SQL 语句	5
 elevator algorithm	电梯算法	磁盘臂像电梯一样来回扫描、沿途服务请求的调度算法。	12
 ELT	抽取-装载-变换	extract, load, transform，先装载后变换	11
 embedded SQL	嵌入式 SQL	在通用编程语言中直接书写 SQL	5
+encryption	加密	用密钥把明文变换为密文	9
 entity recognition	实体识别	识别文本中的实体提及并消歧	11
 entity set	实体集	具有相同性质（属性）的实体的集合	6
 entity-relationship model	实体-联系模型	用实体及实体间联系建模	1
@@ -178,6 +195,7 @@ file header	文件头	文件开头存放文件级信息的若干字节	13
 file manager	文件管理器	管理磁盘空间分配与文件结构	1
 file organization	文件组织	决定记录在文件中如何布局的方式	13
 file-processing system	文件处理系统	用操作系统文件保存记录	1
+fine-grained authorization	细粒度授权	授权到具体记录或字段	9
 first normal form	第一范式	所有属性的域都是原子的	7
 fixed-length record	定长记录	所有记录长度相同的文件	13
 flash memory	闪存	非易失半导体存储，分为 NOR 与 NAND 两类。	12
@@ -221,6 +239,7 @@ index-sequential file	索引顺序文件	按某搜索码顺序存储并带聚簇
 indirection table	间接表	存放指向各物理数组指针的表	13
 information extraction	信息抽取	从非结构化文本生成结构化信息	11
 information retrieval	信息检索	在非结构化文本中定位相关文档的技术	8
+initialization vector	初始化向量	分组加密时与首块异或的随机值	9
 inner join	内连接	只保留匹配元组的连接，与本章 where 匹配的语义一致。	3
 instance	实例	某一时刻数据库中的信息集合	1
 integrity constraint	完整性约束	数据库必须满足的条件，如主码、外码和 not null。	3
@@ -267,6 +286,7 @@ LRU	最近最少使用	淘汰最近最少被引用块的策略	13
 LSM tree	日志结构合并树	由内存树与多层磁盘树组成、写优化的索引	14
 magnetic disk	磁盘	数据长期在线存储的主要介质，亦称硬盘驱动器（HDD）。	12
 main-memory database	主存数据库	全部数据驻留内存并据此优化的数据库	13
+man-in-the-middle attack	中间人攻击	攻击者截获并可能篡改双方通信	9
 mapping cardinality	映射基数	一个实体能与多少实体通过联系集相关联	6
 materialized view	物化视图	结果被实际存储的视图。	3
 maximum margin line	最大间隔线	到两类最近点距离最大的分割线	11
@@ -302,6 +322,7 @@ node coalesce	结点合并	结点过空时与兄弟结点合并	14
 node split	结点分裂	结点过满时将其项分到两个结点	14
 non-volatile	非易失	断电后内容仍保留的性质，如闪存、磁盘、光盘、磁带。	12
 nonclustering index	非聚簇索引	搜索码顺序与文件顺序不一致的索引	14
+nonrepudiation	不可否认性	签名者事后无法否认其签名	9
 nonunique search key	非唯一搜索码	允许多个记录取同一值的搜索码	14
 normal form	范式	关系模式满足的一类约束条件	7
 normalization	规范化	把模式分解为满足某种范式的一系列模式	7
@@ -317,6 +338,7 @@ occupancy	占用率	结点中实际存放的项数与其容量的比值	14
 ODBC	ODBC	最初面向 C 语言的开放数据库连接 API	5
 OLAP	联机分析处理	online analytical processing，交互式多维分析	11
 on condition	on 条件	连接表达式中给出连接谓词的部分。	3
+one-time password	一次性口令	每次使用后即失效的口令	9
 online analytical processing，OLAP	联机分析处理		11
 online transaction processing	联机事务处理	大量用户、小量读写	1
 open addressing	开地址法	冲突时探测其他槽位的散列方案，不利于删除	14
@@ -351,12 +373,16 @@ predictive model	预测模型	由训练数据学得、用于预测新实例的�
 prefetching	预取	提前取入预期将要访问的数据。	12
 prefix compression	前缀压缩	非叶结点只存足以区分子树的关键码前缀	14
 prepared statement	预备语句	预先编译、可带参数的 SQL 语句	5
+presentation logic	表示逻辑	生成并格式化用户界面的代码	9
 primary index	主索引	聚簇索引的别名，不一定是主码上的索引	14
 primary key	主码	设计者选定的候选码	2
 primary key constraint	主码约束	主码所代表的现实世界约束	2
 primary storage	主存储器	层次结构中最快的存储，如高速缓存与主存。	12
+privacy	隐私	个人数据的收集、使用与保护	9
+private key	私钥	非对称加密中保密的密钥	9
 privilege	权限	具体的读、插、改、删等许可	4
 projection	投影	Π，保留指定属性并去除重复	2
+public key	公钥	非对称加密中公开的密钥	9
 quadratic split	二次分裂	R 树结点分裂启发式，耗时与条目数的平方成正比。	24
 quadtree	四叉树	每个结点把二维空间分为四个象限	14
 quaternary relationship set	四元联系集	涉及四个实体集的联系集	6
@@ -364,6 +390,7 @@ query	查询	请求检索信息的语句	1
 query language	查询语言	DML 中涉及检索的部分	1
 query optimization	查询优化	选择代价最低的求值计划	1
 query processor	查询处理器	编译并执行 DDL/DML	1
+query-result caching	查询结果缓存	缓存查询结果，减少重复计算与数据库访问	9
 R-tree	R 树	用包围盒组织空间对象的平衡树	14
 RAID	独立磁盘冗余阵列	redundant arrays of independent disks，用多盘冗余与并行提升可靠性和性能。	12
 range query	范围查询	检索搜索键值落在给定区间内的记录。	24
@@ -418,6 +445,7 @@ row-level authorization	行级授权	在元组（行）粒度上限制访问	4
 row-level trigger	行级触发器	对每个受影响的元组各执行一次	5
 row-oriented	行式	把元组所有属性存放在一起的布局	13
 row-oriented storage	行式存储	一个元组的所有属性连续存放	11
+salt	盐	加密口令时附加的随机值	9
 scalar subquery	标量子查询	只返回单个属性、单个元组的子查询，可出现在任何允许返回值表达式的位置。	3
 schema	模式	数据库的整体设计；与程序的变量声明类比	1
 schema diagram	模式图	显示关系、属性及主码外码的图形	2
@@ -434,6 +462,8 @@ semi-structured data	半结构化数据	模式灵活、结构可嵌套的数据�
 semi-structured data model	半结构化数据模型	同类数据项可有不同属性集	1
 sentiment analysis	情感分析	判定文本的正面、负面或中性倾向	11
 sequential file	顺序文件	按查找键顺序存放并用指针链接记录的文件	13
+servlet	Servlet	Java 中处理 HTTP 请求的服务端组件	9
+session	会话	同一用户多次请求之间保持的状态	9
 set difference	差	−，需相容关系	2
 set intersection	交	∩，需相容关系	2
 set null	置空	约束被违反时把引用字段置为空值	4
@@ -441,6 +471,7 @@ set operation	集合运算	union、intersect、except 等作用于关系的运�
 shadowing	影子	镜像的另一种叫法。	12
 shared lock	共享锁	允许多个进程同时持有的读锁	13
 single inheritance	单继承	一个子类只有一个父类	6
+single sign-on	单点登录	一次认证后访问多个应用	9
 skew	偏斜	记录在各桶间分布不均	14
 slicing	切片	固定某些维的取值以查看数据立方体的一部分	11
 slotted page	分槽页	用页头槽项间接定位块内变长记录的结构	13
@@ -456,6 +487,7 @@ spatial index	空间索引	为二维及以上空间数据建立的索引	14
 spatial join	空间连接	按空间相交条件做的连接；四叉树实现比 R 树简单。	24
 specialization	特化	在实体集内按区分特征划分出子实体集	6
 SQL environment	SQL 环境	每个连接对应的默认目录、模式与用户标识	4
+SQL injection	SQL 注入	把恶意 SQL 片段注入应用拼接的语句	9
 SSTable	排序字符串表	不可变的有序磁盘表，即本章写到磁盘的 L0 树；保留英文 SSTable。	24
 star schema	星形模式	一个事实表加多个维表构成的模式	11
 statement-level trigger	语句级触发器	对每条触发语句执行一次	5
@@ -475,6 +507,7 @@ superclass	超类	泛化得到的上层实体集	6
 superkey	超码	能唯一标识元组的属性集	2
 support	支持度	总体中同时满足前件与后件的比例	11
 support vector machine (SVM)	支持向量机	选择最大间隔线的分类器	11
+symmetric-key encryption	对称密钥加密	加密与解密使用同一密钥	9
 system catalog	系统目录	数据字典的另一种称呼	13
 table	表	关系在 SQL 与商用系统中的通常说法	2
 table function	表函数	返回一张表（多行）的函数	5
@@ -487,6 +520,7 @@ text mining	文本挖掘	把数据挖掘技术用于文本文档	11
 textual data	文本数据	以自然语言文本为主体的数据	8
 theta join	θ 连接	⋈_θ，带谓词 θ 的连接	2
 third normal form	第三范式	对每个非平凡函数依赖 α → β，α 是超码或 β 的每个属性都属于某个候选码	7
+three-layer architecture	三层体系结构	界面层、业务逻辑层与数据层的划分	9
 three-tier architecture	三层体系结构	客户端—应用服务器—数据库	1
 three-valued logic	三值逻辑	真值取 true、false、unknown 的逻辑体系。	3
 time interval	时间区间	由起止时间及其开闭性确定的时段	14
@@ -503,6 +537,8 @@ transition table	迁移表	触发器内引用受影响元组的临时表	5
 transitive closure	传递闭包	由关系反复复合得到的关系	5
 trigger	触发器	在指定事件发生时自动执行的动作	5
 tuple	元组	表中的一行	2
+two-factor authentication	双因素认证	结合口令与另一种凭证的认证	9
+two-layer architecture	两层体系结构	界面层直接访问数据层的结构	9
 two-tier architecture	两层体系结构	客户端应用直接调用数据库	1
 type inheritance	类型继承	子类型自动拥有父类型的属性与方法	8
 UML class diagram	UML 类图	用统一建模语言表示的类与关联	6
@@ -524,6 +560,7 @@ virtual private database (VPD)	虚拟专用数据库	Oracle 提供的行级授�
 volatile	易失	断电或系统崩溃后内容即丢失的性质，如主存。	12
 weak entity set	弱实体集	没有足够属性构成主码、依赖标识性实体集的实体集	6
 wear leveling	磨损均衡	把擦除操作均匀分布到各物理块，以延长闪存寿命。	12
+web service	Web 服务	通过 HTTP 暴露的、可供其他程序调用的服务	9
 window function	窗口函数	在一组相关行（窗口）上求值的函数	5
 with check option	检查选项	置于视图定义末尾，拒绝不满足 where 条件的插入或更新	4
 with clause	with 子句	为当前查询定义临时关系的子句，由 SQL:1999 引入。	3

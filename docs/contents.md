@@ -112,6 +112,19 @@ hide:
 <a href="../chapters/ch08/#84-空间数据">8.4 空间数据</a>
 <a href="../chapters/ch08/#85-小结">8.5 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch09/"><span class="toc-ch-no">第 9 章</span><span class="toc-ch-title">应用开发</span><span class="toc-ch-en">Application Development</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch09/#91-应用程序与用户界面">9.1 应用程序与用户界面</a>
+<a href="../chapters/ch09/#92-web-基础">9.2 Web 基础</a>
+<a href="../chapters/ch09/#93-servlet">9.3 Servlet</a>
+<a href="../chapters/ch09/#94-其他服务器端框架">9.4 其他服务器端框架</a>
+<a href="../chapters/ch09/#95-客户端代码与-web-服务">9.5 客户端代码与 Web 服务</a>
+<a href="../chapters/ch09/#96-应用体系结构">9.6 应用体系结构</a>
+<a href="../chapters/ch09/#97-应用性能">9.7 应用性能</a>
+<a href="../chapters/ch09/#98-应用安全">9.8 应用安全</a>
+<a href="../chapters/ch09/#99-加密及其应用">9.9 加密及其应用</a>
+<a href="../chapters/ch09/#910-小结">9.10 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-4">第四卷　数据分析</h2>

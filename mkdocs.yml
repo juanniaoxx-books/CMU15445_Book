@@ -82,6 +82,7 @@ nav:
       - 第 7 章　关系数据库设计: chapters/ch07.md
   - 第三卷　应用与大数据:
       - 第 8 章　复杂数据类型: chapters/ch08.md
+      - 第 9 章　应用开发: chapters/ch09.md
   - 第四卷　数据分析:
       - 第 11 章　数据分析: chapters/ch11.md
   - 第五卷　存储与索引:

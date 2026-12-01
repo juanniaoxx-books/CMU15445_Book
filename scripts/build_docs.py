@@ -48,6 +48,7 @@ CHAPTERS = [
     {"num": 6, "src": "c6.md", "vol": 1, "zh": "使用 E-R 模型的数据库设计", "en": "Database Design Using the E-R Model"},
     {"num": 7, "src": "c7.md", "vol": 1, "zh": "关系数据库设计", "en": "Relational Database Design"},
     {"num": 8, "src": "c8.md", "vol": 2, "zh": "复杂数据类型", "en": "Complex Data Types"},
+    {"num": 9, "src": "c9.md", "vol": 2, "zh": "应用开发", "en": "Application Development"},
     {"num": 11, "src": "c11.md", "vol": 3, "zh": "数据分析", "en": "Data Analytics"},
     {"num": 12, "src": "c12.md", "vol": 4, "zh": "物理存储系统", "en": "Physical Storage Systems"},
     {"num": 13, "src": "c13.md", "vol": 4, "zh": "数据存储结构", "en": "Data Storage Structures"},
