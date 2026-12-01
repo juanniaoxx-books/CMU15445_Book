@@ -86,6 +86,20 @@ hide:
 <a href="../chapters/ch06/#611-数据库设计的其他方面">6.11 数据库设计的其他方面</a>
 <a href="../chapters/ch06/#612-小结">6.12 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch07/"><span class="toc-ch-no">第 7 章</span><span class="toc-ch-title">关系数据库设计</span><span class="toc-ch-en">Relational Database Design</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch07/#71-好的关系设计的特征">7.1 好的关系设计的特征</a>
+<a href="../chapters/ch07/#72-用函数依赖进行分解">7.2 用函数依赖进行分解</a>
+<a href="../chapters/ch07/#73-范式">7.3 范式</a>
+<a href="../chapters/ch07/#74-函数依赖理论">7.4 函数依赖理论</a>
+<a href="../chapters/ch07/#75-用函数依赖进行分解的算法">7.5 用函数依赖进行分解的算法</a>
+<a href="../chapters/ch07/#76-用多值依赖进行分解">7.6 用多值依赖进行分解</a>
+<a href="../chapters/ch07/#77-更多范式">7.7 更多范式</a>
+<a href="../chapters/ch07/#78-原子域与第一范式">7.8 原子域与第一范式</a>
+<a href="../chapters/ch07/#79-数据库设计过程">7.9 数据库设计过程</a>
+<a href="../chapters/ch07/#710-时态数据建模">7.10 时态数据建模</a>
+<a href="../chapters/ch07/#711-小结">7.11 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-3">第三卷　数据分析</h2>

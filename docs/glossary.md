@@ -207,17 +207,26 @@ hide:
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
+| Armstrong&#x27;s axioms | Armstrong 公理 | 自反、增广、传递三条推理规则 | 7 |
+| attribute closure | 属性闭包 | 由属性集 α 在函数依赖集 F 下能推出的全部属性 | 7 |
 | attribute inheritance | 属性继承 | 子实体集自动拥有上层实体集的属性 | 6 |
 | binary relationship | 二元联系 | 涉及两个实体集的联系 | 6 |
+| Boyce-Codd normal form | BCNF | 对每个非平凡函数依赖 α → β，α 都是超码 | 7 |
+| canonical cover | 正则覆盖 | 与 F 等价、且右边单一且无冗余属性的最小依赖集 | 7 |
 | completeness constraint | 完备性约束 | 规定高层实体是否必须属于某个低层实体集 | 6 |
 | composite attribute | 复合属性 | 可再分为若干子属性的属性 | 6 |
 | conceptual design | 概念设计 | 用高层模型（如 E-R 模型）刻画企业数据 | 6 |
 | containment relationship | 包含关系 | 高层实体集包含低层实体集的关系 | 6 |
+| dependency preservation | 依赖保持 | 所有函数依赖都能在分解后的某个模式上检查 | 7 |
 | derived attribute | 派生属性 | 取值由其他属性计算得到的属性 | 6 |
 | discriminator | 分辨符 | 弱实体集用以区分同一标识实体下各实体的属性 | 6 |
 | disjoint specialization | 不相交特化 | 一个实体至多属于一个子实体集 | 6 |
 | entity set | 实体集 | 具有相同性质（属性）的实体的集合 | 6 |
 | existence dependent | 存在依赖 | 弱实体集的存在依赖于标识性实体集 | 6 |
+| extraneous attribute | 无关属性 | 可从函数依赖中删去而不改变闭包的属性 | 7 |
+| first normal form | 第一范式 | 所有属性的域都是原子的 | 7 |
+| fourth normal form | 第四范式 | 对每个非平凡多值依赖 α →→ β，α 是超码 | 7 |
+| functional dependency | 函数依赖 | 若两个元组在 α 上取值相同，则它们在 β 上也必相同，记作 α → β | 7 |
 | generalization | 泛化 | 把若干实体集的共同特征合并为上层实体集 | 6 |
 | identifying attribute | 标识属性 | 弱实体集主码中用于区分的属性 | 6 |
 | identifying entity set | 标识性实体集 | 弱实体集所依赖的强实体集 | 6 |
@@ -225,25 +234,36 @@ hide:
 | ISA relationship | ISA 联系 | 表示“是一种”的父类与子类联系 | 6 |
 | lattice | 格 | 多重继承形成的偏序结构 | 6 |
 | logical design | 逻辑设计 | 把概念模型映射为具体数据模型的模式 | 6 |
+| lossless decomposition | 无损分解 | 分解后自然连接能还原原关系，不丢失信息 | 7 |
+| lossy decomposition | 有损分解 | 分解后自然连接产生多余元组，丢失信息 | 7 |
 | mapping cardinality | 映射基数 | 一个实体能与多少实体通过联系集相关联 | 6 |
 | minimal superkey | 最小超码 | 不含多余属性的超码，即候选码 | 6 |
 | multiple inheritance | 多重继承 | 一个子类可以有多个父类，形成格 | 6 |
 | multivalued attribute | 多值属性 | 一个实体可以有多个取值的属性 | 6 |
+| multivalued dependency | 多值依赖 | α →→ β：α 的取值决定一组 β 值，与其余属性无关 | 7 |
+| multivalued dependency closure | 多值依赖闭包 | 由多值依赖集能推出的全部依赖 | 7 |
+| normal form | 范式 | 关系模式满足的一类约束条件 | 7 |
+| normalization | 规范化 | 把模式分解为满足某种范式的一系列模式 | 7 |
 | overlapping specialization | 重叠特化 | 一个实体可同时属于多个子实体集 | 6 |
 | partial participation | 部分参与 | 实体集中只有部分实体参与该联系集 | 6 |
 | physical design | 物理设计 | 决定数据在存储介质上的组织与访问方式 | 6 |
 | quaternary relationship set | 四元联系集 | 涉及四个实体集的联系集 | 6 |
 | redundancy | 冗余 | 模式或图中重复表达的信息 | 6 |
 | relationship set | 联系集 | 若干实体集之间的关联 | 6 |
+| repetition of information | 信息重复 | 同一事实在多个元组中重复出现，导致更新异常 | 7 |
 | role indicator | 角色指示符 | 在联系集上标明实体所扮演角色的记号 | 6 |
+| second normal form | 第二范式 | 每个非主属性都完全依赖于候选码 | 7 |
 | single inheritance | 单继承 | 一个子类只有一个父类 | 6 |
 | specialization | 特化 | 在实体集内按区分特征划分出子实体集 | 6 |
 | subclass | 子类 | 特化得到的下层实体集 | 6 |
 | superclass | 超类 | 泛化得到的上层实体集 | 6 |
 | ternary relationship | 三元联系 | 涉及三个实体集的联系 | 6 |
+| third normal form | 第三范式 | 对每个非平凡函数依赖 α → β，α 是超码或 β 的每个属性都属于某个候选码 | 7 |
 | time slot | 时间段 | 一节课的开始时间、结束时间与星期 | 6 |
 | total participation | 全部参与 | 实体集中的每个实体都参与该联系集 | 6 |
+| transaction time | 事务时间 | 事实被记录到数据库中的时间 | 7 |
 | UML class diagram | UML 类图 | 用统一建模语言表示的类与关联 | 6 |
+| valid time | 有效时间 | 事实在现实世界中成立的时间区间 | 7 |
 | weak entity set | 弱实体集 | 没有足够属性构成主码、依赖标识性实体集的实体集 | 6 |
 
 <h2 id="g-vol-3">第三卷　数据分析</h2>

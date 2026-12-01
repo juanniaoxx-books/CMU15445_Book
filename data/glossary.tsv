@@ -4,12 +4,14 @@ aggregate function	聚集函数	以值集合（或多重集）为输入、返回
 aggregation	聚集	在取值集合或分组上计算函数	2
 application server	应用服务器	承载业务逻辑的中间层	1
 arity	元数	关系的属性数目	2
+Armstrong's axioms	Armstrong 公理	自反、增广、传递三条推理规则	7
 assertion	断言	要求数据库始终满足的声明式谓词	4
 assignment	赋值	←，把表达式结果赋给临时关系变量	2
 association rule	关联规则	形如“若 A 则 B”的共现规则	11
 atomic domain	原子域	域中元素被视为不可再分的单位	2
 atomicity	原子性	全做或全不做	1
 attribute	属性	表中的一列	2
+attribute closure	属性闭包	由属性集 α 在函数依赖集 F 下能推出的全部属性	7
 attribute inheritance	属性继承	子实体集自动拥有上层实体集的属性	6
 authorization	授权	规定用户可执行何种访问	1
 authorization graph	授权图	表示权限传递关系的有向图	4
@@ -31,6 +33,7 @@ block-level striping	块级条带化	把逻辑块按 (i mod n) + 1 分散到多�
 Bloom filter	布隆过滤器	用位图高效判定某键不在某棵树中	14
 bottom-up construction	自底向上构造	由叶层逐层向上建树，用于初始为空的 B+ 树	14
 bounding box	包围盒	包含结点内全部对象的、平行于坐标轴的最小矩形	14
+Boyce-Codd normal form	BCNF	对每个非平凡函数依赖 α → β，α 都是超码	7
 bucket	桶	能存放一个或多个记录的存储单位	14
 bucket address table	桶地址表	可扩充散列中按散列前缀索引桶的表。	24
 bucket overflow	桶溢出	桶空间不足以容纳待插入记录	14
@@ -45,6 +48,7 @@ business intelligence (BI)	商业智能	与数据分析大体同义的宽泛说�
 cache line	缓存行	CPU 缓存与主存之间传输的连续字节块	13
 callable statement	可调用语句	用于调用 SQL 过程或函数的语句	5
 candidate key	候选码	不含仍是超码的真子集的超码	2
+canonical cover	正则覆盖	与 F 等价、且右边单一且无冗余属性的最小依赖集	7
 Cartesian product	笛卡尔积	×，元组拼接	2
 cascade	级联	把删除或更新传播到引用元组	4
 cascading revocation	级联收回	收回权限时连带收回经其转授的权限	4
@@ -123,6 +127,7 @@ degree	度	关系的度，即属性数目，与元数同义	2
 deletion entry	删除条目	插入 LSM 树以标记某索引条目被删除的条目。	24
 deletion entry / update entry	删除项 / 更新项	LSM 树中表示删除或更新的特殊索引项	14
 dense index	稠密索引	为文件中每个搜索码值都设一个索引项	14
+dependency preservation	依赖保持	所有函数依赖都能在分解后的某个模式上检查	7
 derived attribute	派生属性	取值由其他属性计算得到的属性	6
 destination-driven architecture	目的驱动体系结构	由数据仓库周期性向数据源索取新数据	11
 dicing	切块	固定多个维取值时的切片	11
@@ -163,6 +168,7 @@ existence dependent	存在依赖	弱实体集的存在依赖于标识性实体�
 extendible hashing	可扩充散列	通过分裂、合并桶并按需加倍桶地址表实现的动态散列。	24
 extent	区段	一次分配给文件的若干连续块。	12
 extract, transform and load，ETL	抽取-转换-装载		11
+extraneous attribute	无关属性	可从函数依赖中删去而不改变闭包的属性	7
 fact table	事实表	记录单个事件、通常极大的表	11
 false positive	假阳性	元素不在集合中，却被判定为“可能存在”。	24
 fanout	扇出	一个结点中指针（孩子）的数目	14
@@ -172,12 +178,14 @@ file header	文件头	文件开头存放文件级信息的若干字节	13
 file manager	文件管理器	管理磁盘空间分配与文件结构	1
 file organization	文件组织	决定记录在文件中如何布局的方式	13
 file-processing system	文件处理系统	用操作系统文件保存记录	1
+first normal form	第一范式	所有属性的域都是原子的	7
 fixed-length record	定长记录	所有记录长度相同的文件	13
 flash memory	闪存	非易失半导体存储，分为 NOR 与 NAND 两类。	12
 flash translation layer	闪存转换层	完成逻辑页到物理页映射与擦除管理的软件层。	12
 forced output	强制输出	为保证一致性而必须立即写盘的块输出	13
 foreign key	外码	引用另一关系主码的属性集	2
 foreign-key constraint	外码约束	外码取值必须存在于被引用关系的主码中	2
+fourth normal form	第四范式	对每个非平凡多值依赖 α →→ β，α 是超码	7
 fragmentation	碎片化	文件的块散布在磁盘各处，导致顺序访问需要多次寻道。	12
 frame	帧	缓冲区中存放一个块的槽位	13
 free list	空闲列表	把被删除记录串成链表以复用其空间	13
@@ -185,6 +193,7 @@ free space map	空闲空间图	按块记录空闲空间比例的数组	13
 fudge factor	修正因子	计算桶数 (n<sub>r</sub>/f<sub>r</sub>)(1 + d) 时的 d，通常约 0.2。	24
 full outer join	全外连接	同时保留两侧关系中的不匹配元组	4
 functional	函数式	以无副作用函数求值描述计算的查询语言类别	2
+functional dependency	函数依赖	若两个元组在 α 上取值相同，则它们在 β 上也必相同，记作 α → β	7
 fuzzy lookup	模糊查找	借助近似匹配纠正名称、地址等错误	11
 generalization	泛化	把若干实体集的共同特征合并为上层实体集	6
 global depth	全局深度	其他文献对本章 i 的称法，即桶地址表所用的散列位数。	24
@@ -248,6 +257,8 @@ log-structured merge tree，LSM tree	日志结构合并树		14
 logical design	逻辑设计	把概念模型映射为具体数据模型的模式	6
 logical level	逻辑层	描述存了什么数据及关系	1
 logical schema	逻辑模式	逻辑层的数据库设计	1
+lossless decomposition	无损分解	分解后自然连接能还原原关系，不丢失信息	7
+lossy decomposition	有损分解	分解后自然连接产生多余元组，丢失信息	7
 LRU	最近最少使用	淘汰最近最少被引用块的策略	13
 LSM tree	日志结构合并树	由内存树与多层磁盘树组成、写优化的索引	14
 magnetic disk	磁盘	数据长期在线存储的主要介质，亦称硬盘驱动器（HDD）。	12
@@ -273,6 +284,8 @@ multiset	多重集	允许包含重复元素的集合	2
 multiset relational algebra	多重集关系代数	允许重复的扩展关系代数，用于刻画 SQL 的语义。	3
 multitable clustering	多表聚簇	把多个关系的相关记录存于同一块	13
 multivalued attribute	多值属性	一个实体可以有多个取值的属性	6
+multivalued dependency	多值依赖	α →→ β：α 的取值决定一组 β 值，与其余属性无关	7
+multivalued dependency closure	多值依赖闭包	由多值依赖集能推出的全部依赖	7
 naive Bayes	朴素贝叶斯	假定属性分布相互独立的贝叶斯分类器	11
 naive users	普通用户	通过预定义界面交互	1
 NAND flash	NAND 闪存	主要用于数据存储的闪存变体，按页读取。	12
@@ -286,6 +299,8 @@ node split	结点分裂	结点过满时将其项分到两个结点	14
 non-volatile	非易失	断电后内容仍保留的性质，如闪存、磁盘、光盘、磁带。	12
 nonclustering index	非聚簇索引	搜索码顺序与文件顺序不一致的索引	14
 nonunique search key	非唯一搜索码	允许多个记录取同一值的搜索码	14
+normal form	范式	关系模式满足的一类约束条件	7
+normalization	规范化	把模式分解为满足某种范式的一系列模式	7
 not null	非空	禁止属性取空值的约束	4
 null	空值	表示取值未知或不存在	2
 null bitmap	空值位图	指出记录中哪些属性为空值	13
@@ -370,6 +385,7 @@ relationship set	联系集	若干实体集之间的关联	6
 rename	更名	ρ，为关系或属性命名	2
 reordering of writes	写重排	实际写盘顺序与逻辑写顺序不同	13
 reorganization	重组	重建文件或索引以恢复顺序性与空间利用率	14
+repetition of information	信息重复	同一事实在多个元组中重复出现，导致更新异常	7
 replacement strategy	替换策略	决定淘汰哪个块的规则	13
 report generator	报表生成器	从数据库生成格式化汇总报表的工具	11
 restrict	限制	存在级联影响时拒绝收回操作	4
@@ -397,6 +413,7 @@ schema	模式	数据库的整体设计；与程序的变量声明类比	1
 schema diagram	模式图	显示关系、属性及主码外码的图形	2
 scrubbing	清洗	空闲时扫描所有扇区，发现不可读扇区即从其余磁盘恢复。	12
 search key	查找键	用于决定顺序文件记录顺序的属性或属性集	13
+second normal form	第二范式	每个非主属性都完全依赖于候选码	7
 secondary index	辅助索引	非聚簇索引的别称，必须稠密	14
 secondary storage / online storage	辅助存储器／联机存储器	层次结构中的下一层，如闪存与磁盘。	12
 section	课程段	课程的一次单独开设	2
@@ -456,6 +473,7 @@ tertiary storage / offline storage	第三级存储器／脱机存储器	层次�
 test set	测试集	用于检验模型预测效果的实例集合	11
 text mining	文本挖掘	把数据挖掘技术用于文本文档	11
 theta join	θ 连接	⋈_θ，带谓词 θ 的连接	2
+third normal form	第三范式	对每个非平凡函数依赖 α → β，α 是超码或 β 的每个属性都属于某个候选码	7
 three-tier architecture	三层体系结构	客户端—应用服务器—数据库	1
 three-valued logic	三值逻辑	真值取 true、false、unknown 的逻辑体系。	3
 time interval	时间区间	由起止时间及其开闭性确定的时段	14
@@ -466,6 +484,7 @@ total participation	全部参与	实体集中的每个实体都参与该联系�
 track	磁道	盘片表面逻辑划分出的同心圆。	12
 training set	训练集	类别已知、用于学习模型的实例集合	11
 transaction	事务	执行单一逻辑功能的操作集合	1
+transaction time	事务时间	事实被记录到数据库中的时间	7
 transfer rate	传输速率	数据从磁盘检索或存入磁盘的速率。	12
 transition table	迁移表	触发器内引用受影响元组的临时表	5
 transitive closure	传递闭包	由关系反复复合得到的关系	5
@@ -481,6 +500,7 @@ updatable view	可更新视图	允许在其上执行插入、更新、删除的�
 update entry	更新条目	插入 LSM 树以表示更新的条目，查找时返回其最新值。	24
 user-defined type	用户定义类型	用 create type 定义的类型	4
 using clause	using 子句	连接表达式中指定同名连接属性的子句。	3
+valid time	有效时间	事实在现实世界中成立的时间区间	7
 variable-length record	变长记录	含变长字段或重复字段、长度可变的记录	13
 vector processing	向量处理	一条 CPU 指令并行作用于多个数组元素	13
 view	视图	由查询定义的虚关系，其定义由 SQL DDL 中的命令给出。	3

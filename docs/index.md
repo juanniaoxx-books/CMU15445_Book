@@ -13,12 +13,12 @@ hide:
 <div class="cover-meta">
 <span>亚伯拉罕·西尔伯沙茨（Abraham Silberschatz）</span><span>亨利·F·科思（Henry F. Korth）</span><br>
 <span>S. 苏达尔尚（S. Sudarshan）</span><span>著</span><br>
-第七版 · McGraw-Hill, 2020 · 中文译注 · 十一章选译
+第七版 · McGraw-Hill, 2020 · 中文译注 · 十二章选译
 </div>
 <div class="vol-grid">
 <!-- VOLUMES:START -->
 <a class="vol-card" href="chapters/ch01/"><div class="vol-no">第一卷</div><div class="vol-title">关系模型与 SQL</div><div class="vol-en">Relational Model and SQL</div><div class="vol-chap">第 1 章　引言<br>第 2 章　关系模型简介<br>第 3 章　SQL 简介<br>第 4 章　中级 SQL<br>第 5 章　高级 SQL</div></a>
-<a class="vol-card" href="chapters/ch06/"><div class="vol-no">第二卷</div><div class="vol-title">数据库设计</div><div class="vol-en">Database Design</div><div class="vol-chap">第 6 章　使用 E-R 模型的数据库设计</div></a>
+<a class="vol-card" href="chapters/ch06/"><div class="vol-no">第二卷</div><div class="vol-title">数据库设计</div><div class="vol-en">Database Design</div><div class="vol-chap">第 6 章　使用 E-R 模型的数据库设计<br>第 7 章　关系数据库设计</div></a>
 <a class="vol-card" href="chapters/ch11/"><div class="vol-no">第三卷</div><div class="vol-title">数据分析</div><div class="vol-en">Data Analytics</div><div class="vol-chap">第 11 章　数据分析</div></a>
 <a class="vol-card" href="chapters/ch12/"><div class="vol-no">第四卷</div><div class="vol-title">存储与索引</div><div class="vol-en">Storage and Indexing</div><div class="vol-chap">第 12 章　物理存储系统<br>第 13 章　数据存储结构<br>第 14 章　索引</div></a>
 <a class="vol-card" href="chapters/ch24/"><div class="vol-no">第五卷</div><div class="vol-title">高级专题</div><div class="vol-en">Advanced Topics</div><div class="vol-chap">第 24 章　高级索引技术</div></a>
@@ -26,7 +26,7 @@ hide:
 </div>
 <div class="cover-stats">
 <!-- STATS:START -->
-<span><b>11</b> 章</span><span><b>90</b> 节</span><span><b>23.7</b> 万字</span><span><b>152</b> 幅插图</span><span><b>41</b> 张表格</span>
+<span><b>12</b> 章</span><span><b>101</b> 节</span><span><b>26.8</b> 万字</span><span><b>169</b> 幅插图</span><span><b>41</b> 张表格</span>
 <!-- STATS:END -->
 </div>
 <div class="cover-actions">
