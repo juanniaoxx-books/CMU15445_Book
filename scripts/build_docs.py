@@ -300,7 +300,8 @@ def build_contents(info):
         "",
         "# 完整目录",
         "",
-        '<p class="page-lead">全书九章，按四卷编排。点击章名进入正文，点击节名直达该节。</p>',
+        '<p class="page-lead">全书 %d 章、%d 卷。点击章名进入正文，点击节名直达该节。</p>'
+        % (len(CHAPTERS), len(VOLUMES)),
         "",
     ]
     for vi, vol in enumerate(VOLUMES):

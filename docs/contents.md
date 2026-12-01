@@ -6,7 +6,7 @@ hide:
 
 # 完整目录
 
-<p class="page-lead">全书九章，按四卷编排。点击章名进入正文，点击节名直达该节。</p>
+<p class="page-lead">全书 26 章、9 卷。点击章名进入正文，点击节名直达该节。</p>
 
 <div class="toc-vol">
 <h2 id="vol-1">第一卷　关系模型与 SQL</h2>
