@@ -305,7 +305,27 @@ def build_contents(info):
 
 
 def build_glossary():
-    seen = set()
+    """由 data/glossary.tsv 生成附录术语表：按卷分组、英文排序。"""
+    src = ROOT / "data" / "glossary.tsv"
+    rows = []
+    if src.exists():
+        for line in src.read_text(encoding="utf-8").splitlines()[1:]:
+            cells = line.split("\t")
+            if len(cells) < 4:
+                continue
+            en, zh, note, ch = cells[0].strip(), cells[1].strip(), cells[2].strip(), cells[3].strip()
+            try:
+                ch_num = int(ch)
+            except ValueError:
+                ch_num = 0
+            rows.append((en, zh, note, ch_num))
+
+    chapter_vol = {c["num"]: c["vol"] for c in CHAPTERS}
+    groups = {}
+    for en, zh, note, ch_num in rows:
+        vol = chapter_vol.get(ch_num, 0)
+        groups.setdefault(vol, []).append((en, zh, note, ch_num))
+
     blocks = [
         "---",
         "title: 术语表",
@@ -315,33 +335,29 @@ def build_glossary():
         "",
         "# 术语表",
         "",
-        '<p class="page-lead">按卷汇集正文中首次出现时以「中文（English）」标注的术语。</p>',
+        '<p class="page-lead">全书术语按卷汇集，卷内按英文条目排序；「章」列为该词首次出现的章节，'
+        "说明中的「—」表示该词条来自正文标注、暂未单独释义。</p>",
         "",
     ]
     for vi, vol in enumerate(VOLUMES):
-        chapters = [c for c in CHAPTERS if c["vol"] == vi]
-        entries = []
-        for ch in chapters:
-            text = (ROOT / ch["src"]).read_text(encoding="utf-8")
-            for m in TERM_RE.finditer(text):
-                zh = m.group(1).strip()
-                en = m.group(2).strip().rstrip("，,")
-                if zh in seen or len(zh) < 2:
-                    continue
-                seen.add(zh)
-                entries.append((zh, en, ch))
+        entries = groups.get(vi)
         if not entries:
             continue
         blocks.append('<h2 id="g-vol-%d">%s　%s</h2>' % (vi + 1, vol["no"], html.escape(vol["zh"])))
-        blocks.append('<div class="glossary-grid">')
-        for zh, en, ch in entries:
+        blocks.append("")
+        blocks.append("| English | 中文 | 说明 | 章 |")
+        blocks.append("|---|---|---|---|")
+        for en, zh, note, ch_num in sorted(entries, key=lambda r: r[0].lower()):
             blocks.append(
-                '<div class="gloss-item"><div class="g-head">'
-                '<span class="g-zh">%s</span><span class="g-en">%s</span></div>'
-                '<div class="g-src">第 %d 章　%s</div></div>'
-                % (html.escape(zh), html.escape(en), ch["num"], html.escape(ch["zh"]))
+                "| %s | %s | %s | %s |"
+                % (
+                    html.escape(en).replace("|", "\\|"),
+                    html.escape(zh).replace("|", "\\|"),
+                    (html.escape(note) if note else "—").replace("|", "\\|"),
+                    ch_num or "—",
+                )
             )
-        blocks.append("</div>")
+        blocks.append("")
     return "\n".join(blocks)
 
 

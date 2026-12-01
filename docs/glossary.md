@@ -6,170 +6,482 @@ hide:
 
 # 术语表
 
-<p class="page-lead">按卷汇集正文中首次出现时以「中文（English）」标注的术语。</p>
+<p class="page-lead">全书术语按卷汇集，卷内按英文条目排序；「章」列为该词首次出现的章节，说明中的「—」表示该词条来自正文标注、暂未单独释义。</p>
 
 <h2 id="g-vol-1">第一卷　关系模型与 SQL</h2>
-<div class="glossary-grid">
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库管理系统</span><span class="g-en">database-management system, DBMS</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库</span><span class="g-en">database</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据模型</span><span class="g-en">data model</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">实例</span><span class="g-en">instance</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">模式</span><span class="g-en">schema</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据定义语言</span><span class="g-en">data-definition language, DDL</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据操纵语言</span><span class="g-en">data-manipulation language, DML</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">原子性</span><span class="g-en">atomicity</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">一致性</span><span class="g-en">consistency</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">持久性</span><span class="g-en">durability</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">两层体系结构</span><span class="g-en">two-tier architecture</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">三层体系结构</span><span class="g-en">three-tier architecture</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库管理员</span><span class="g-en">database administrator, DBA</span></div><div class="g-src">第 1 章　引言</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">关系数据库</span><span class="g-en">relational database</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">元组</span><span class="g-en">tuple</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">关系</span><span class="g-en">relation，即表</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">属性</span><span class="g-en">attribute，即列</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">空值</span><span class="g-en">null</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库模式</span><span class="g-en">database schema</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库实例</span><span class="g-en">database instance</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">关系模式</span><span class="g-en">relation schema</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">超码</span><span class="g-en">superkey</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">候选码</span><span class="g-en">candidate key</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">主码</span><span class="g-en">primary key</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">外码约束</span><span class="g-en">foreign-key constraint</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">参照完整性约束</span><span class="g-en">referential-integrity constraint</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">查询语言</span><span class="g-en">query language</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">关系代数</span><span class="g-en">relational algebra</span></div><div class="g-src">第 2 章　关系模型简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">完整性约束</span><span class="g-en">integrity constraint</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">视图</span><span class="g-en">view</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">外码</span><span class="g-en">foreign key</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">外连接</span><span class="g-en">outer join</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">未知</span><span class="g-en">unknown</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">聚集函数</span><span class="g-en">aggregate function</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">子查询</span><span class="g-en">subquery</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">相关子查询</span><span class="g-en">correlated subquery</span></div><div class="g-src">第 3 章　SQL 简介</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">自然连接</span><span class="g-en">natural join</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">连接条件</span><span class="g-en">join condition</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">内连接</span><span class="g-en">inner join</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">物化视图</span><span class="g-en">materialized view</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">事务</span><span class="g-en">transaction</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">断言</span><span class="g-en">assertion</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">索引</span><span class="g-en">index</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">授权</span><span class="g-en">authorization</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">权限</span><span class="g-en">privilege</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">角色</span><span class="g-en">role</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">动态 SQL</span><span class="g-en">dynamic SQL</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">嵌入式 SQL</span><span class="g-en">embedded SQL</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">结果集</span><span class="g-en">result set</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">预备语句</span><span class="g-en">prepared statement</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">SQL 注入</span><span class="g-en">SQL injection</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">可更新结果集</span><span class="g-en">updatable result set</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">定位器</span><span class="g-en">locator</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">行集</span><span class="g-en">row set</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">开放数据库互连</span><span class="g-en">Open Database Connectivity，ODBC</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">一致性级别</span><span class="g-en">conformance level</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">调用级接口</span><span class="g-en">call level interface，CLI</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">宿主语言</span><span class="g-en">host language</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">游标</span><span class="g-en">cursor</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">存储过程</span><span class="g-en">stored procedure</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">用户定义函数</span><span class="g-en">user-defined function</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">表函数</span><span class="g-en">table function</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">参数化视图</span><span class="g-en">parameterized view</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">持久存储模块</span><span class="g-en">Persistent Storage Module，PSM</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">复合语句</span><span class="g-en">compound statement</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">异常处理器</span><span class="g-en">exception handler</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">命令式编程语言</span><span class="g-en">imperative programming language</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">进程间通信</span><span class="g-en">interprocess communication</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">沙箱</span><span class="g-en">sandbox</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">外部语言例程</span><span class="g-en">external language routine</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">公共语言运行库</span><span class="g-en">Common Language Runtime，CLR</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">触发器</span><span class="g-en">trigger</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">事件</span><span class="g-en">event</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">条件</span><span class="g-en">condition</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">过渡变量</span><span class="g-en">transition variable</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">过渡表</span><span class="g-en">transition table</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">语句级触发器</span><span class="g-en">statement trigger</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">行级触发器</span><span class="g-en">row trigger</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">副本</span><span class="g-en">replica，也称复制品</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库复制</span><span class="g-en">database replication</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">传递闭包</span><span class="g-en">transitive closure</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">不动点</span><span class="g-en">fixed point</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">单调的</span><span class="g-en">monotonic</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">窗口</span><span class="g-en">window</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">交叉表</span><span class="g-en">cross-tabulation，简称 cross-tab</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">透视属性</span><span class="g-en">pivot attribute</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
-</div>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| aggregate function | 聚集函数 | 以值集合（或多重集）为输入、返回单个值的函数，如 avg、min、max、sum、count。 | 3 |
+| aggregation | 聚集 | 在取值集合或分组上计算函数 | 2 |
+| application server | 应用服务器 | 承载业务逻辑的中间层 | 1 |
+| arity | 元数 | 关系的属性数目 | 2 |
+| assertion | 断言 | 要求数据库始终满足的声明式谓词 | 4 |
+| assignment | 赋值 | ←，把表达式结果赋给临时关系变量 | 2 |
+| atomic domain | 原子域 | 域中元素被视为不可再分的单位 | 2 |
+| atomicity | 原子性 | 全做或全不做 | 1 |
+| attribute | 属性 | 表中的一列 | 2 |
+| authorization | 授权 | 规定用户可执行何种访问 | 1 |
+| authorization graph | 授权图 | 表示权限传递关系的有向图 | 4 |
+| blob | blob | 二进制大对象类型（保留原文） | 4 |
+| buffer manager | 缓冲区管理器 | 在磁盘与主存间搬运并缓存数据 | 1 |
+| callable statement | 可调用语句 | 用于调用 SQL 过程或函数的语句 | 5 |
+| candidate key | 候选码 | 不含仍是超码的真子集的超码 | 2 |
+| Cartesian product | 笛卡尔积 | ×，元组拼接 | 2 |
+| cascade | 级联 | 把删除或更新传播到引用元组 | 4 |
+| cascading revocation | 级联收回 | 收回权限时连带收回经其转授的权限 | 4 |
+| catalog | 目录 | 命名层次的最上层，可包含模式 | 4 |
+| check clause | check 子句 | 规定每个元组都必须满足的谓词 | 4 |
+| clob | clob | 字符大对象类型（保留原文） | 4 |
+| commit | 提交 | 使事务的更新在数据库中永久化 | 4 |
+| compatible relation | 相容关系 | 属性数目相同且对应属性类型相同的关系 | 2 |
+| composition | 复合 | 把关系运算组合成关系代数表达式 | 2 |
+| concurrency-control manager | 并发控制管理器 | 控制并发事务的相互作用 | 1 |
+| consistency | 一致性 | 事务保持数据库约束 | 1 |
+| constraint | 约束 | 对数据库状态施加的限制，违反约束的更新会被拒绝。 | 3 |
+| correlated subquery | 相关子查询 | 使用外层查询相关名（如 exists 中的 S.course id）的子查询。 | 3 |
+| correlation name | 相关名 | 给关系起的替代名（如 T、S），亦称表别名、相关变量或元组变量。 | 3 |
+| cross join | 交叉连接 | 笛卡尔积的同义表达，第 4 章介绍。 | 3 |
+| cross-tabulation | 交叉表 | 行值与列值交叉汇总得到的表 | 5 |
+| cube | 立方体 | 按属性所有子集生成分组 | 5 |
+| current role | 当前角色 | 会话中作为授权者的角色 | 4 |
+| data abstraction | 数据抽象 | 隐藏存储与维护细节 | 1 |
+| data analytics | 数据分析 | 处理数据以得出结论 | 1 |
+| data definition language (DDL) | 数据定义语言 | 定义、删除和修改关系模式的命令集合。 | 3 |
+| data dictionary | 数据字典 | 存放元数据的系统表 | 1 |
+| data inconsistency | 数据不一致 | 同一数据的多个副本不相符 | 1 |
+| data manipulation language (DML) | 数据操纵语言 | 查询、插入、删除和修改元组的命令集合。 | 3 |
+| data mining | 数据挖掘 | 知识发现与大规模高效实现 | 1 |
+| data model | 数据模型 | 描述数据、关系、语义与约束的概念工具 | 1 |
+| data redundancy | 数据冗余 | 同一信息在多地重复 | 1 |
+| data type | 数据类型 | char、varchar、int、numeric 等属性取值类型。 | 3 |
+| data-definition language (DDL) | 数据定义语言 | 指定模式与数据属性 | 1 |
+| data-definition language, DDL | 数据定义语言 | — | 1 |
+| data-manipulation language (DML) | 数据操纵语言 | 表达查询与更新 | 1 |
+| data-manipulation language, DML | 数据操纵语言 | — | 1 |
+| database | 数据库 | 通常指 DBMS 所管理的数据集合 | 1 |
+| database administrator (DBA) | 数据库管理员 | 对系统拥有集中控制权 | 1 |
+| database administrator, DBA | 数据库管理员 | — | 1 |
+| database instance | 数据库实例 | 数据库在某一时刻的数据快照 | 2 |
+| database schema | 数据库模式 | 数据库的逻辑设计 | 2 |
+| database-management system (DBMS) | 数据库管理系统 | 相互关联的数据集合 + 访问这些数据的程序 | 1 |
+| database-management system, DBMS | 数据库管理系统 | — | 1 |
+| declarative | 声明式 | 只描述所需信息的查询语言类别 | 2 |
+| degree | 度 | 关系的度，即属性数目，与元数同义 | 2 |
+| dictionary | 字典 | 存放元数据与约束名的系统表（数据字典） | 4 |
+| distinct type | distinct 类型 | 不允许隐式相互赋值的用户定义类型 | 4 |
+| domain | 域 | 属性所允许取值的集合 | 2 |
+| domain constraint | 域约束 | 属性取值必须属于其域 | 1 |
+| duplicate | 重复 | 关系或结果中出现的相同元组；SQL 默认保留重复，可用 distinct 消除。 | 3 |
+| durability | 持久性 | 提交后的结果持久保留 | 1 |
+| dynamic SQL | 动态 SQL | 在运行时构造并提交 SQL 语句 | 5 |
+| embedded SQL | 嵌入式 SQL | 在通用编程语言中直接书写 SQL | 5 |
+| entity-relationship model | 实体-联系模型 | 用实体及实体间联系建模 | 1 |
+| evaluation plan | 求值计划 | 查询的底层执行指令序列 | 1 |
+| eventual consistency | 最终一致性 | 副本最终收敛 | 1 |
+| except | 差 | 出现在第一个输入而不出现在第二个输入中的元组；except all 按重复数目之差保留重复。 | 3 |
+| file manager | 文件管理器 | 管理磁盘空间分配与文件结构 | 1 |
+| file-processing system | 文件处理系统 | 用操作系统文件保存记录 | 1 |
+| foreign key | 外码 | 引用另一关系主码的属性集 | 2 |
+| foreign-key constraint | 外码约束 | 外码取值必须存在于被引用关系的主码中 | 2 |
+| full outer join | 全外连接 | 同时保留两侧关系中的不匹配元组 | 4 |
+| functional | 函数式 | 以无副作用函数求值描述计算的查询语言类别 | 2 |
+| grant | 授予 | 把权限赋予用户或角色 | 4 |
+| group by | 分组 | 按指定属性把元组划入若干分组的子句。 | 3 |
+| having clause | having 子句 | 在分组形成之后对分组施加条件的子句，其中可以使用聚集函数。 | 3 |
+| imperative | 命令式 | 以运算序列描述计算的查询语言类别 | 2 |
+| index | 索引 | 指向数据项的辅助数据结构 | 1 |
+| inner join | 内连接 | 只保留匹配元组的连接，与本章 where 匹配的语义一致。 | 3 |
+| instance | 实例 | 某一时刻数据库中的信息集合 | 1 |
+| integrity constraint | 完整性约束 | 数据库必须满足的条件，如主码、外码和 not null。 | 3 |
+| intersect | 交 | 两个关系元组的交集；intersect all 按重复数目的较小者保留重复。 | 3 |
+| JDBC | JDBC | Java 语言的数据库访问 API | 5 |
+| join | 连接 | ⋈，选择与笛卡尔积的合并 | 2 |
+| join condition | 连接条件 | 规定被连接元组如何匹配的谓词 | 4 |
+| join type | 连接类型 | 内连接与左外连接、右外连接、全外连接 | 4 |
+| key | 码 | 主码、候选码、超码的统称 | 2 |
+| large object | 大对象 | 存放照片、图像、视频等大数据项的类型 | 4 |
+| left outer join | 左外连接 | 只保留左侧关系中的不匹配元组 | 4 |
+| logical level | 逻辑层 | 描述存了什么数据及关系 | 1 |
+| logical schema | 逻辑模式 | 逻辑层的数据库设计 | 1 |
+| materialized view | 物化视图 | 结果被实际存储的视图。 | 3 |
+| metadata | 元数据 | 关于数据的数据 | 1 |
+| multiset | 多重集 | 允许包含重复元素的集合 | 2 |
+| multiset relational algebra | 多重集关系代数 | 允许重复的扩展关系代数，用于刻画 SQL 的语义。 | 3 |
+| naive users | 普通用户 | 通过预定义界面交互 | 1 |
+| natural join | 自然连接 | 对公共属性取相等值的隐式连接 | 2 |
+| nested subquery | 嵌套子查询 | 出现在外层查询 where 或 from 等子句中的子查询。 | 3 |
+| no action | 无动作 | 约束被违反时不采取补救动作 | 4 |
+| not null | 非空 | 禁止属性取空值的约束 | 4 |
+| null | 空值 | 表示取值未知或不存在 | 2 |
+| object-based data model | 基于对象的数据模型 | 融合封装、方法与对象标识 | 1 |
+| ODBC | ODBC | 最初面向 C 语言的开放数据库连接 API | 5 |
+| on condition | on 条件 | 连接表达式中给出连接谓词的部分。 | 3 |
+| online transaction processing | 联机事务处理 | 大量用户、小量读写 | 1 |
+| ordering | 排序 | 用 order by 子句按属性升序或降序排列结果元组。 | 3 |
+| outer join | 外连接 | 用空值保留未匹配元组 | 2 |
+| pattern matching | 模式匹配 | 用 like 运算符与 %、_ 通配符对字符串进行的匹配。 | 3 |
+| physical data independence | 物理数据独立性 | 应用不依赖物理模式 | 1 |
+| physical level | 物理层 | 描述数据实际如何存储 | 1 |
+| physical schema | 物理模式 | 物理层的数据库设计 | 1 |
+| pivot | 透视 | 把某一属性的取值转为结果中的列 | 5 |
+| prepared statement | 预备语句 | 预先编译、可带参数的 SQL 语句 | 5 |
+| primary key | 主码 | 设计者选定的候选码 | 2 |
+| primary key constraint | 主码约束 | 主码所代表的现实世界约束 | 2 |
+| privilege | 权限 | 具体的读、插、改、删等许可 | 4 |
+| projection | 投影 | Π，保留指定属性并去除重复 | 2 |
+| query | 查询 | 请求检索信息的语句 | 1 |
+| query language | 查询语言 | DML 中涉及检索的部分 | 1 |
+| query optimization | 查询优化 | 选择代价最低的求值计划 | 1 |
+| query processor | 查询处理器 | 编译并执行 DDL/DML | 1 |
+| ranking | 排名 | 用 rank、dense_rank、row_number 等为行排序编号 | 5 |
+| recovery manager | 恢复管理器 | 检测故障并恢复数据库 | 1 |
+| recursive view | 递归视图 | 在定义中引用自身的视图 | 5 |
+| referenced relation | 被引用关系 | 被外码引用的关系 r₂ | 2 |
+| referencing relation | 引用关系 | 含有外码的关系 r₁ | 2 |
+| referential integrity | 参照完整性 | 外码值必须存在于被参照关系中 | 1 |
+| referential integrity constraint | 参照完整性约束 | — | 4 |
+| referential-integrity constraint | 参照完整性约束 | — | 2 |
+| relation | 关系 | 表和关系是同义词 | 2 |
+| relation instance | 关系实例 | 关系在某一时刻所含的一组元组 | 2 |
+| relation schema | 关系模式 | 关系的逻辑设计，含属性及其域 | 2 |
+| relational algebra | 关系代数 | 以关系为输入输出的一组运算 | 2 |
+| relational database | 关系数据库 | — | 2 |
+| relational model | 关系模型 | 用表（关系）表示数据 | 1 |
+| rename | 更名 | ρ，为关系或属性命名 | 2 |
+| restrict | 限制 | 存在级联影响时拒绝收回操作 | 4 |
+| result set | 结果集 | 查询返回的元组集合，可逐行取用 | 5 |
+| revoke | 收回 | 撤销先前授予的权限 | 4 |
+| right outer join | 右外连接 | 只保留右侧关系中的不匹配元组 | 4 |
+| role | 角色 | 一组权限的集合，可授予用户或其他角色 | 4 |
+| rollback | 回滚 | 撤销事务已执行的全部更新 | 4 |
+| rollup | 上卷 | 按属性前缀逐层生成分组 | 5 |
+| row constructor | 行构造器 | (v1, …, vn) 形式的元组记法，可用于元组比较与 in 测试。 | 3 |
+| row-level authorization | 行级授权 | 在元组（行）粒度上限制访问 | 4 |
+| row-level trigger | 行级触发器 | 对每个受影响的元组各执行一次 | 5 |
+| scalar subquery | 标量子查询 | 只返回单个属性、单个元组的子查询，可出现在任何允许返回值表达式的位置。 | 3 |
+| schema | 模式 | 数据库的整体设计；与程序的变量声明类比 | 1 |
+| schema diagram | 模式图 | 显示关系、属性及主码外码的图形 | 2 |
+| section | 课程段 | 课程的一次单独开设 | 2 |
+| selection | 选择 | σ，按谓词选出元组 | 2 |
+| semi-structured data model | 半结构化数据模型 | 同类数据项可有不同属性集 | 1 |
+| set difference | 差 | −，需相容关系 | 2 |
+| set intersection | 交 | ∩，需相容关系 | 2 |
+| set null | 置空 | 约束被违反时把引用字段置为空值 | 4 |
+| set operation | 集合运算 | union、intersect、except 等作用于关系的运算。 | 3 |
+| sophisticated users | 熟练用户 | 用查询语言或分析工具交互 | 1 |
+| SQL environment | SQL 环境 | 每个连接对应的默认目录、模式与用户标识 | 4 |
+| statement-level trigger | 语句级触发器 | 对每条触发语句执行一次 | 5 |
+| storage manager | 存储管理器 | 底层数据与应用程序/查询之间的接口 | 1 |
+| stored procedure | 存储过程 | 存储在数据库中、可被调用的过程 | 5 |
+| string operation | 字符串运算 | 连接、取子串、求长度、大小写转换、trim 等字符串函数以及 like 匹配。 | 3 |
+| subquery | 子查询 | 嵌套在另一个查询内部的 select-from-where 表达式。 | 3 |
+| subschema | 子模式 | 视图层的模式 | 1 |
+| superkey | 超码 | 能唯一标识元组的属性集 | 2 |
+| table | 表 | 关系在 SQL 与商用系统中的通常说法 | 2 |
+| table function | 表函数 | 返回一张表（多行）的函数 | 5 |
+| theta join | θ 连接 | ⋈_θ，带谓词 θ 的连接 | 2 |
+| three-tier architecture | 三层体系结构 | 客户端—应用服务器—数据库 | 1 |
+| three-valued logic | 三值逻辑 | 真值取 true、false、unknown 的逻辑体系。 | 3 |
+| transaction | 事务 | 执行单一逻辑功能的操作集合 | 1 |
+| transition table | 迁移表 | 触发器内引用受影响元组的临时表 | 5 |
+| transitive closure | 传递闭包 | 由关系反复复合得到的关系 | 5 |
+| trigger | 触发器 | 在指定事件发生时自动执行的动作 | 5 |
+| tuple | 元组 | 表中的一行 | 2 |
+| two-tier architecture | 两层体系结构 | 客户端应用直接调用数据库 | 1 |
+| union | 并 | ∪，需相容关系 | 2 |
+| unique | 唯一 | 声明所列属性构成超码 | 4 |
+| unknown | 未知 | 涉及空值的比较所得的逻辑值，是 true、false 之外的第三个真值。 | 3 |
+| updatable view | 可更新视图 | 允许在其上执行插入、更新、删除的视图 | 4 |
+| user-defined type | 用户定义类型 | 用 create type 定义的类型 | 4 |
+| using clause | using 子句 | 连接表达式中指定同名连接属性的子句。 | 3 |
+| view | 视图 | 由查询定义的虚关系，其定义由 SQL DDL 中的命令给出。 | 3 |
+| view level | 视图层 | 只描述数据库的一部分 | 1 |
+| view maintenance | 视图维护 | 底层关系变化时更新物化视图的过程 | 4 |
+| virtual private database (VPD) | 虚拟专用数据库 | Oracle 提供的行级授权机制 | 4 |
+| window function | 窗口函数 | 在一组相关行（窗口）上求值的函数 | 5 |
+| with check option | 检查选项 | 置于视图定义末尾，拒绝不满足 where 条件的插入或更新 | 4 |
+| with clause | with 子句 | 为当前查询定义临时关系的子句，由 SQL:1999 引入。 | 3 |
+
 <h2 id="g-vol-2">第二卷　数据分析</h2>
-<div class="glossary-grid">
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据仓库</span><span class="g-en">data warehouse</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">抽取-转换-装载</span><span class="g-en">extract, transform and load，ETL</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">联机分析处理</span><span class="g-en">online analytical processing，OLAP</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">事实表</span><span class="g-en">fact table</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">维表</span><span class="g-en">dimension table</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">星形模式</span><span class="g-en">star schema</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">雪花模式</span><span class="g-en">snowflake schema</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据湖</span><span class="g-en">data lake</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据立方体</span><span class="g-en">data cube</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">上卷</span><span class="g-en">roll-up</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">下钻</span><span class="g-en">drill-down</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">分类</span><span class="g-en">classification</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">回归</span><span class="g-en">regression</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">关联规则</span><span class="g-en">association rule</span></div><div class="g-src">第 11 章　数据分析</div></div>
-</div>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| association rule | 关联规则 | 形如“若 A 则 B”的共现规则 | 11 |
+| backpropagation | 反向传播 | 按预测误差微调网络权值的训练算法 | 11 |
+| Bayes&#x27; theorem | 贝叶斯定理 | 由先验与条件概率计算后验概率的公式 | 11 |
+| business intelligence (BI) | 商业智能 | 与数据分析大体同义的宽泛说法 | 11 |
+| centroid | 质心 | 各维坐标取簇内所有点平均值的点 | 11 |
+| classification | 分类 | 预测新实例所属类别的任务 | 11 |
+| clustering | 聚类 | 把相似的点归入同一簇的任务 | 11 |
+| collaborative filtering | 协同过滤 | 用户互相协作为彼此筛选信息的推荐方式 | 11 |
+| column-oriented storage | 列式存储 | 每个属性单独存放在一个文件中 | 11 |
+| confidence | 置信度 | 前件为真时后件为真的比例 | 11 |
+| cross-tab | 交叉表 | 一个属性作列标题、另一个作行标题导出的表 | 11 |
+| curve fitting | 曲线拟合 | 找出拟合数据的曲线 | 11 |
+| dashboard | 仪表盘 | 同屏展示多个关键指标图表的界面 | 11 |
+| data cleansing | 数据清洗 | 纠正与预处理数据中不一致的任务 | 11 |
+| data cube | 数据立方体 | 多维数据按各维子集分组汇总的结果 | 11 |
+| data lake | 数据湖 | 可按多种格式存放数据的仓储，不要求统一模式 | 11 |
+| data warehouse | 数据仓库 | 单一站点上按统一模式汇集多个来源数据的仓储 | 11 |
+| data warehousing | 数据仓库技术 | 构建与维护数据仓库的技术与过程 | 11 |
+| decision support | 决策支持 | 侧重报表与聚集、不含机器学习的分析 | 11 |
+| decision tree | 决策树 | 内部结点为谓词、叶结点为类别的分类树 | 11 |
+| deduplication | 去重 | 消除重复记录的另一种说法 | 11 |
+| deep learning | 深度学习 | 构建并训练多层神经网络的机器学习技术 | 11 |
+| destination-driven architecture | 目的驱动体系结构 | 由数据仓库周期性向数据源索取新数据 | 11 |
+| dicing | 切块 | 固定多个维取值时的切片 | 11 |
+| dimension attribute | 维属性 | 度量与汇总结果据以分组、观察的维 | 11 |
+| dimension table | 维表 | 供事实表外码引用、描述维取值的表 | 11 |
+| drill-down | 下钻 | 由粗粒度数据转向更细粒度数据 | 11 |
+| ELT | 抽取-装载-变换 | extract, load, transform，先装载后变换 | 11 |
+| entity recognition | 实体识别 | 识别文本中的实体提及并消歧 | 11 |
+| ETL | 抽取-转换-装载 | extract, transform, load，先抽取再变换后装载 | 11 |
+| extract, transform and load，ETL | 抽取-转换-装载 | — | 11 |
+| fact table | 事实表 | 记录单个事件、通常极大的表 | 11 |
+| feature | 特征 | 作为模型输入的实例属性 | 11 |
+| fuzzy lookup | 模糊查找 | 借助近似匹配纠正名称、地址等错误 | 11 |
+| grouping sets | grouping sets | SQL 中显式列出所需分组的构造 | 11 |
+| hierarchical clustering | 层次聚类 | 在不同层次上把相关条目归并的聚类 | 11 |
+| hierarchy | 层次 | 同一属性不同细节层次的等级组织 | 11 |
+| HOLAP | 混合 OLAP | 内存与关系数据库混合存放的 OLAP | 11 |
+| householding | 按户归并 | 把同一住户的记录合并，使每户只寄一份邮件 | 11 |
+| information extraction | 信息抽取 | 从非结构化文本生成结构化信息 | 11 |
+| kernel function | 核函数 | 对输入点做变换以找出非线性分隔曲线 | 11 |
+| knowledge discovery in databases (KDD) | 数据库知识发现 | 数据挖掘所属的更大过程 | 11 |
+| knowledge graph | 知识图谱 | 表示实体及其关系的图 | 11 |
+| linear regression | 线性回归 | 拟合线性多项式的回归 | 11 |
+| maximum margin line | 最大间隔线 | 到两类最近点距离最大的分割线 | 11 |
+| measure attribute | 度量属性 | 存储可聚集定量信息的属性 | 11 |
+| merge–purge | 合并-清除 | 消除多来源地址列表中重复项的操作 | 11 |
+| MOLAP | 多维 OLAP | 用内存多维数组存放数据立方体的 OLAP | 11 |
+| multidimensional data | 多维数据 | 用维属性与度量属性建模的数据 | 11 |
+| naive Bayes | 朴素贝叶斯 | 假定属性分布相互独立的贝叶斯分类器 | 11 |
+| neural network | 神经网络 | 多层神经元构成的模型 | 11 |
+| OLAP | 联机分析处理 | online analytical processing，交互式多维分析 | 11 |
+| online analytical processing，OLAP | 联机分析处理 | — | 11 |
+| pivot-table | 透视表 | 交叉表的另一种称法 | 11 |
+| population | 总体 | 关联规则所针对的实例集合 | 11 |
+| predictive model | 预测模型 | 由训练数据学得、用于预测新实例的模型 | 11 |
+| regression | 回归 | 预测一个值而非一个类别的任务 | 11 |
+| report generator | 报表生成器 | 从数据库生成格式化汇总报表的工具 | 11 |
+| ROLAP | 关系 OLAP | 基于关系数据库的 OLAP | 11 |
+| roll-up | 上卷 | 由细粒度数据聚集得到粗粒度数据 | 11 |
+| row-oriented storage | 行式存储 | 一个元组的所有属性连续存放 | 11 |
+| sentiment analysis | 情感分析 | 判定文本的正面、负面或中性倾向 | 11 |
+| slicing | 切片 | 固定某些维的取值以查看数据立方体的一部分 | 11 |
+| snowflake schema | 雪花模式 | 维表自身还引用其他维表的模式 | 11 |
+| source-driven architecture | 源驱动体系结构 | 由数据源主动传送新数据的汇集方式 | 11 |
+| star schema | 星形模式 | 一个事实表加多个维表构成的模式 | 11 |
+| support | 支持度 | 总体中同时满足前件与后件的比例 | 11 |
+| support vector machine (SVM) | 支持向量机 | 选择最大间隔线的分类器 | 11 |
+| test set | 测试集 | 用于检验模型预测效果的实例集合 | 11 |
+| text mining | 文本挖掘 | 把数据挖掘技术用于文本文档 | 11 |
+| training set | 训练集 | 类别已知、用于学习模型的实例集合 | 11 |
+
 <h2 id="g-vol-3">第三卷　存储与索引</h2>
-<div class="glossary-grid">
-<div class="gloss-item"><div class="g-head"><span class="g-zh">磁盘</span><span class="g-en">magnetic disk</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">存储介质</span><span class="g-en">storage media</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">易失的</span><span class="g-en">volatile</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">非易失的</span><span class="g-en">non-volatile</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">固态盘</span><span class="g-en">solid-state drive, SSD</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">独立磁盘冗余阵列</span><span class="g-en">redundant arrays of independent disks, RAID</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">盘片</span><span class="g-en">platter</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">磁道</span><span class="g-en">track</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">扇区</span><span class="g-en">sector</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">柱面</span><span class="g-en">cylinder</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">寻道时间</span><span class="g-en">seek time</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">旋转延迟时间</span><span class="g-en">rotational latency time</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">平均无故障时间</span><span class="g-en">mean time to failure, MTTF</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">镜像</span><span class="g-en">mirroring，有时也称为影子，shadowing</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">条带化</span><span class="g-en">striping</span></div><div class="g-src">第 12 章　物理存储系统</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库缓冲区</span><span class="g-en">database buffer</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">列式存储</span><span class="g-en">column-oriented storage</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">主存数据库</span><span class="g-en">main-memory database</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">变长记录</span><span class="g-en">variable-length record</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">分槽页</span><span class="g-en">slotted page</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">顺序文件</span><span class="g-en">sequential file</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">聚簇</span><span class="g-en">clustered</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">分区</span><span class="g-en">partitioning</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">数据字典</span><span class="g-en">data dictionary</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">缓冲区管理器</span><span class="g-en">buffer manager</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">钉住</span><span class="g-en">pin</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">行式存储</span><span class="g-en">row-oriented storage</span></div><div class="g-src">第 13 章　数据存储结构</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">散列索引</span><span class="g-en">hash index</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">搜索码</span><span class="g-en">search key</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">主索引</span><span class="g-en">primary index</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">辅助索引</span><span class="g-en">secondary index</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">稠密索引</span><span class="g-en">dense index</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">稀疏索引</span><span class="g-en">sparse index</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">多级索引</span><span class="g-en">multilevel index</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">B+ 树</span><span class="g-en">B+-tree</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">扇出</span><span class="g-en">fanout</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">批量装载</span><span class="g-en">bulk loading</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">B 树</span><span class="g-en">B-tree</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">覆盖索引</span><span class="g-en">covering index</span></div><div class="g-src">第 14 章　索引</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">日志结构合并树</span><span class="g-en">log-structured merge tree，LSM tree</span></div><div class="g-src">第 14 章　索引</div></div>
-</div>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| access time | 访问时间 | 寻道时间与旋转延迟之和，即从发出请求到数据传输开始的时间。 | 12 |
+| B+-tree | B+ 树 | 平衡树索引，所有叶结点等深，非叶结点只作导航 | 14 |
+| B-tree | B 树 | 搜索码值只存一次、非叶结点另带记录指针的平衡树 | 14 |
+| B-tree file organization | B 树文件组织 | 用 B 树族（本书为 B+ 树）的叶层直接存放记录 | 14 |
+| bit-level striping | 位级条带化 | 把每个字节的各个比特分散到多块磁盘上，实践中不再使用。 | 12 |
+| bitmap index | 位图索引 | 为每个取值维护一个比特数组的索引 | 14 |
+| bitmap intersection | 位图交集 | 对多个位图做逻辑与，用于多条件选择 | 14 |
+| block | 块 | 定长存储单元，既是分配单位也是传输单位 | 13 |
+| block-level striping | 块级条带化 | 把逻辑块按 (i mod n) + 1 分散到多块磁盘上。 | 12 |
+| Bloom filter | 布隆过滤器 | 用位图高效判定某键不在某棵树中 | 14 |
+| bottom-up construction | 自底向上构造 | 由叶层逐层向上建树，用于初始为空的 B+ 树 | 14 |
+| bounding box | 包围盒 | 包含结点内全部对象的、平行于坐标轴的最小矩形 | 14 |
+| bucket | 桶 | 能存放一个或多个记录的存储单位 | 14 |
+| bucket overflow | 桶溢出 | 桶空间不足以容纳待插入记录 | 14 |
+| buffer | 缓冲区 | 内存中暂存从磁盘读出的块、以满足后续请求的区域。 | 12 |
+| buffer pool | 缓冲池 | 可用于存放磁盘块副本的内存区域 | 13 |
+| buffer tree | 缓冲树 | 每个内部结点带缓冲区、批量下推更新的树 | 14 |
+| buffering | 缓冲 | 把读出的块暂存于内存以服务后续请求的技术。 | 12 |
+| bulk loading | 批量装载 | 先排序再一次性建索引，避免逐项随机 I/O | 14 |
+| cache line | 缓存行 | CPU 缓存与主存之间传输的连续字节块 | 13 |
+| closed addressing / closed hashing | 闭地址法 / 闭散列 | 冲突时在桶内或溢出链中解决的散列方案 | 14 |
+| cluster key | 聚簇键 | 定义哪些记录存放在一起的属性 | 13 |
+| clustered | 聚簇 | — | 13 |
+| clustering index | 聚簇索引 | 搜索码顺序与文件顺序一致的索引 | 14 |
+| column store | 列存储 | 使用列式存储的数据库 | 13 |
+| columnar storage | 列式存储 | 列式存储的另一种称呼 | 13 |
+| composite key / composite search key | 复合码 / 复合搜索码 | 由多个属性组成的搜索码，按字典序比较 | 14 |
+| compression | 压缩 | 缩减数据体积以节省空间与 I/O | 13 |
+| covering index | 覆盖索引 | 额外存储非搜索码属性值，使查询无需回表 | 14 |
+| cylinder | 柱面 | 所有盘片上编号相同的磁道的总称。 | 12 |
+| database buffer | 数据库缓冲区 | — | 13 |
+| deletion entry / update entry | 删除项 / 更新项 | LSM 树中表示删除或更新的特殊索引项 | 14 |
+| dense index | 稠密索引 | 为文件中每个搜索码值都设一个索引项 | 14 |
+| dirty bit | 脏位 | 标记块自上次写回后是否被修改 | 13 |
+| disk arm | 磁盘臂 | 承载所有读写头并使其一起移动的组件。 | 12 |
+| disk block | 磁盘块 | 存储分配和检索的逻辑单位，通常 4 到 16 千字节。 | 12 |
+| disk head / read-write head | 磁头／读写头 | 悬浮于盘片表面上方、用于读写扇区的部件。 | 12 |
+| disk-arm scheduling | 磁盘臂调度 | 对访问磁道的顺序排序，以减少磁盘臂移动。 | 12 |
+| dynamic hashing | 动态散列 | 桶数可渐进增加，如线性散列、可扩充散列 | 14 |
+| elevator algorithm | 电梯算法 | 磁盘臂像电梯一样来回扫描、沿途服务请求的调度算法。 | 12 |
+| erase block | 擦除块 | 闪存中擦除操作的最小单位，包含若干页。 | 12 |
+| evict | 淘汰 | 把块从缓冲区中移出 | 13 |
+| exclusive lock | 排他锁 | 同一时刻只允许一个进程持有的写锁 | 13 |
+| extent | 区段 | 一次分配给文件的若干连续块。 | 12 |
+| fanout | 扇出 | 一个结点中指针（孩子）的数目 | 14 |
+| file | 文件 | 由操作系统维护、逻辑上为记录序列的存储单位 | 13 |
+| file header | 文件头 | 文件开头存放文件级信息的若干字节 | 13 |
+| file organization | 文件组织 | 决定记录在文件中如何布局的方式 | 13 |
+| fixed-length record | 定长记录 | 所有记录长度相同的文件 | 13 |
+| flash memory | 闪存 | 非易失半导体存储，分为 NOR 与 NAND 两类。 | 12 |
+| flash translation layer | 闪存转换层 | 完成逻辑页到物理页映射与擦除管理的软件层。 | 12 |
+| forced output | 强制输出 | 为保证一致性而必须立即写盘的块输出 | 13 |
+| fragmentation | 碎片化 | 文件的块散布在磁盘各处，导致顺序访问需要多次寻道。 | 12 |
+| frame | 帧 | 缓冲区中存放一个块的槽位 | 13 |
+| free list | 空闲列表 | 把被删除记录串成链表以复用其空间 | 13 |
+| free space map | 空闲空间图 | 按块记录空闲空间比例的数组 | 13 |
+| hash function | 散列函数 | 从搜索码值集合到桶地址集合的函数 | 14 |
+| hash index | 散列索引 | 用散列函数把搜索码映射到桶的索引 | 14 |
+| heap file | 堆文件 | 记录可放在文件中任何有空间位置的存储方式 | 13 |
+| hot swapping | 热插拔 | 在不断电的情况下更换故障磁盘。 | 12 |
+| hybrid row/column store | 混合行/列存储 | 同时提供行式与列式存储的数据库 | 13 |
+| index entry / index record | 索引项 / 索引记录 | 由搜索码值和指向记录的指针组成 | 14 |
+| index tuning wizard / advisor | 索引调优向导 / 索引顾问 | 依据查询与更新频率推荐索引的工具 | 14 |
+| index-sequential file | 索引顺序文件 | 按某搜索码顺序存储并带聚簇索引的文件 | 14 |
+| indirection table | 间接表 | 存放指向各物理数组指针的表 | 13 |
+| internal node / nonleaf node | 内部结点 / 非叶结点 | 存放键值与子树指针的导航结点 | 14 |
+| interval B+-tree | 区间 B+ 树 | 专为一维区间索引设计、复杂性保证更好的索引 | 14 |
+| IOPS | 每秒 I/O 操作数 | 磁盘每秒能满足的随机块访问次数。 | 12 |
+| journaling file system | 日志文件系统 | 借助日志实现快速一致重启的文件系统 | 13 |
+| k-d tree | k-d 树 | 逐层轮换维度二分空间的树 | 14 |
+| k-d-B tree | k-d-B 树 | 允许内部结点有多个孩子的 k-d 树 | 14 |
+| late materialization | 延迟物化 | 推迟重建元组直到确实需要其值 | 13 |
+| latent failure / bit rot | 潜在故障／位衰减 | 先前写入成功的扇区后来变为不可读。 | 12 |
+| leaf node | 叶结点 | 存放索引项（或记录）的最底层结点 | 14 |
+| log disk | 日志磁盘 | 按写发生顺序顺序记录写操作的磁盘 | 13 |
+| log-structured merge tree，LSM tree | 日志结构合并树 | — | 14 |
+| LRU | 最近最少使用 | 淘汰最近最少被引用块的策略 | 13 |
+| LSM tree | 日志结构合并树 | 由内存树与多层磁盘树组成、写优化的索引 | 14 |
+| magnetic disk | 磁盘 | 数据长期在线存储的主要介质，亦称硬盘驱动器（HDD）。 | 12 |
+| main-memory database | 主存数据库 | 全部数据驻留内存并据此优化的数据库 | 13 |
+| mean time to failure, MTTF | 平均无故障时间 | — | 12 |
+| mirroring | 镜像 | 每块盘都复制一份的冗余方式，亦称影子。 | 12 |
+| MRU | 最近最常使用 | 淘汰最近被使用块的策略 | 13 |
+| MTTF / mean time to failure | 平均无故障时间 | 平均可期望系统连续无故障运行的时间。 | 12 |
+| multilevel index | 多级索引 | 在索引之上再建索引，含两级或更多级 | 14 |
+| multitable clustering | 多表聚簇 | 把多个关系的相关记录存于同一块 | 13 |
+| NAND flash | NAND 闪存 | 主要用于数据存储的闪存变体，按页读取。 | 12 |
+| nearest neighbor query | 最邻近查询 | 取回距给定位置最近的对象 | 14 |
+| node coalesce | 结点合并 | 结点过空时与兄弟结点合并 | 14 |
+| node split | 结点分裂 | 结点过满时将其项分到两个结点 | 14 |
+| non-volatile | 非易失 | 断电后内容仍保留的性质，如闪存、磁盘、光盘、磁带。 | 12 |
+| nonclustering index | 非聚簇索引 | 搜索码顺序与文件顺序不一致的索引 | 14 |
+| nonunique search key | 非唯一搜索码 | 允许多个记录取同一值的搜索码 | 14 |
+| null bitmap | 空值位图 | 指出记录中哪些属性为空值 | 13 |
+| NVRAM | 非易失随机存取存储器 | 断电不丢失的 RAM，用于非易失写缓冲。 | 12 |
+| occupancy | 占用率 | 结点中实际存放的项数与其容量的比值 | 14 |
+| open addressing | 开地址法 | 冲突时探测其他槽位的散列方案，不利于删除 | 14 |
+| ordered index | 有序索引 | 按搜索码值的排序顺序存储索引项 | 14 |
+| overflow block | 溢出块 | 顺序文件中存放无法插入原块的新记录的块 | 13 |
+| overflow bucket | 溢出桶 | 桶已满时为该桶追加的桶 | 14 |
+| overflow chaining | 溢出链 | 把溢出桶链接成链表，又称闭地址法 | 14 |
+| page | 页 | 与块同义的存储单位，也指一个缓冲区块 | 13 |
+| page directory | 页目录 | 记录各页空间使用情况、用于定位空闲页的结构 | 13 |
+| parity | 奇偶校验 | 由一组块按位异或得到的冗余信息，可恢复单个丢失块。 | 12 |
+| partitioning | 分区 | 把关系按属性值划分为分别存储的更小关系 | 13 |
+| pin | 钉住 | 标记块正在使用，使其不被淘汰 | 13 |
+| pin count | 钉住计数 | 记录块被钉住次数的计数器 | 13 |
+| platter | 盘片 | 磁盘中两面均覆有磁性材料的扁平圆形盘片。 | 12 |
+| prefetching | 预取 | 提前取入预期将要访问的数据。 | 12 |
+| prefix compression | 前缀压缩 | 非叶结点只存足以区分子树的关键码前缀 | 14 |
+| primary index | 主索引 | 聚簇索引的别名，不一定是主码上的索引 | 14 |
+| primary storage | 主存储器 | 层次结构中最快的存储，如高速缓存与主存。 | 12 |
+| quadtree | 四叉树 | 每个结点把二维空间分为四个象限 | 14 |
+| R-tree | R 树 | 用包围盒组织空间对象的平衡树 | 14 |
+| RAID | 独立磁盘冗余阵列 | redundant arrays of independent disks，用多盘冗余与并行提升可靠性和性能。 | 12 |
+| read-ahead | 预读 | 访问某块时提前把同磁道后续块读入内存。 | 12 |
+| record | 记录 | 文件中逻辑上的一条数据，通常小于一个块 | 13 |
+| recovery | 恢复 | 崩溃后把数据库恢复到一致状态 | 13 |
+| redistribution | 重新分配 | 在结点与兄弟之间搬移项以避免分裂或合并 | 14 |
+| redundant arrays of independent disks, RAID | 独立磁盘冗余阵列 | — | 12 |
+| reordering of writes | 写重排 | 实际写盘顺序与逻辑写顺序不同 | 13 |
+| reorganization | 重组 | 重建文件或索引以恢复顺序性与空间利用率 | 14 |
+| replacement strategy | 替换策略 | 决定淘汰哪个块的规则 | 13 |
+| root | 根 | 树的最顶层结点，至少两个孩子（除非只有一个结点） | 14 |
+| rotational latency | 旋转延迟 | 等待目标扇区随盘片旋转到达磁头下方的时间，平均为半圈。 | 12 |
+| rotational latency time | 旋转延迟时间 | — | 12 |
+| row store | 行存储 | 使用行式存储的数据库 | 13 |
+| row-oriented | 行式 | 把元组所有属性存放在一起的布局 | 13 |
+| scrubbing | 清洗 | 空闲时扫描所有扇区，发现不可读扇区即从其余磁盘恢复。 | 12 |
+| search key | 查找键 | 用于决定顺序文件记录顺序的属性或属性集 | 13 |
+| secondary index | 辅助索引 | 非聚簇索引的别称，必须稠密 | 14 |
+| secondary storage / online storage | 辅助存储器／联机存储器 | 层次结构中的下一层，如闪存与磁盘。 | 12 |
+| sector | 扇区 | 磁道细分出的最小可读写单位，通常 512 字节。 | 12 |
+| seek time | 寻道时间 | 把磁盘臂重新定位到目标磁道所需的时间。 | 12 |
+| sequential file | 顺序文件 | 按查找键顺序存放并用指针链接记录的文件 | 13 |
+| shadowing | 影子 | 镜像的另一种叫法。 | 12 |
+| shared lock | 共享锁 | 允许多个进程同时持有的读锁 | 13 |
+| skew | 偏斜 | 记录在各桶间分布不均 | 14 |
+| slotted page | 分槽页 | 用页头槽项间接定位块内变长记录的结构 | 13 |
+| solid-state disk (SSD) | 固态盘 | 内部使用 NAND 闪存、对外提供面向块接口的存储设备。 | 12 |
+| solid-state drive, SSD | 固态盘 | — | 12 |
+| sparse index | 稀疏索引 | 只为部分搜索码值设索引项，仅可用于聚簇索引 | 14 |
+| spatial index | 空间索引 | 为二维及以上空间数据建立的索引 | 14 |
+| static hashing | 静态散列 | 桶数在索引创建时固定 | 14 |
+| stepped-merge index | 阶梯合并索引 | 每层允许多棵树、满 b 棵再合并的 LSM 变体 | 14 |
+| storage class memory | 存储级内存 | 可按字节或字直接访问的非易失内存，如 3D-XPoint。 | 12 |
+| storage media | 存储介质 | 承载数据的物理介质，按速度、单位数据成本与可靠性分类。 | 12 |
+| stripe | 条带 | ORC 文件中一个列式表示单元 | 13 |
+| striping | 条带化 | 把数据分散到多块磁盘上以提高传输速率。 | 12 |
+| system catalog | 系统目录 | 数据字典的另一种称呼 | 13 |
+| temporal data | 时态数据 | 带有效时间区间的数据 | 14 |
+| temporal index | 时态索引 | 为时间点/时间区间查询建立的索引 | 14 |
+| tertiary storage / offline storage | 第三级存储器／脱机存储器 | 层次结构中最低层，如磁带与光盘库。 | 12 |
+| time interval | 时间区间 | 由起止时间及其开闭性确定的时段 | 14 |
+| toss-immediate | 立即丢弃 | 块用完最后一次即释放其缓冲区空间 | 13 |
+| track | 磁道 | 盘片表面逻辑划分出的同心圆。 | 12 |
+| transfer rate | 传输速率 | 数据从磁盘检索或存入磁盘的速率。 | 12 |
+| uniquifier attribute | 唯一化属性 | 与搜索码组成唯一复合码的附加属性 | 14 |
+| variable-length record | 变长记录 | 含变长字段或重复字段、长度可变的记录 | 13 |
+| vector processing | 向量处理 | 一条 CPU 指令并行作用于多个数组元素 | 13 |
+| volatile | 易失 | 断电或系统崩溃后内容即丢失的性质，如主存。 | 12 |
+| wear leveling | 磨损均衡 | 把擦除操作均匀分布到各物理块，以延长闪存寿命。 | 12 |
+
 <h2 id="g-vol-4">第四卷　高级专题</h2>
-<div class="glossary-grid">
-<div class="gloss-item"><div class="g-head"><span class="g-zh">布隆过滤器</span><span class="g-en">Bloom filter</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">假阳性</span><span class="g-en">false positive</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">滚动合并</span><span class="g-en">rolling merge</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">删除条目</span><span class="g-en">deletion entry</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">阶梯合并索引</span><span class="g-en">stepped-merge index</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">位图索引</span><span class="g-en">bitmap index</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">四叉树</span><span class="g-en">quadtree</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">R 树</span><span class="g-en">R-tree</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">溢出链</span><span class="g-en">overflow chaining</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">静态散列</span><span class="g-en">static hashing</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">动态散列</span><span class="g-en">dynamic hashing</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">可扩充散列</span><span class="g-en">extendible hashing</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">线性散列</span><span class="g-en">linear hashing</span></div><div class="g-src">第 24 章　高级索引技术</div></div>
-</div>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| bit array | 位数组 | 位图的本体，元素为 0/1 的数组。 | 24 |
+| bit-sliced | 位切片 | 本章未涉及；按全书统一译法列出。 | 24 |
+| bitmap | 位图 | 一位代表一条记录是否具有某属性值的位数组。 | 24 |
+| bucket address table | 桶地址表 | 可扩充散列中按散列前缀索引桶的表。 | 24 |
+| bucket skew | 桶偏斜 | 各桶分配到的记录数不均。 | 24 |
+| compaction | 合并 | 把多层、多棵树归并为一棵的过程；本章称 merge。 | 24 |
+| deletion entry | 删除条目 | 插入 LSM 树以标记某索引条目被删除的条目。 | 24 |
+| directory | 目录 | 其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。 | 24 |
+| existence bitmap | 存在位图 | 第 i 位表示记录 i 是否存在的位图，补运算与删除都要用到。 | 24 |
+| extendible hashing | 可扩充散列 | 通过分裂、合并桶并按需加倍桶地址表实现的动态散列。 | 24 |
+| false positive | 假阳性 | 元素不在集合中，却被判定为“可能存在”。 | 24 |
+| fudge factor | 修正因子 | 计算桶数 (n&lt;sub&gt;r&lt;/sub&gt;/f&lt;sub&gt;r&lt;/sub&gt;)(1 + d) 时的 d，通常约 0.2。 | 24 |
+| global depth | 全局深度 | 其他文献对本章 i 的称法，即桶地址表所用的散列位数。 | 24 |
+| level | 层 | LSM 树中树所在的层级，对应 L0…Lk 的下标 k。 | 24 |
+| linear hashing | 线性散列 | 无需额外一层间接的动态散列，可能有更多溢出桶。 | 24 |
+| linear probing | 线性探测 | 开地址法中按循环顺序找下一个有空位的桶。 | 24 |
+| local depth | 局部深度 | 其他文献对本章 i&lt;sub&gt;j&lt;/sub&gt; 的称法，即桶的共同散列前缀长度。 | 24 |
+| log-structured merge tree (LSM tree) | 日志结构合并树 | 由内存树 L0 与磁盘树 L1…Lk 组成的写优化索引。 | 24 |
+| log-structured merge tree，LSM | 日志结构合并树 | — | 24 |
+| memtable | 内存表 | 内存中的有序表，即本章的内存树 L0。 | 24 |
+| minimum bounding rectangle (MBR) | 最小外接矩形 | 边界框的正式名称。 | 24 |
+| open addressing / open hashing | 开地址法 / 开散列 | 桶集合固定、把记录放进其他桶的散列，删除麻烦。 | 24 |
+| point query | 点查询 | 检索搜索键取指定值的记录。 | 24 |
+| PR quadtree | PR 四叉树 | 按区域而非按点集划分、用于存储点的四叉树。 | 24 |
+| quadratic split | 二次分裂 | R 树结点分裂启发式，耗时与条目数的平方成正比。 | 24 |
+| range query | 范围查询 | 检索搜索键值落在给定区间内的记录。 | 24 |
+| region quadtree | 区域四叉树 | 存储栅格数据，按区域内数组值是否全同决定是否细分。 | 24 |
+| rolling merge | 滚动合并 | 持续把 L&lt;sub&gt;i&lt;/sub&gt; 的若干页增量并入 L&lt;sub&gt;i+1&lt;/sub&gt; 的合并方式。 | 24 |
+| space-filling curve | 空间填充曲线 | 本章未涉及；按全书统一译法列出。 | 24 |
+| spatial join | 空间连接 | 按空间相交条件做的连接；四叉树实现比 R 树简单。 | 24 |
+| SSTable | 排序字符串表 | 不可变的有序磁盘表，即本章写到磁盘的 L0 树；保留英文 SSTable。 | 24 |
+| tombstone | 墓碑标记 | 标记删除的条目，对应本章的删除条目（deletion entry）。 | 24 |
+| update entry | 更新条目 | 插入 LSM 树以表示更新的条目，查找时返回其最新值。 | 24 |
+| write amplification | 写放大 | 插入一个条目所写入的总字节数除以条目大小。 | 24 |
+
