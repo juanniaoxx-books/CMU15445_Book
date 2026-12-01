@@ -39,12 +39,16 @@ def figure_rect(page, cap_block):
     width = page.rect.width
     blocks = page.get_text("blocks")
 
-    prose = [
-        b for b in blocks
-        if b[6] == 0 and b[3] <= cap_y - 1 and (b[2] - b[0]) > 0.42 * width
-        and (b[3] - b[1]) > 24 and len(b[4].split()) > 18
-        and re.search(r"[a-z][\.\;\:]\s+[A-Z]", b[4])
-    ]
+    prose = []
+    for b in blocks:
+        if b[6] != 0 or b[3] > cap_y - 1 or (b[2] - b[0]) <= 0.42 * width or (b[3] - b[1]) <= 24:
+            continue
+        if len(b[4].split()) <= 18 or not re.search(r"[a-z][\.\;\:]\s+[A-Z]", b[4]):
+            continue
+        rows = [ln for ln in b[4].splitlines() if ln.strip()]
+        avg = sum(len(ln) for ln in rows) / max(1, len(rows))
+        if len(rows) >= 2 and avg > 55:
+            prose.append(b)
     boundary = max((b[3] for b in prose), default=page.rect.y0 + 36) + 2
 
     rects = []
