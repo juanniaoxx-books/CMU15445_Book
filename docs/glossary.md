@@ -899,19 +899,27 @@ hide:
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
+| batch update | 批量更新 | 把多条更新合并成一批执行 | 25 |
+| benchmark | 基准测试 | 用标准化负载度量系统性能 | 25 |
+| benchmark suite | 基准测试套件 | 一组覆盖典型操作的基准任务 | 25 |
 | bit array | 位数组 | 位图的本体，元素为 0/1 的数组。 | 24 |
 | bit-sliced | 位切片 | 本章未涉及；按全书统一译法列出。 | 24 |
 | bitmap | 位图 | 一位代表一条记录是否具有某属性值的位数组。 | 24 |
+| bottleneck | 瓶颈 | 限制系统性能的关键环节 | 25 |
 | bucket address table | 桶地址表 | 可扩充散列中按散列前缀索引桶的表。 | 24 |
 | bucket skew | 桶偏斜 | 各桶分配到的记录数不均。 | 24 |
 | compaction | 合并 | 把多层、多棵树归并为一棵的过程；本章称 merge。 | 24 |
 | deletion entry | 删除条目 | 插入 LSM 树以标记某索引条目被删除的条目。 | 24 |
 | directory | 目录 | 其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。 | 24 |
+| directory system | 目录系统 | 按层次组织、供查询用户与资源的服务 | 25 |
 | existence bitmap | 存在位图 | 第 i 位表示记录 i 是否存在的位图，补运算与删除都要用到。 | 24 |
 | extendible hashing | 可扩充散列 | 通过分裂、合并桶并按需加倍桶地址表实现的动态散列。 | 24 |
 | false positive | 假阳性 | 元素不在集合中，却被判定为“可能存在”。 | 24 |
 | fudge factor | 修正因子 | 计算桶数 (n&lt;sub&gt;r&lt;/sub&gt;/f&lt;sub&gt;r&lt;/sub&gt;)(1 + d) 时的 d，通常约 0.2。 | 24 |
 | global depth | 全局深度 | 其他文献对本章 i 的称法，即桶地址表所用的散列位数。 | 24 |
+| harmonic mean | 调和平均数 | 各速率倒数的平均的倒数 | 25 |
+| LDAP | LDAP | 轻量级目录访问协议 | 25 |
+| legacy system | 遗留系统 | 难以替换的旧应用 | 25 |
 | level | 层 | LSM 树中树所在的层级，对应 L0…Lk 的下标 k。 | 24 |
 | linear hashing | 线性散列 | 无需额外一层间接的动态散列，可能有更多溢出桶。 | 24 |
 | linear probing | 线性探测 | 开地址法中按循环顺序找下一个有空位的桶。 | 24 |
@@ -921,16 +929,26 @@ hide:
 | memtable | 内存表 | 内存中的有序表，即本章的内存树 L0。 | 24 |
 | minimum bounding rectangle (MBR) | 最小外接矩形 | 边界框的正式名称。 | 24 |
 | open addressing / open hashing | 开地址法 / 开散列 | 桶集合固定、把记录放进其他桶的散列，删除麻烦。 | 24 |
+| performance tuning | 性能调优 | 通过调整设计、索引与参数提高应用性能 | 25 |
 | point query | 点查询 | 检索搜索键取指定值的记录。 | 24 |
+| power test | 功率测试 | 在固定时间内完成尽可能多事务的基准 | 25 |
 | PR quadtree | PR 四叉树 | 按区域而非按点集划分、用于存储点的四叉树。 | 24 |
 | quadratic split | 二次分裂 | R 树结点分裂启发式，耗时与条目数的平方成正比。 | 24 |
+| queueing theory | 排队论 | 研究队列与等待时间的理论 | 25 |
 | range query | 范围查询 | 检索搜索键值落在给定区间内的记录。 | 24 |
+| re-engineering | 再工程 | 在保留数据的前提下重构系统 | 25 |
 | region quadtree | 区域四叉树 | 存储栅格数据，按区域内数组值是否全同决定是否细分。 | 24 |
+| regression testing | 回归测试 | 修改后重跑测试以防功能退化 | 25 |
+| reverse engineering | 逆向工程 | 从现有系统提取设计与模式 | 25 |
 | rolling merge | 滚动合并 | 持续把 L&lt;sub&gt;i&lt;/sub&gt; 的若干页增量并入 L&lt;sub&gt;i+1&lt;/sub&gt; 的合并方式。 | 24 |
+| scale factor | 规模因子 | 基准数据库中数据的相对规模 | 25 |
 | space-filling curve | 空间填充曲线 | 本章未涉及；按全书统一译法列出。 | 24 |
 | spatial join | 空间连接 | 按空间相交条件做的连接；四叉树实现比 R 树简单。 | 24 |
 | SSTable | 排序字符串表 | 不可变的有序磁盘表，即本章写到磁盘的 L0 树；保留英文 SSTable。 | 24 |
+| throughput test | 吞吐量测试 | 在响应时间约束下测最大吞吐 | 25 |
 | tombstone | 墓碑标记 | 标记删除的条目，对应本章的删除条目（deletion entry）。 | 24 |
+| TPC | TPC | 事务处理性能委员会的基准系列 | 25 |
 | update entry | 更新条目 | 插入 LSM 树以表示更新的条目，查找时返回其最新值。 | 24 |
+| workflow | 工作流 | 由多个事务与服务组成的业务流程 | 25 |
 | write amplification | 写放大 | 插入一个条目所写入的总字节数除以条目大小。 | 24 |
 

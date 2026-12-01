@@ -32,7 +32,10 @@ B-tree	B 树	搜索码值只存一次、非叶结点另带记录指针的平衡�
 B-tree file organization	B 树文件组织	用 B 树族（本书为 B+ 树）的叶层直接存放记录	14
 backpropagation	反向传播	按预测误差微调网络权值的训练算法	11
 backup coordinator	备用协调器	协调器故障时接管的节点	23
+batch update	批量更新	把多条更新合并成一批执行	25
 Bayes' theorem	贝叶斯定理	由先验与条件概率计算后验概率的公式	11
+benchmark	基准测试	用标准化负载度量系统性能	25
+benchmark suite	基准测试套件	一组覆盖典型操作的基准任务	25
 big data	大数据	数据量、形态与速度超出传统关系数据库处理能力的数据	10
 binary relationship	二元联系	涉及两个实体集的联系	6
 bit array	位数组	位图的本体，元素为 0/1 的数组。	24
@@ -49,6 +52,7 @@ blocking operation	阻塞运算	必须读完全部输入才能产生输出的运
 blocking operator	阻塞运算符	必须读完输入才能产生输出的运算符	22
 blocking problem	阻塞问题	参与者等待协调器决定而无法推进	23
 Bloom filter	布隆过滤器	用位图高效判定某键不在某棵树中	14
+bottleneck	瓶颈	限制系统性能的关键环节	25
 bottom-up construction	自底向上构造	由叶层逐层向上建树，用于初始为空的 B+ 树	14
 bounding box	包围盒	包含结点内全部对象的、平行于坐标轴的最小矩形	14
 Boyce-Codd normal form	BCNF	对每个非平凡函数依赖 α → β，α 都是超码	7
@@ -220,6 +224,7 @@ dimension attribute	维属性	度量与汇总结果据以分组、观察的维	1
 dimension table	维表	供事实表外码引用、描述维取值的表	11
 directed acyclic graph	有向无环图	流处理中描述算子与数据流向的图	10
 directory	目录	其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。	24
+directory system	目录系统	按层次组织、供查询用户与资源的服务	25
 dirty bit	脏位	标记块自上次写回后是否被修改	13
 dirty write	脏写	覆盖了未提交数据的写操作	17
 discretized stream	离散化流	把流按小批次切分后当作 RDD 序列处理	10
@@ -327,6 +332,7 @@ grouping sets	grouping sets	SQL 中显式列出所需分组的构造	11
 growing phase	增长阶段	两阶段封锁中只加锁的阶段	18
 Hadoop Distributed File System	Hadoop 分布式文件系统	Hadoop 的分布式存储层，以块为单位多副本存放数据	10
 Halloween problem	万圣节问题	更新过程中新写入的元组被再次处理的问题	16
+harmonic mean	调和平均数	各速率倒数的平均的倒数	25
 hash function	散列函数	从搜索码值集合到桶地址集合的函数	14
 hash index	散列索引	用散列函数把搜索码映射到桶的索引	14
 hash join	散列连接	按连接属性散列分区后逐分区连接的算法	15
@@ -412,12 +418,14 @@ late materialization	延迟物化	推迟重建元组直到确实需要其值	13
 latent failure / bit rot	潜在故障／位衰减	先前写入成功的扇区后来变为不可读。	12
 lattice	格	多重继承形成的偏序结构	6
 lazy evaluation	惰性求值	仅在结果被需要时才执行计算	10
+LDAP	LDAP	轻量级目录访问协议	25
 leader	领导者	共识协议中负责接受请求的节点	23
 leaf node	叶结点	存放索引项（或记录）的最底层结点	14
 lease	租约	带期限的授权，到期自动失效	23
 left outer join	左外连接	只保留左侧关系中的不匹配元组	4
 left-deep join order	左深连接顺序	连接树左侧可嵌套、右侧为基关系的顺序	16
 left-deep join tree	左深连接树	连接树的右子树都是基关系的一类计划	16
+legacy system	遗留系统	难以替换的旧应用	25
 level	层	LSM 树中树所在的层级，对应 L0…Lk 的下标 k。	24
 linear hashing	线性散列	无需额外一层间接的动态散列，可能有更多溢出桶。	24
 linear probing	线性探测	开地址法中按循环顺序找下一个有空位的桶。	24
@@ -549,6 +557,7 @@ partitioning vector	分区向量	记录各分区边界取值的数组	21
 path expression	路径表达式	用路径定位嵌套数据中的字段	8
 pattern matching	模式匹配	用 like 运算符与 %、_ 通配符对字符串进行的匹配。	3
 Paxos	Paxos	经典的分布式共识协议	23
+performance tuning	性能调优	通过调整设计、索引与参数提高应用性能	25
 persistent messaging	持久消息传递	用持久队列保证消息不丢失的通信方式	23
 phantom	幻象	同一查询两次执行得到不同元组集合的现象	18
 phantom tuple	幻象元组	查询两次执行之间出现的、满足谓词的新元组	18
@@ -567,6 +576,7 @@ plan caching	计划缓存	缓存已编译的执行计划供相同查询复用	16
 platter	盘片	磁盘中两面均覆有磁性材料的扁平圆形盘片。	12
 point query	点查询	检索搜索键取指定值的记录。	24
 population	总体	关联规则所针对的实例集合	11
+power test	功率测试	在固定时间内完成尽可能多事务的基准	25
 PR quadtree	PR 四叉树	按区域而非按点集划分、用于存储点的四叉树。	24
 precedence graph	优先图	用有向边表示事务间冲突先后关系的图	17
 predicate locking	谓词封锁	按谓词而不是数据项加锁	18
@@ -610,6 +620,7 @@ query processing	查询处理	把查询解析、优化并求值为结果的全�
 query processor	查询处理器	编译并执行 DDL/DML	1
 query rewrite	查询重写	在不改变结果的前提下改写查询	16
 query-result caching	查询结果缓存	缓存查询结果，减少重复计算与数据库访问	9
+queueing theory	排队论	研究队列与等待时间的理论	25
 quorum	仲裁	读写需要满足的副本数条件	23
 quorum consensus protocol	仲裁共识协议	按读写仲裁保证一致性的协议	23
 R-tree	R 树	用包围盒组织空间对象的平衡树	14
@@ -620,6 +631,7 @@ range query	范围查询	检索搜索键值落在给定区间内的记录。	24
 range-partitioning sort	范围分区排序	先按范围分区、再各节点局部排序	22
 ranking	排名	用 rank、dense_rank、row_number 等为行排序编号	5
 RDD	RDD	弹性分布式数据集的简称	10
+re-engineering	再工程	在保留数据的前提下重构系统	25
 read-ahead	预读	访问某块时提前把同磁道后续块读入内存。	12
 read-only transaction	只读事务	不修改数据的事务	18
 ready state	就绪状态	参与者完成准备、等待最终决定的阶段	23
@@ -647,6 +659,7 @@ referential-integrity constraint	参照完整性约束		2
 region quadtree	区域四叉树	存储栅格数据，按区域内数组值是否全同决定是否细分。	24
 region query	区域查询	找出与给定区域相交的空间对象	8
 regression	回归	预测一个值而非一个类别的任务	11
+regression testing	回归测试	修改后重跑测试以防功能退化	25
 relation	关系	表和关系是同义词	2
 relation instance	关系实例	关系在某一时刻所含的一组元组	2
 relation schema	关系模式	关系的逻辑设计，含属性及其域	2
@@ -671,6 +684,7 @@ Representation State Transfer	表述性状态转移	以资源与统一接口为�
 resilient distributed dataset	弹性分布式数据集	Spark 中以不可变分区集合表示的内存数据抽象	10
 restrict	限制	存在级联影响时拒绝收回操作	4
 result set	结果集	查询返回的元组集合，可逐行取用	5
+reverse engineering	逆向工程	从现有系统提取设计与模式	25
 revoke	收回	撤销先前授予的权限	4
 right outer join	右外连接	只保留右侧关系中的不匹配元组	4
 rigorous two-phase locking	强两阶段封锁	所有锁都持有到提交的两阶段封锁	18
@@ -696,6 +710,7 @@ SaaS	软件即服务	直接提供应用软件的云服务模式	20
 salt	盐	加密口令时附加的随机值	9
 savepoint	保存点	事务内可回滚到的中间标记	17
 scalar subquery	标量子查询	只返回单个属性、单个元组的子查询，可出现在任何允许返回值表达式的位置。	3
+scale factor	规模因子	基准数据库中数据的相对规模	25
 scaleup	规模扩展	资源与任务规模同比增加时保持性能的能力	20
 schedule	调度	多个事务的操作在时间上的交错顺序	17
 schema	模式	数据库的整体设计；与程序的变量声明类比	1
@@ -811,6 +826,7 @@ three-layer architecture	三层体系结构	界面层、业务逻辑层与数据
 three-phase commit	三阶段提交	减少阻塞的三阶段提交协议	23
 three-tier architecture	三层体系结构	客户端—应用服务器—数据库	1
 three-valued logic	三值逻辑	真值取 true、false、unknown 的逻辑体系。	3
+throughput test	吞吐量测试	在响应时间约束下测最大吞吐	25
 time interval	时间区间	由起止时间及其开闭性确定的时段	14
 time slot	时间段	一节课的开始时间、结束时间与星期	6
 timestamp	时间戳	给事务分配的唯一次序标记	18
@@ -819,6 +835,7 @@ topic	主题	发布-订阅系统中消息的分类通道	10
 topological sort	拓扑排序	把优先图排成线性次序的算法	17
 toss-immediate	立即丢弃	块用完最后一次即释放其缓冲区空间	13
 total participation	全部参与	实体集中的每个实体都参与该联系集	6
+TPC	TPC	事务处理性能委员会的基准系列	25
 track	磁道	盘片表面逻辑划分出的同心圆。	12
 training set	训练集	类别已知、用于学习模型的实例集合	11
 transaction	事务	执行单一逻辑功能的操作集合	1
@@ -873,6 +890,7 @@ window function	窗口函数	在一组相关行（窗口）上求值的函数	5
 with check option	检查选项	置于视图定义末尾，拒绝不满足 where 条件的插入或更新	4
 with clause	with 子句	为当前查询定义临时关系的子句，由 SQL:1999 引入。	3
 word count	词频统计	统计每个词出现次数的经典 MapReduce 示例	10
+workflow	工作流	由多个事务与服务组成的业务流程	25
 workload	工作负载	系统需要处理的一组查询与更新	16
 wound-wait	伤害—等待	老事务抢占、新事务等待的死锁预防方案	18
 write amplification	写放大	插入一个条目所写入的总字节数除以条目大小。	24

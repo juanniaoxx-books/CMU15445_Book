@@ -322,4 +322,13 @@ hide:
 <a href="../chapters/ch24/#245-散列索引">24.5 散列索引</a>
 <a href="../chapters/ch24/#246-小结">24.6 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch25/"><span class="toc-ch-no">第 25 章</span><span class="toc-ch-title">高级应用开发</span><span class="toc-ch-en">Advanced Application Development</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch25/#251-性能调优">25.1 性能调优</a>
+<a href="../chapters/ch25/#252-性能基准测试">25.2 性能基准测试</a>
+<a href="../chapters/ch25/#253-应用开发中的其他问题">25.3 应用开发中的其他问题</a>
+<a href="../chapters/ch25/#254-标准化">25.4 标准化</a>
+<a href="../chapters/ch25/#255-分布式目录系统">25.5 分布式目录系统</a>
+<a href="../chapters/ch25/#256-小结">25.6 小结</a>
+</div>
 </div>
