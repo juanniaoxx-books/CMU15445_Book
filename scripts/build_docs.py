@@ -32,9 +32,10 @@ IMAGES_OUT = DOCS / "images"
 
 VOLUMES = [
     {"no": "第一卷", "zh": "关系模型与 SQL", "en": "Relational Model and SQL"},
-    {"no": "第二卷", "zh": "数据分析", "en": "Data Analytics"},
-    {"no": "第三卷", "zh": "存储与索引", "en": "Storage and Indexing"},
-    {"no": "第四卷", "zh": "高级专题", "en": "Advanced Topics"},
+    {"no": "第二卷", "zh": "数据库设计", "en": "Database Design"},
+    {"no": "第三卷", "zh": "数据分析", "en": "Data Analytics"},
+    {"no": "第四卷", "zh": "存储与索引", "en": "Storage and Indexing"},
+    {"no": "第五卷", "zh": "高级专题", "en": "Advanced Topics"},
 ]
 
 CHAPTERS = [
@@ -43,11 +44,12 @@ CHAPTERS = [
     {"num": 3, "src": "c3.md", "vol": 0, "zh": "SQL 简介", "en": "Introduction to SQL"},
     {"num": 4, "src": "c4.md", "vol": 0, "zh": "中级 SQL", "en": "Intermediate SQL"},
     {"num": 5, "src": "c5.md", "vol": 0, "zh": "高级 SQL", "en": "Advanced SQL"},
-    {"num": 11, "src": "c11.md", "vol": 1, "zh": "数据分析", "en": "Data Analytics"},
-    {"num": 12, "src": "c12.md", "vol": 2, "zh": "物理存储系统", "en": "Physical Storage Systems"},
-    {"num": 13, "src": "c13.md", "vol": 2, "zh": "数据存储结构", "en": "Data Storage Structures"},
-    {"num": 14, "src": "c14.md", "vol": 2, "zh": "索引", "en": "Indexing"},
-    {"num": 24, "src": "c24.md", "vol": 3, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
+    {"num": 6, "src": "c6.md", "vol": 1, "zh": "使用 E-R 模型的数据库设计", "en": "Database Design Using the E-R Model"},
+    {"num": 11, "src": "c11.md", "vol": 2, "zh": "数据分析", "en": "Data Analytics"},
+    {"num": 12, "src": "c12.md", "vol": 3, "zh": "物理存储系统", "en": "Physical Storage Systems"},
+    {"num": 13, "src": "c13.md", "vol": 3, "zh": "数据存储结构", "en": "Data Storage Structures"},
+    {"num": 14, "src": "c14.md", "vol": 3, "zh": "索引", "en": "Indexing"},
+    {"num": 24, "src": "c24.md", "vol": 4, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
 ]
 
 H_RE = re.compile(r'^(#{1,6})[ \t]+(.+?)[ \t]*#*[ \t]*$')
@@ -186,10 +188,14 @@ def transform_chapter(ch):
                     out.append("")
                     out.append('<div class="chap-en">Chapter %s · %s</div>' % (ch["num"], html.escape(ch["en"])))
                     out.append("")
+                    parts = ["图 %d" % stats["figures"]] if stats["figures"] else []
+                    if stats["tables"]:
+                        parts.append("表 %d" % stats["tables"])
+                    metrics = " · ".join(parts) if parts else "无图表"
                     out.append(
                         '<div class="chap-meta"><span>%s</span><span>阅读约 %d 分钟</span>'
-                        "<span>图 %d · 表 %d</span></div>"
-                        % (fmt_words(stats["cjk"]), max(1, round(stats["cjk"] / 430)), stats["figures"], stats["tables"])
+                        "<span>%s</span></div>"
+                        % (fmt_words(stats["cjk"]), max(1, round(stats["cjk"] / 430)), metrics)
                     )
                     i += 1
                     continue

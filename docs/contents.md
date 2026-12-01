@@ -69,8 +69,27 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-2">第二卷　数据分析</h2>
-<p class="toc-vol-en">Volume 2 · Data Analytics</p>
+<h2 id="vol-2">第二卷　数据库设计</h2>
+<p class="toc-vol-en">Volume 2 · Database Design</p>
+<a class="toc-ch" href="../chapters/ch06/"><span class="toc-ch-no">第 6 章</span><span class="toc-ch-title">使用 E-R 模型的数据库设计</span><span class="toc-ch-en">Database Design Using the E-R Model</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch06/#61-设计过程概述">6.1 设计过程概述</a>
+<a href="../chapters/ch06/#62-实体-联系模型">6.2 实体-联系模型</a>
+<a href="../chapters/ch06/#63-复杂属性">6.3 复杂属性</a>
+<a href="../chapters/ch06/#64-映射基数">6.4 映射基数</a>
+<a href="../chapters/ch06/#65-主码">6.5 主码</a>
+<a href="../chapters/ch06/#66-去除实体集中的冗余属性">6.6 去除实体集中的冗余属性</a>
+<a href="../chapters/ch06/#67-把-e-r-图归约为关系模式">6.7 把 E-R 图归约为关系模式</a>
+<a href="../chapters/ch06/#68-扩展的-e-r-特性">6.8 扩展的 E-R 特性</a>
+<a href="../chapters/ch06/#69-e-r-设计中的问题">6.9 E-R 设计中的问题</a>
+<a href="../chapters/ch06/#610-数据建模的其他记号">6.10 数据建模的其他记号</a>
+<a href="../chapters/ch06/#611-数据库设计的其他方面">6.11 数据库设计的其他方面</a>
+<a href="../chapters/ch06/#612-小结">6.12 小结</a>
+</div>
+</div>
+<div class="toc-vol">
+<h2 id="vol-3">第三卷　数据分析</h2>
+<p class="toc-vol-en">Volume 3 · Data Analytics</p>
 <a class="toc-ch" href="../chapters/ch11/"><span class="toc-ch-no">第 11 章</span><span class="toc-ch-title">数据分析</span><span class="toc-ch-en">Data Analytics</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch11/#111-数据分析概述">11.1 数据分析概述</a>
@@ -81,8 +100,8 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-3">第三卷　存储与索引</h2>
-<p class="toc-vol-en">Volume 3 · Storage and Indexing</p>
+<h2 id="vol-4">第四卷　存储与索引</h2>
+<p class="toc-vol-en">Volume 4 · Storage and Indexing</p>
 <a class="toc-ch" href="../chapters/ch12/"><span class="toc-ch-no">第 12 章</span><span class="toc-ch-title">物理存储系统</span><span class="toc-ch-en">Physical Storage Systems</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch12/#121-物理存储介质概述">12.1 物理存储介质概述</a>
@@ -120,8 +139,8 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-4">第四卷　高级专题</h2>
-<p class="toc-vol-en">Volume 4 · Advanced Topics</p>
+<h2 id="vol-5">第五卷　高级专题</h2>
+<p class="toc-vol-en">Volume 5 · Advanced Topics</p>
 <a class="toc-ch" href="../chapters/ch24/"><span class="toc-ch-no">第 24 章</span><span class="toc-ch-title">高级索引技术</span><span class="toc-ch-en">Advanced Indexing Techniques</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch24/#241-布隆过滤器">24.1 布隆过滤器</a>

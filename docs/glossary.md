@@ -203,7 +203,33 @@ hide:
 | with check option | 检查选项 | 置于视图定义末尾，拒绝不满足 where 条件的插入或更新 | 4 |
 | with clause | with 子句 | 为当前查询定义临时关系的子句，由 SQL:1999 引入。 | 3 |
 
-<h2 id="g-vol-2">第二卷　数据分析</h2>
+<h2 id="g-vol-2">第二卷　数据库设计</h2>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| attribute inheritance | 属性继承 | 子实体集自动拥有上层实体集的属性 | 6 |
+| binary relationship | 二元联系 | 涉及两个实体集的联系 | 6 |
+| composite attribute | 复合属性 | 可再分为若干子属性的属性 | 6 |
+| conceptual design | 概念设计 | 用高层模型（如 E-R 模型）刻画企业数据 | 6 |
+| derived attribute | 派生属性 | 取值由其他属性计算得到的属性 | 6 |
+| discriminator | 分辨符 | 弱实体集用以区分同一标识实体下各实体的属性 | 6 |
+| entity set | 实体集 | 具有相同性质（属性）的实体的集合 | 6 |
+| generalization | 泛化 | 把若干实体集的共同特征合并为上层实体集 | 6 |
+| identifying relationship | 识别联系 | 把弱实体集与其标识性实体集联系起来的联系 | 6 |
+| logical design | 逻辑设计 | 把概念模型映射为具体数据模型的模式 | 6 |
+| mapping cardinality | 映射基数 | 一个实体能与多少实体通过联系集相关联 | 6 |
+| multivalued attribute | 多值属性 | 一个实体可以有多个取值的属性 | 6 |
+| partial participation | 部分参与 | 实体集中只有部分实体参与该联系集 | 6 |
+| physical design | 物理设计 | 决定数据在存储介质上的组织与访问方式 | 6 |
+| redundancy | 冗余 | 模式或图中重复表达的信息 | 6 |
+| relationship set | 联系集 | 若干实体集之间的关联 | 6 |
+| specialization | 特化 | 在实体集内按区分特征划分出子实体集 | 6 |
+| ternary relationship | 三元联系 | 涉及三个实体集的联系 | 6 |
+| total participation | 全部参与 | 实体集中的每个实体都参与该联系集 | 6 |
+| UML class diagram | UML 类图 | 用统一建模语言表示的类与关联 | 6 |
+| weak entity set | 弱实体集 | 没有足够属性构成主码、依赖标识性实体集的实体集 | 6 |
+
+<h2 id="g-vol-3">第三卷　数据分析</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
@@ -279,7 +305,7 @@ hide:
 | text mining | 文本挖掘 | 把数据挖掘技术用于文本文档 | 11 |
 | training set | 训练集 | 类别已知、用于学习模型的实例集合 | 11 |
 
-<h2 id="g-vol-3">第三卷　存储与索引</h2>
+<h2 id="g-vol-4">第四卷　存储与索引</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
@@ -446,7 +472,7 @@ hide:
 | volatile | 易失 | 断电或系统崩溃后内容即丢失的性质，如主存。 | 12 |
 | wear leveling | 磨损均衡 | 把擦除操作均匀分布到各物理块，以延长闪存寿命。 | 12 |
 
-<h2 id="g-vol-4">第四卷　高级专题</h2>
+<h2 id="g-vol-5">第五卷　高级专题</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|

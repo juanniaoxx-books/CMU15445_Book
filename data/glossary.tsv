@@ -10,6 +10,7 @@ association rule	关联规则	形如“若 A 则 B”的共现规则	11
 atomic domain	原子域	域中元素被视为不可再分的单位	2
 atomicity	原子性	全做或全不做	1
 attribute	属性	表中的一列	2
+attribute inheritance	属性继承	子实体集自动拥有上层实体集的属性	6
 authorization	授权	规定用户可执行何种访问	1
 authorization graph	授权图	表示权限传递关系的有向图	4
 B+-tree	B+ 树	平衡树索引，所有叶结点等深，非叶结点只作导航	14
@@ -17,6 +18,7 @@ B-tree	B 树	搜索码值只存一次、非叶结点另带记录指针的平衡�
 B-tree file organization	B 树文件组织	用 B 树族（本书为 B+ 树）的叶层直接存放记录	14
 backpropagation	反向传播	按预测误差微调网络权值的训练算法	11
 Bayes' theorem	贝叶斯定理	由先验与条件概率计算后验概率的公式	11
+binary relationship	二元联系	涉及两个实体集的联系	6
 bit array	位数组	位图的本体，元素为 0/1 的数组。	24
 bit-level striping	位级条带化	把每个字节的各个比特分散到多块磁盘上，实践中不再使用。	12
 bit-sliced	位切片	本章未涉及；按全书统一译法列出。	24
@@ -63,9 +65,11 @@ columnar storage	列式存储	列式存储的另一种称呼	13
 commit	提交	使事务的更新在数据库中永久化	4
 compaction	合并	把多层、多棵树归并为一棵的过程；本章称 merge。	24
 compatible relation	相容关系	属性数目相同且对应属性类型相同的关系	2
+composite attribute	复合属性	可再分为若干子属性的属性	6
 composite key / composite search key	复合码 / 复合搜索码	由多个属性组成的搜索码，按字典序比较	14
 composition	复合	把关系运算组合成关系代数表达式	2
 compression	压缩	缩减数据体积以节省空间与 I/O	13
+conceptual design	概念设计	用高层模型（如 E-R 模型）刻画企业数据	6
 concurrency-control manager	并发控制管理器	控制并发事务的相互作用	1
 confidence	置信度	前件为真时后件为真的比例	11
 consistency	一致性	事务保持数据库约束	1
@@ -117,6 +121,7 @@ degree	度	关系的度，即属性数目，与元数同义	2
 deletion entry	删除条目	插入 LSM 树以标记某索引条目被删除的条目。	24
 deletion entry / update entry	删除项 / 更新项	LSM 树中表示删除或更新的特殊索引项	14
 dense index	稠密索引	为文件中每个搜索码值都设一个索引项	14
+derived attribute	派生属性	取值由其他属性计算得到的属性	6
 destination-driven architecture	目的驱动体系结构	由数据仓库周期性向数据源索取新数据	11
 dicing	切块	固定多个维取值时的切片	11
 dictionary	字典	存放元数据与约束名的系统表（数据字典）	4
@@ -124,6 +129,7 @@ dimension attribute	维属性	度量与汇总结果据以分组、观察的维	1
 dimension table	维表	供事实表外码引用、描述维取值的表	11
 directory	目录	其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。	24
 dirty bit	脏位	标记块自上次写回后是否被修改	13
+discriminator	分辨符	弱实体集用以区分同一标识实体下各实体的属性	6
 disk arm	磁盘臂	承载所有读写头并使其一起移动的组件。	12
 disk block	磁盘块	存储分配和检索的逻辑单位，通常 4 到 16 千字节。	12
 disk head / read-write head	磁头／读写头	悬浮于盘片表面上方、用于读写扇区的部件。	12
@@ -140,6 +146,7 @@ elevator algorithm	电梯算法	磁盘臂像电梯一样来回扫描、沿途服
 ELT	抽取-装载-变换	extract, load, transform，先装载后变换	11
 embedded SQL	嵌入式 SQL	在通用编程语言中直接书写 SQL	5
 entity recognition	实体识别	识别文本中的实体提及并消歧	11
+entity set	实体集	具有相同性质（属性）的实体的集合	6
 entity-relationship model	实体-联系模型	用实体及实体间联系建模	1
 erase block	擦除块	闪存中擦除操作的最小单位，包含若干页。	12
 ETL	抽取-转换-装载	extract, transform, load，先抽取再变换后装载	11
@@ -175,6 +182,7 @@ fudge factor	修正因子	计算桶数 (n<sub>r</sub>/f<sub>r</sub>)(1 + d) 时�
 full outer join	全外连接	同时保留两侧关系中的不匹配元组	4
 functional	函数式	以无副作用函数求值描述计算的查询语言类别	2
 fuzzy lookup	模糊查找	借助近似匹配纠正名称、地址等错误	11
+generalization	泛化	把若干实体集的共同特征合并为上层实体集	6
 global depth	全局深度	其他文献对本章 i 的称法，即桶地址表所用的散列位数。	24
 grant	授予	把权限赋予用户或角色	4
 group by	分组	按指定属性把元组划入若干分组的子句。	3
@@ -189,6 +197,7 @@ HOLAP	混合 OLAP	内存与关系数据库混合存放的 OLAP	11
 hot swapping	热插拔	在不断电的情况下更换故障磁盘。	12
 householding	按户归并	把同一住户的记录合并，使每户只寄一份邮件	11
 hybrid row/column store	混合行/列存储	同时提供行式与列式存储的数据库	13
+identifying relationship	识别联系	把弱实体集与其标识性实体集联系起来的联系	6
 imperative	命令式	以运算序列描述计算的查询语言类别	2
 index	索引	指向数据项的辅助数据结构	1
 index entry / index record	索引项 / 索引记录	由搜索码值和指向记录的指针组成	14
@@ -228,12 +237,14 @@ log disk	日志磁盘	按写发生顺序顺序记录写操作的磁盘	13
 log-structured merge tree (LSM tree)	日志结构合并树	由内存树 L0 与磁盘树 L1…Lk 组成的写优化索引。	24
 log-structured merge tree，LSM	日志结构合并树		24
 log-structured merge tree，LSM tree	日志结构合并树		14
+logical design	逻辑设计	把概念模型映射为具体数据模型的模式	6
 logical level	逻辑层	描述存了什么数据及关系	1
 logical schema	逻辑模式	逻辑层的数据库设计	1
 LRU	最近最少使用	淘汰最近最少被引用块的策略	13
 LSM tree	日志结构合并树	由内存树与多层磁盘树组成、写优化的索引	14
 magnetic disk	磁盘	数据长期在线存储的主要介质，亦称硬盘驱动器（HDD）。	12
 main-memory database	主存数据库	全部数据驻留内存并据此优化的数据库	13
+mapping cardinality	映射基数	一个实体能与多少实体通过联系集相关联	6
 materialized view	物化视图	结果被实际存储的视图。	3
 maximum margin line	最大间隔线	到两类最近点距离最大的分割线	11
 mean time to failure, MTTF	平均无故障时间		12
@@ -251,6 +262,7 @@ multilevel index	多级索引	在索引之上再建索引，含两级或更多�
 multiset	多重集	允许包含重复元素的集合	2
 multiset relational algebra	多重集关系代数	允许重复的扩展关系代数，用于刻画 SQL 的语义。	3
 multitable clustering	多表聚簇	把多个关系的相关记录存于同一块	13
+multivalued attribute	多值属性	一个实体可以有多个取值的属性	6
 naive Bayes	朴素贝叶斯	假定属性分布相互独立的贝叶斯分类器	11
 naive users	普通用户	通过预定义界面交互	1
 NAND flash	NAND 闪存	主要用于数据存储的闪存变体，按页读取。	12
@@ -286,9 +298,11 @@ overflow chaining	溢出链	把溢出桶链接成链表，又称闭地址法	14
 page	页	与块同义的存储单位，也指一个缓冲区块	13
 page directory	页目录	记录各页空间使用情况、用于定位空闲页的结构	13
 parity	奇偶校验	由一组块按位异或得到的冗余信息，可恢复单个丢失块。	12
+partial participation	部分参与	实体集中只有部分实体参与该联系集	6
 partitioning	分区	把关系按属性值划分为分别存储的更小关系	13
 pattern matching	模式匹配	用 like 运算符与 %、_ 通配符对字符串进行的匹配。	3
 physical data independence	物理数据独立性	应用不依赖物理模式	1
+physical design	物理设计	决定数据在存储介质上的组织与访问方式	6
 physical level	物理层	描述数据实际如何存储	1
 physical schema	物理模式	物理层的数据库设计	1
 pin	钉住	标记块正在使用，使其不被淘汰	13
@@ -325,6 +339,7 @@ recovery	恢复	崩溃后把数据库恢复到一致状态	13
 recovery manager	恢复管理器	检测故障并恢复数据库	1
 recursive view	递归视图	在定义中引用自身的视图	5
 redistribution	重新分配	在结点与兄弟之间搬移项以避免分裂或合并	14
+redundancy	冗余	模式或图中重复表达的信息	6
 redundant arrays of independent disks, RAID	独立磁盘冗余阵列		12
 referenced relation	被引用关系	被外码引用的关系 r₂	2
 referencing relation	引用关系	含有外码的关系 r₁	2
@@ -339,6 +354,7 @@ relation schema	关系模式	关系的逻辑设计，含属性及其域	2
 relational algebra	关系代数	以关系为输入输出的一组运算	2
 relational database	关系数据库		2
 relational model	关系模型	用表（关系）表示数据	1
+relationship set	联系集	若干实体集之间的关联	6
 rename	更名	ρ，为关系或属性命名	2
 reordering of writes	写重排	实际写盘顺序与逻辑写顺序不同	13
 reorganization	重组	重建文件或索引以恢复顺序性与空间利用率	14
@@ -395,6 +411,7 @@ space-filling curve	空间填充曲线	本章未涉及；按全书统一译法�
 sparse index	稀疏索引	只为部分搜索码值设索引项，仅可用于聚簇索引	14
 spatial index	空间索引	为二维及以上空间数据建立的索引	14
 spatial join	空间连接	按空间相交条件做的连接；四叉树实现比 R 树简单。	24
+specialization	特化	在实体集内按区分特征划分出子实体集	6
 SQL environment	SQL 环境	每个连接对应的默认目录、模式与用户标识	4
 SSTable	排序字符串表	不可变的有序磁盘表，即本章写到磁盘的 L0 树；保留英文 SSTable。	24
 star schema	星形模式	一个事实表加多个维表构成的模式	11
@@ -418,6 +435,7 @@ table	表	关系在 SQL 与商用系统中的通常说法	2
 table function	表函数	返回一张表（多行）的函数	5
 temporal data	时态数据	带有效时间区间的数据	14
 temporal index	时态索引	为时间点/时间区间查询建立的索引	14
+ternary relationship	三元联系	涉及三个实体集的联系	6
 tertiary storage / offline storage	第三级存储器／脱机存储器	层次结构中最低层，如磁带与光盘库。	12
 test set	测试集	用于检验模型预测效果的实例集合	11
 text mining	文本挖掘	把数据挖掘技术用于文本文档	11
@@ -427,6 +445,7 @@ three-valued logic	三值逻辑	真值取 true、false、unknown 的逻辑体系
 time interval	时间区间	由起止时间及其开闭性确定的时段	14
 tombstone	墓碑标记	标记删除的条目，对应本章的删除条目（deletion entry）。	24
 toss-immediate	立即丢弃	块用完最后一次即释放其缓冲区空间	13
+total participation	全部参与	实体集中的每个实体都参与该联系集	6
 track	磁道	盘片表面逻辑划分出的同心圆。	12
 training set	训练集	类别已知、用于学习模型的实例集合	11
 transaction	事务	执行单一逻辑功能的操作集合	1
@@ -436,6 +455,7 @@ transitive closure	传递闭包	由关系反复复合得到的关系	5
 trigger	触发器	在指定事件发生时自动执行的动作	5
 tuple	元组	表中的一行	2
 two-tier architecture	两层体系结构	客户端应用直接调用数据库	1
+UML class diagram	UML 类图	用统一建模语言表示的类与关联	6
 union	并	∪，需相容关系	2
 unique	唯一	声明所列属性构成超码	4
 uniquifier attribute	唯一化属性	与搜索码组成唯一复合码的附加属性	14
@@ -451,6 +471,7 @@ view level	视图层	只描述数据库的一部分	1
 view maintenance	视图维护	底层关系变化时更新物化视图的过程	4
 virtual private database (VPD)	虚拟专用数据库	Oracle 提供的行级授权机制	4
 volatile	易失	断电或系统崩溃后内容即丢失的性质，如主存。	12
+weak entity set	弱实体集	没有足够属性构成主码、依赖标识性实体集的实体集	6
 wear leveling	磨损均衡	把擦除操作均匀分布到各物理块，以延长闪存寿命。	12
 window function	窗口函数	在一组相关行（窗口）上求值的函数	5
 with check option	检查选项	置于视图定义末尾，拒绝不满足 where 条件的插入或更新	4
