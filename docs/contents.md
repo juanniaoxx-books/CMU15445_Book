@@ -244,10 +244,39 @@ hide:
 <a href="../chapters/ch18/#1810-并发控制的高级话题">18.10 并发控制的高级话题</a>
 <a href="../chapters/ch18/#1811-小结">18.11 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch19/"><span class="toc-ch-no">第 19 章</span><span class="toc-ch-title">恢复系统</span><span class="toc-ch-en">Recovery System</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch19/#191-故障分类">19.1 故障分类</a>
+<a href="../chapters/ch19/#192-存储">19.2 存储</a>
+<a href="../chapters/ch19/#193-恢复与原子性">19.3 恢复与原子性</a>
+<a href="../chapters/ch19/#194-恢复算法">19.4 恢复算法</a>
+<a href="../chapters/ch19/#195-缓冲区管理">19.5 缓冲区管理</a>
+<a href="../chapters/ch19/#196-非易失存储丢失时的故障">19.6 非易失存储丢失时的故障</a>
+<a href="../chapters/ch19/#197-用远程备份实现高可用">19.7 用远程备份实现高可用</a>
+<a href="../chapters/ch19/#198-早期锁释放与逻辑撤销操作">19.8 早期锁释放与逻辑撤销操作</a>
+<a href="../chapters/ch19/#199-aries">19.9 ARIES</a>
+<a href="../chapters/ch19/#1910-主存数据库中的恢复">19.10 主存数据库中的恢复</a>
+<a href="../chapters/ch19/#1911-小结">19.11 小结</a>
+</div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-8">第八卷　高级专题</h2>
-<p class="toc-vol-en">Volume 8 · Advanced Topics</p>
+<h2 id="vol-8">第八卷　并行与分布式</h2>
+<p class="toc-vol-en">Volume 8 · Parallel and Distributed Databases</p>
+<a class="toc-ch" href="../chapters/ch20/"><span class="toc-ch-no">第 20 章</span><span class="toc-ch-title">数据库系统体系结构</span><span class="toc-ch-en">Database-System Architectures</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch20/#201-概述">20.1 概述</a>
+<a href="../chapters/ch20/#202-集中式数据库系统">20.2 集中式数据库系统</a>
+<a href="../chapters/ch20/#203-服务器系统体系结构">20.3 服务器系统体系结构</a>
+<a href="../chapters/ch20/#204-并行系统">20.4 并行系统</a>
+<a href="../chapters/ch20/#205-分布式系统">20.5 分布式系统</a>
+<a href="../chapters/ch20/#206-并行与分布式系统中的事务处理">20.6 并行与分布式系统中的事务处理</a>
+<a href="../chapters/ch20/#207-基于云的服务">20.7 基于云的服务</a>
+<a href="../chapters/ch20/#208-小结">20.8 小结</a>
+</div>
+</div>
+<div class="toc-vol">
+<h2 id="vol-9">第九卷　高级专题</h2>
+<p class="toc-vol-en">Volume 9 · Advanced Topics</p>
 <a class="toc-ch" href="../chapters/ch24/"><span class="toc-ch-no">第 24 章</span><span class="toc-ch-title">高级索引技术</span><span class="toc-ch-en">Advanced Indexing Techniques</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch24/#241-布隆过滤器">24.1 布隆过滤器</a>

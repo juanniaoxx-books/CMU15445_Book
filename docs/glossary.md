@@ -713,8 +713,13 @@ hide:
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
 | ABA problem | ABA 问题 | 值回到原状导致 CAS 误判的并发问题 | 18 |
+| analysis pass | 分析阶段 | 确定崩溃时的活动事务与脏页 | 19 |
+| ARIES | ARIES | 分析、重做、撤销三趟的经典恢复算法 | 19 |
+| buffer management | 缓冲区管理 | 恢复系统对缓冲池的钉住与刷写策略 | 19 |
 | cascadeless schedule | 无级联调度 | 事务只读取已提交数据，避免级联回滚 | 17 |
 | cascading rollback | 级联回滚 | 一个事务回滚导致依赖它的事务也必须回滚 | 17 |
+| checkpoint | 检查点 | 定期把缓冲区内容与日志落盘、缩短恢复时间的标记 | 19 |
+| cloud computing | 云计算 | 按需提供计算与存储资源的模式 | 19 |
 | compare-and-swap | 比较并交换 | 原子地比较并写入的硬件指令，即 CAS | 18 |
 | compatibility function | 相容函数 | 判断两种锁模式能否同时持有的函数 | 18 |
 | compensating transaction | 补偿事务 | 撤销已发生的外部动作的事务 | 17 |
@@ -726,12 +731,17 @@ hide:
 | data item | 数据项 | 事务读写的单位，可以是元组、页或关系 | 17 |
 | deadlock | 死锁 | 多个事务循环等待对方持有的锁 | 18 |
 | deadlock prevention | 死锁预防 | 通过排序或抢占避免死锁的策略 | 18 |
+| deferred-modification | 延迟修改 | 事务提交前不写数据库、只写日志的策略 | 19 |
 | degree of concurrency | 并发度 | 同时执行的事务数量 | 17 |
 | degree-two consistency | 二级一致性 | 只锁写操作、不锁读操作的弱一致性 | 18 |
 | dirty write | 脏写 | 覆盖了未提交数据的写操作 | 17 |
+| failure classification | 故障分类 | 事务故障、系统崩溃、介质故障等类别 | 19 |
 | first committer wins | 先提交者胜 | 快照隔离中先提交者成功、后提交者中止 | 18 |
+| force output | 强制输出 | 提交时强制把日志（或数据）写盘 | 19 |
+| fuzzy checkpoint | 模糊检查点 | 不停止事务的检查点 | 19 |
 | granularity hierarchy | 粒度层次 | 数据库、区域、文件、记录等锁粒度构成的层次 | 18 |
 | growing phase | 增长阶段 | 两阶段封锁中只加锁的阶段 | 18 |
+| immediate-modification | 立即修改 | 事务执行期间就写数据库的策略 | 19 |
 | increment lock | 增量锁 | 允许并发累加的锁模式 | 18 |
 | index locking | 索引封锁 | 在索引项上加锁以避免幻象的协议 | 18 |
 | intention lock | 意向锁 | 表明在更低粒度上加锁意图的锁 | 18 |
@@ -744,36 +754,50 @@ hide:
 | lock point | 封锁点 | 两阶段封锁中事务取得最后一个锁的时刻 | 18 |
 | lock table | 锁表 | 记录数据项当前锁持有者的内存结构 | 18 |
 | log record | 日志记录 | 记录事务标识、数据项、旧值与新值的日志条目 | 17 |
+| logical undo | 逻辑撤销 | 按操作语义而非物理页撤销修改 | 19 |
 | long-duration transaction | 长事务 | 运行时间长、持有资源久的事务 | 18 |
+| media failure | 介质故障 | 磁盘等非易失存储损坏导致的故障 | 19 |
+| multilevel cache | 多级缓存 | 寄存器、缓存、内存构成的多层存储 | 19 |
 | multiple granularity | 多粒度 | 允许按不同粒度（元组、页、表）加锁 | 18 |
 | multiversion concurrency control | 多版本并发控制 | 为数据项保留多个版本以支持并发读写 | 18 |
 | multiversion timestamp ordering | 多版本时间戳排序 | 按时间戳选择版本的多版本协议 | 18 |
 | observable external write | 可观察的外部写 | 数据库之外的实体能看到的输出 | 17 |
 | phantom | 幻象 | 同一查询两次执行得到不同元组集合的现象 | 18 |
 | phantom tuple | 幻象元组 | 查询两次执行之间出现的、满足谓词的新元组 | 18 |
+| physical undo | 物理撤销 | 按页与字节恢复旧值的撤销方式 | 19 |
 | precedence graph | 优先图 | 用有向边表示事务间冲突先后关系的图 | 17 |
 | predicate locking | 谓词封锁 | 按谓词而不是数据项加锁 | 18 |
 | predicate read | 谓词读 | 按谓词而非按数据项读取数据 | 18 |
 | read-only transaction | 只读事务 | 不修改数据的事务 | 18 |
 | real-time system | 实时系统 | 对响应时间有硬性要求的系统 | 18 |
 | recoverable schedule | 可恢复调度 | 事务只在读取过的数据提交之后才提交 | 17 |
+| recovery scheme | 恢复方案 | 故障后把数据库恢复到一致状态的机制 | 19 |
 | recovery system | 恢复系统 | 负责故障后恢复数据库的部件 | 17 |
+| redo | 重做 | 按日志重新执行已提交事务的修改 | 19 |
+| remote backup | 远程备份 | 在异地保存副本以便接管的高可用方案 | 19 |
+| remote backup site | 远程备份站点 | 主站点故障时接管的异地副本 | 19 |
 | rigorous two-phase locking | 强两阶段封锁 | 所有锁都持有到提交的两阶段封锁 | 18 |
 | savepoint | 保存点 | 事务内可回滚到的中间标记 | 17 |
 | schedule | 调度 | 多个事务的操作在时间上的交错顺序 | 17 |
 | serial schedule | 串行调度 | 一个事务执行完再执行另一个事务的调度 | 17 |
 | serializable | 可串行化 | 与某个串行调度等价的一类并发调度 | 17 |
 | serializable snapshot isolation | 可串行化快照隔离 | 在快照隔离之上增加串行化检查 | 17 |
+| shared-disk architecture | 共享磁盘体系结构 | 多节点共享磁盘的并行结构 | 19 |
+| shared-nothing architecture | 无共享体系结构 | 各节点独立内存与磁盘的并行结构 | 19 |
 | shrinking phase | 收缩阶段 | 两阶段封锁中只解锁的阶段 | 18 |
 | snapshot isolation | 快照隔离 | 事务读取事务开始时的快照、提交时检查写冲突 | 18 |
 | stable storage | 稳定存储 | 即使发生故障也不会丢失数据的理想存储 | 17 |
 | starvation | 饿死 | 事务长期得不到所需资源而无法推进 | 18 |
+| storage-area network | 存储区域网 | 用专用网络连接存储设备的架构 | 19 |
 | strict two-phase locking | 严格两阶段封锁 | 事务持有全部排他锁直到提交的两阶段封锁 | 18 |
 | Thomas&#x27; write rule | 托马斯写规则 | 忽略过时写操作的时间戳规则 | 18 |
 | timestamp | 时间戳 | 给事务分配的唯一次序标记 | 18 |
 | topological sort | 拓扑排序 | 把优先图排成线性次序的算法 | 17 |
 | tree protocol | 树协议 | 按数据库图的树形结构加锁的协议 | 18 |
+| two-phase commit | 两阶段提交 | 分布式事务的提交协议 | 19 |
 | two-phase locking | 两阶段封锁 | 先只加锁、后只解锁的协议 | 18 |
+| undo | 撤销 | 按日志回滚未提交事务的修改 | 19 |
+| undo logging | 撤销日志 | 先写日志再写数据、失败时按日志撤销的策略 | 19 |
 | validation | 验证 | 提交前检查是否与其他事务冲突的协议 | 18 |
 | validation protocol | 验证协议 | 提交前检查读写冲突的并发控制方案 | 18 |
 | victim | 牺牲者 | 死锁恢复中被选中回滚的事务 | 18 |
@@ -784,8 +808,30 @@ hide:
 | wound-wait | 伤害—等待 | 老事务抢占、新事务等待的死锁预防方案 | 18 |
 | write skew | 写偏斜 | 两个事务各写不同数据却共同破坏约束的异常 | 18 |
 | write-ahead log | 预写日志 | 先把修改写入日志再写数据库的协议 | 17 |
+| write-ahead logging | 预写日志 | 日志必须先于数据落盘 | 19 |
 
-<h2 id="g-vol-8">第八卷　高级专题</h2>
+<h2 id="g-vol-8">第八卷　并行与分布式</h2>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| centralized database system | 集中式数据库系统 | 在单台机器上运行的数据库系统 | 20 |
+| client-server architecture | 客户-服务器体系结构 | 客户进程请求、服务器进程提供数据与服务 | 20 |
+| cloud service | 云服务 | 通过网络按需提供的计算与存储服务 | 20 |
+| data server | 数据服务器 | 向客户返回页或元组、由客户执行查询的服务器 | 20 |
+| database-system architecture | 数据库系统体系结构 | 数据库系统所依托的硬件与软件结构 | 20 |
+| distributed system | 分布式系统 | 地理上分散、通过网络协作的多个站点 | 20 |
+| IaaS | 基础设施即服务 | 提供虚拟机与存储的云服务模式 | 20 |
+| interconnection network | 互连网络 | 并行系统中处理器与存储之间的连接结构 | 20 |
+| PaaS | 平台即服务 | 提供运行环境与数据库平台的云服务模式 | 20 |
+| SaaS | 软件即服务 | 直接提供应用软件的云服务模式 | 20 |
+| scaleup | 规模扩展 | 资源与任务规模同比增加时保持性能的能力 | 20 |
+| shared disk | 共享磁盘 | 多个处理器各有内存、共享磁盘的并行结构 | 20 |
+| shared memory | 共享内存 | 多个处理器访问同一内存的并行结构 | 20 |
+| shared nothing | 无共享 | 各处理器各有内存与磁盘、通过网络协作的结构 | 20 |
+| speedup | 加速比 | 增加资源后处理同一任务的提速倍数 | 20 |
+| transaction server | 事务服务器 | 执行事务并返回结果的服务器 | 20 |
+
+<h2 id="g-vol-9">第九卷　高级专题</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|

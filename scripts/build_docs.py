@@ -38,7 +38,8 @@ VOLUMES = [
     {"no": "第五卷", "zh": "存储与索引", "en": "Storage and Indexing"},
     {"no": "第六卷", "zh": "查询处理", "en": "Query Processing"},
     {"no": "第七卷", "zh": "事务管理", "en": "Transaction Management"},
-    {"no": "第八卷", "zh": "高级专题", "en": "Advanced Topics"},
+    {"no": "第八卷", "zh": "并行与分布式", "en": "Parallel and Distributed Databases"},
+    {"no": "第九卷", "zh": "高级专题", "en": "Advanced Topics"},
 ]
 
 CHAPTERS = [
@@ -60,7 +61,9 @@ CHAPTERS = [
     {"num": 16, "src": "c16.md", "vol": 5, "zh": "查询优化", "en": "Query Optimization"},
     {"num": 17, "src": "c17.md", "vol": 6, "zh": "事务", "en": "Transactions"},
     {"num": 18, "src": "c18.md", "vol": 6, "zh": "并发控制", "en": "Concurrency Control"},
-    {"num": 24, "src": "c24.md", "vol": 7, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
+    {"num": 19, "src": "c19.md", "vol": 6, "zh": "恢复系统", "en": "Recovery System"},
+    {"num": 20, "src": "c20.md", "vol": 7, "zh": "数据库系统体系结构", "en": "Database-System Architectures"},
+    {"num": 24, "src": "c24.md", "vol": 8, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
 ]
 
 H_RE = re.compile(r'^(#{1,6})[ \t]+(.+?)[ \t]*#*[ \t]*$')

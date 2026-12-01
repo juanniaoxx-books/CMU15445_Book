@@ -96,7 +96,10 @@ nav:
   - 第七卷　事务管理:
       - 第 17 章　事务: chapters/ch17.md
       - 第 18 章　并发控制: chapters/ch18.md
-  - 第八卷　高级专题:
+      - 第 19 章　恢复系统: chapters/ch19.md
+  - 第八卷　并行与分布式:
+      - 第 20 章　数据库系统体系结构: chapters/ch20.md
+  - 第九卷　高级专题:
       - 第 24 章　高级索引技术: chapters/ch24.md
   - 附录:
       - 术语表: glossary.md
@@ -111,7 +114,7 @@ extra:
       link: .
     - text: 目录
       link: contents/
-    - text: 八卷
+    - text: 九卷
       children:
         - text: 第一卷　关系模型与 SQL
           link: chapters/ch01/
@@ -127,7 +130,9 @@ extra:
           link: chapters/ch15/
         - text: 第七卷　事务管理
           link: chapters/ch17/
-        - text: 第八卷　高级专题
+        - text: 第八卷　并行与分布式
+          link: chapters/ch20/
+        - text: 第九卷　高级专题
           link: chapters/ch24/
     - text: 附录
       children:
