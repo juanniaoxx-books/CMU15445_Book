@@ -1,6 +1,6 @@
 # 数据库系统概念 · 中文译注（MkDocs 版）
 
-把工作区里的章节 Markdown（`c1.md` … `c24.md`）编排成一本可以连续阅读、可全文检索的电子书，并通过 GitHub Pages 发布。版式对照 [ospp-zh](https://stx-x.github.io/ospp-zh/)（《操作系统：原理与实践》中文讲义）复刻：封面页、分卷导航、章末目录、字号调节与插图放大。
+把全书 26 章的 Markdown（`c1.md` … `c26.md`）编排成一本可以连续阅读、可全文检索的电子书，并通过 GitHub Pages 发布。全书约 **70 万字**、9 卷、**288 幅插图**，附录术语表收录 **900 余条**术语。版式对照 [ospp-zh](https://stx-x.github.io/ospp-zh/)（《操作系统：原理与实践》中文讲义）复刻：封面页、分卷导航、章末目录、字号调节与插图放大。
 
 在线地址（部署后）：<https://wearybird.github.io/dbsc-zh/>
 
@@ -14,11 +14,17 @@
 | --- | --- |
 | ![目录](screenshots/contents.jpg) | ![深色模式](screenshots/dark.jpg) |
 
+| 第 18 章 并发控制 | 第 26 章 区块链数据库 |
+| --- | --- |
+| ![并发控制](screenshots/chapter18.jpg) | ![区块链](screenshots/chapter26.jpg) |
+
 ## 目录结构
 
 ```
 .
-├── c1.md … c24.md          # 章节源文件（正文，唯一的内容来源）
+├── c1.md … c26.md          # 章节源文件（正文，唯一的内容来源）
+├── data/glossary.tsv       # 全书术语表（en / zh / note / chapter）
+├── cs-book-kit/            # 可复用套件：把同一流程套到别的书上
 ├── images/                 # 插图源文件（按章分目录）
 ├── scripts/build_docs.py   # 生成脚本：章节页 / 目录 / 术语表 / 插图
 ├── docs/                   # MkDocs 源目录（静态文件手写，章节页由脚本生成）
@@ -64,7 +70,7 @@ python3 -m venv .venv
 ## 实现要点
 
 - **排版**：正文用宋体、标题用黑体，2em 首行缩进、两端对齐；代码用等宽字体并带语言角标；表格沿用书籍的三线表样式。
-- **导航**：页头为「首页 / 目录 / 四卷 / 附录 / GitHub」，与侧栏的卷-章结构对应；右侧为「本页目录」。
+- **导航**：页头为「首页 / 目录 / 九卷 / 附录 / GitHub」，与侧栏的卷-章结构对应；右侧为「本页目录」。
 - **阅读增强**：右下角 A A A 调节字号（记忆在 localStorage），顶部阅读进度条，点击插图放大，Ctrl/⌘ + K 搜索。
 - **搜索**：Material 本地搜索 + jieba 中文分词。
 
