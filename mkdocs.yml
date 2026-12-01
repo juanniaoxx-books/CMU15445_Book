@@ -3,7 +3,7 @@
 # 文档源目录：docs/（章节页由 scripts/build_docs.py 生成）
 # ---------------------------------------------------------------------------
 site_name: 数据库系统概念
-site_url: https://wearybird.github.io/dbsc-zh/
+site_url: https://juanniaoxx.github.io/CMU15445_Book/
 site_description: 《Database System Concepts》第七版中文译注 · 关系模型与 SQL / 数据分析 / 存储与索引 / 高级专题
 site_author: WearyBird
 copyright: 译文仅供学习交流 · 原书版权归 Abraham Silberschatz、Henry F. Korth、S. Sudarshan 与 McGraw-Hill 所有
@@ -113,7 +113,7 @@ nav:
 extra:
   generator: false
   homepage: .
-  repo: https://github.com/WearyBird/dbsc-zh
+  repo: https://github.com/juanniaoxx/CMU15445_Book
   booknav:
     - text: 首页
       link: .
