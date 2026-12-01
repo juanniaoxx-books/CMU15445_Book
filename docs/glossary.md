@@ -642,38 +642,71 @@ hide:
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
+| adaptive query processing | 自适应查询处理 | 运行时根据实际数据调整执行计划 | 16 |
+| anti-semijoin | 反半连接 | 只保留左关系中不存在匹配元组的连接变体 | 16 |
 | block nested-loop join | 块嵌套循环连接 | 以块为单位减少外层扫描次数的嵌套循环连接 | 15 |
 | blocking operation | 阻塞运算 | 必须读完全部输入才能产生输出的运算 | 15 |
 | build input | 构建输入 | 散列连接中用于建立散列表的输入关系 | 15 |
 | cache-conscious algorithm | 缓存敏感算法 | 针对缓存层级与缺失代价设计的算法 | 15 |
+| cardinality estimation | 基数估计 | 估计中间结果元组数的方法 | 16 |
 | cost estimate | 代价估计 | 对执行计划所需磁盘访问、CPU 与传输开销的估算 | 15 |
+| cost-based optimization | 基于代价的优化 | 枚举候选计划并按代价选择的方法 | 16 |
+| cost-based optimizer | 基于代价的优化器 | 按代价比较候选计划的优化器 | 16 |
+| decorrelation | 去相关 | 把相关子查询改写为连接或半连接的过程 | 16 |
+| deferred view maintenance | 延迟视图维护 | 事务提交后再批量更新物化视图 | 16 |
 | demand-driven evaluation | 需求驱动求值 | 由上层运算按需拉取数据的求值方式 | 15 |
 | demand-driven pipeline | 需求驱动流水线 | 由上层按需拉取数据的流水线 | 15 |
 | double buffering | 双缓冲 | 在一块缓冲被处理时预取下一块的机制 | 15 |
 | double-pipelined join | 双流水线连接 | 两个输入都不必完全物化的连接算法 | 15 |
+| dynamic programming | 动态规划 | 按子集枚举并保存最优子计划的优化算法 | 16 |
+| equi-depth histogram | 等深直方图 | 每个桶包含大致相同元组数的直方图 | 16 |
+| equi-width histogram | 等宽直方图 | 每个桶覆盖等宽取值范围的直方图 | 16 |
+| equivalence rule | 等价规则 | 把一个表达式改写为等价表达式的变换规则 | 16 |
 | external sorting | 外部排序 | 数据量超出内存时的排序—归并方法 | 15 |
+| Halloween problem | 万圣节问题 | 更新过程中新写入的元组被再次处理的问题 | 16 |
 | hash join | 散列连接 | 按连接属性散列分区后逐分区连接的算法 | 15 |
+| heuristic optimization | 启发式优化 | 按经验规则改写查询、不逐一比较代价的优化方式 | 16 |
+| hint | 提示 | 给优化器的建议，用于影响计划选择 | 16 |
+| histogram | 直方图 | 用分桶统计近似描述属性值分布的统计信息 | 16 |
 | hybrid hash join | 混合散列连接 | 部分分区常驻内存的散列连接变体 | 15 |
 | hybrid merge join | 混合归并连接 | 结合排序与索引的归并连接变体 | 15 |
+| immediate view maintenance | 立即视图维护 | 在事务内立即更新物化视图 | 16 |
+| incremental view maintenance | 增量视图维护 | 只根据变化量更新物化视图 | 16 |
 | indexed nested-loop join | 索引嵌套循环连接 | 内层关系带索引的嵌套循环连接 | 15 |
 | inner relation | 内层关系 | 嵌套循环连接中被反复扫描的关系 | 15 |
+| interesting order | 感兴趣的序 | 排序或分组可利用的属性顺序 | 16 |
 | iterator | 迭代器 | 每次调用返回一个元组、支持流水线的接口 | 15 |
+| join enumeration | 连接枚举 | 列出所有可能连接顺序的过程 | 16 |
+| join minimization | 连接最小化 | 消除冗余连接以简化查询的技术 | 16 |
+| join order | 连接顺序 | 多个关系连接时的先后次序 | 16 |
+| left-deep join order | 左深连接顺序 | 连接树左侧可嵌套、右侧为基关系的顺序 | 16 |
+| left-deep join tree | 左深连接树 | 连接树的右子树都是基关系的一类计划 | 16 |
 | materialization | 物化 | 把中间结果写入临时关系后再供上层使用 | 15 |
 | materialized evaluation | 物化求值 | 把中间结果写入临时关系再求值的方式 | 15 |
+| memoization | 记忆化 | 缓存已算出的子计划以避免重复计算 | 16 |
 | merge join | 归并连接 | 利用两个关系已排序的性质做归并的连接算法 | 15 |
+| most frequent value | 最频繁值 | 出现频率特别高的取值，常单独统计 | 16 |
+| multiquery optimization | 多查询优化 | 对一组查询统一优化、共享公共计算 | 16 |
 | nested-loop join | 嵌套循环连接 | 对外层每个元组扫描内层关系的连接算法 | 15 |
 | outer relation | 外层关系 | 嵌套循环连接中被逐元组扫描的关系 | 15 |
+| parametric query optimization | 参数化查询优化 | 为不同参数预先规划好一组计划 | 16 |
 | pipelined evaluation | 流水线求值 | 运算结果直接交给上层、不落盘的求值方式 | 15 |
 | pipelining | 流水线 | 把运算结果直接交给上层运算、避免中间结果落盘 | 15 |
+| plan caching | 计划缓存 | 缓存已编译的执行计划供相同查询复用 | 16 |
 | probe input | 探测输入 | 散列连接中用于探测散列表的输入关系 | 15 |
 | producer-driven pipeline | 生产者驱动流水线 | 由下层主动推送数据的流水线 | 15 |
 | query compilation | 查询编译 | 把查询计划编译为机器码以加速执行 | 15 |
 | query evaluation plan | 查询求值计划 | 由关系代数运算构成的执行方案（算子树） | 15 |
 | query execution engine | 查询执行引擎 | 按计划调度运算符、管理缓冲的执行部件 | 15 |
 | query processing | 查询处理 | 把查询解析、优化并求值为结果的全过程 | 15 |
+| query rewrite | 查询重写 | 在不改变结果的前提下改写查询 | 16 |
 | run | 有序段 | 外部排序中已排好序的一段数据 | 15 |
 | selection operation | 选择运算 | 按谓词挑出元组的运算及其实现算法 | 15 |
+| selectivity | 选择度 | 满足谓词的元组占全体的比例 | 16 |
+| semijoin | 半连接 | 只保留左关系中存在匹配元组的连接变体 | 16 |
+| shared scan | 共享扫描 | 多条查询共用一次关系扫描 | 16 |
 | sort–merge | 排序—归并 | 先分段排序再归并的外部排序 | 15 |
+| workload | 工作负载 | 系统需要处理的一组查询与更新 | 16 |
 
 <h2 id="g-vol-7">第七卷　高级专题</h2>
 

@@ -56,6 +56,7 @@ CHAPTERS = [
     {"num": 13, "src": "c13.md", "vol": 4, "zh": "数据存储结构", "en": "Data Storage Structures"},
     {"num": 14, "src": "c14.md", "vol": 4, "zh": "索引", "en": "Indexing"},
     {"num": 15, "src": "c15.md", "vol": 5, "zh": "查询处理", "en": "Query Processing"},
+    {"num": 16, "src": "c16.md", "vol": 5, "zh": "查询优化", "en": "Query Optimization"},
     {"num": 24, "src": "c24.md", "vol": 6, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
 ]
 

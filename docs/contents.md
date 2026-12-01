@@ -202,6 +202,16 @@ hide:
 <a href="../chapters/ch15/#158-主存中的查询处理">15.8 主存中的查询处理</a>
 <a href="../chapters/ch15/#159-小结">15.9 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch16/"><span class="toc-ch-no">第 16 章</span><span class="toc-ch-title">查询优化</span><span class="toc-ch-en">Query Optimization</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch16/#161-概述">16.1 概述</a>
+<a href="../chapters/ch16/#162-关系表达式的变换">16.2 关系表达式的变换</a>
+<a href="../chapters/ch16/#163-表达式结果的统计估计">16.3 表达式结果的统计估计</a>
+<a href="../chapters/ch16/#164-求值计划的选择">16.4 求值计划的选择</a>
+<a href="../chapters/ch16/#165-物化视图">16.5 物化视图</a>
+<a href="../chapters/ch16/#166-查询优化的高级话题">16.6 查询优化的高级话题</a>
+<a href="../chapters/ch16/#167-小结">16.7 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-7">第七卷　高级专题</h2>

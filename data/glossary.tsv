@@ -1,8 +1,10 @@
 en	zh	note	chapter
 access time	访问时间	寻道时间与旋转延迟之和，即从发出请求到数据传输开始的时间。	12
+adaptive query processing	自适应查询处理	运行时根据实际数据调整执行计划	16
 aggregate function	聚集函数	以值集合（或多重集）为输入、返回单个值的函数，如 avg、min、max、sum、count。	3
 aggregation	聚集	在取值集合或分组上计算函数	2
 Ajax	Ajax	不刷新页面即可与服务器交换数据的客户端技术	9
+anti-semijoin	反半连接	只保留左关系中不存在匹配元组的连接变体	16
 application performance	应用性能	应用对请求的响应时间与吞吐能力	9
 application server	应用服务器	承载业务逻辑的中间层	1
 arity	元数	关系的属性数目	2
@@ -62,6 +64,7 @@ cache-conscious algorithm	缓存敏感算法	针对缓存层级与缺失代价�
 callable statement	可调用语句	用于调用 SQL 过程或函数的语句	5
 candidate key	候选码	不含仍是超码的真子集的超码	2
 canonical cover	正则覆盖	与 F 等价、且右边单一且无冗余属性的最小依赖集	7
+cardinality estimation	基数估计	估计中间结果元组数的方法	16
 Cartesian product	笛卡尔积	×，元组拼接	2
 cascade	级联	把删除或更新传播到引用元组	4
 cascading revocation	级联收回	收回权限时连带收回经其转授的权限	4
@@ -108,6 +111,8 @@ cookie	Cookie	服务器存放在浏览器中的小段状态数据	9
 correlated subquery	相关子查询	使用外层查询相关名（如 exists 中的 S.course id）的子查询。	3
 correlation name	相关名	给关系起的替代名（如 T、S），亦称表别名、相关变量或元组变量。	3
 cost estimate	代价估计	对执行计划所需磁盘访问、CPU 与传输开销的估算	15
+cost-based optimization	基于代价的优化	枚举候选计划并按代价选择的方法	16
+cost-based optimizer	基于代价的优化器	按代价比较候选计划的优化器	16
 covering index	覆盖索引	额外存储非搜索码属性值，使查询无需回表	14
 cross join	交叉连接	笛卡尔积的同义表达，第 4 章介绍。	3
 cross-site request forgery	跨站请求伪造	诱使已登录用户的浏览器发出非预期请求	9
@@ -153,8 +158,10 @@ dataflow engine	数据流引擎	以有向无环图组织算子、按数据流执
 decision support	决策支持	侧重报表与聚集、不含机器学习的分析	11
 decision tree	决策树	内部结点为谓词、叶结点为类别的分类树	11
 declarative	声明式	只描述所需信息的查询语言类别	2
+decorrelation	去相关	把相关子查询改写为连接或半连接的过程	16
 deduplication	去重	消除重复记录的另一种说法	11
 deep learning	深度学习	构建并训练多层神经网络的机器学习技术	11
+deferred view maintenance	延迟视图维护	事务提交后再批量更新物化视图	16
 degree	度	关系的度，即属性数目，与元数同义	2
 deletion entry	删除条目	插入 LSM 树以标记某索引条目被删除的条目。	24
 deletion entry / update entry	删除项 / 更新项	LSM 树中表示删除或更新的特殊索引项	14
@@ -193,6 +200,7 @@ drill-down	下钻	由粗粒度数据转向更细粒度数据	11
 duplicate	重复	关系或结果中出现的相同元组；SQL 默认保留重复，可用 distinct 消除。	3
 durability	持久性	提交后的结果持久保留	1
 dynamic hashing	动态散列	桶数可渐进增加，如线性散列、可扩充散列	14
+dynamic programming	动态规划	按子集枚举并保存最优子计划的优化算法	16
 dynamic SQL	动态 SQL	在运行时构造并提交 SQL 语句	5
 elevator algorithm	电梯算法	磁盘臂像电梯一样来回扫描、沿途服务请求的调度算法。	12
 ELT	抽取-装载-变换	extract, load, transform，先装载后变换	11
@@ -201,6 +209,9 @@ encryption	加密	用密钥把明文变换为密文	9
 entity recognition	实体识别	识别文本中的实体提及并消歧	11
 entity set	实体集	具有相同性质（属性）的实体的集合	6
 entity-relationship model	实体-联系模型	用实体及实体间联系建模	1
+equi-depth histogram	等深直方图	每个桶包含大致相同元组数的直方图	16
+equi-width histogram	等宽直方图	每个桶覆盖等宽取值范围的直方图	16
+equivalence rule	等价规则	把一个表达式改写为等价表达式的变换规则	16
 erase block	擦除块	闪存中擦除操作的最小单位，包含若干页。	12
 ETL	抽取-转换-装载	extract, transform, load，先抽取再变换后装载	11
 evaluation plan	求值计划	查询的底层执行指令序列	1
@@ -252,13 +263,17 @@ group by	分组	按指定属性把元组划入若干分组的子句。	3
 grouping key	分组键	reduce 阶段按此键把中间结果分组	10
 grouping sets	grouping sets	SQL 中显式列出所需分组的构造	11
 Hadoop Distributed File System	Hadoop 分布式文件系统	Hadoop 的分布式存储层，以块为单位多副本存放数据	10
+Halloween problem	万圣节问题	更新过程中新写入的元组被再次处理的问题	16
 hash function	散列函数	从搜索码值集合到桶地址集合的函数	14
 hash index	散列索引	用散列函数把搜索码映射到桶的索引	14
 hash join	散列连接	按连接属性散列分区后逐分区连接的算法	15
 having clause	having 子句	在分组形成之后对分组施加条件的子句，其中可以使用聚集函数。	3
 heap file	堆文件	记录可放在文件中任何有空间位置的存储方式	13
+heuristic optimization	启发式优化	按经验规则改写查询、不逐一比较代价的优化方式	16
 hierarchical clustering	层次聚类	在不同层次上把相关条目归并的聚类	11
 hierarchy	层次	同一属性不同细节层次的等级组织	11
+hint	提示	给优化器的建议，用于影响计划选择	16
+histogram	直方图	用分桶统计近似描述属性值分布的统计信息	16
 HOLAP	混合 OLAP	内存与关系数据库混合存放的 OLAP	11
 hopping window	跳跃窗口	长度固定、按步长滑动且可重叠的窗口	10
 hot swapping	热插拔	在不断电的情况下更换故障磁盘。	12
@@ -271,7 +286,9 @@ HyperText Transfer Protocol	超文本传输协议	Web 客户端与服务器之�
 identifying attribute	标识属性	弱实体集主码中用于区分的属性	6
 identifying entity set	标识性实体集	弱实体集所依赖的强实体集	6
 identifying relationship	识别联系	把弱实体集与其标识性实体集联系起来的联系	6
+immediate view maintenance	立即视图维护	在事务内立即更新物化视图	16
 imperative	命令式	以运算序列描述计算的查询语言类别	2
+incremental view maintenance	增量视图维护	只根据变化量更新物化视图	16
 index	索引	指向数据项的辅助数据结构	1
 index entry / index record	索引项 / 索引记录	由搜索码值和指向记录的指针组成	14
 index tuning wizard / advisor	索引调优向导 / 索引顾问	依据查询与更新频率推荐索引的工具	14
@@ -285,6 +302,7 @@ inner join	内连接	只保留匹配元组的连接，与本章 where 匹配的�
 inner relation	内层关系	嵌套循环连接中被反复扫描的关系	15
 instance	实例	某一时刻数据库中的信息集合	1
 integrity constraint	完整性约束	数据库必须满足的条件，如主码、外码和 not null。	3
+interesting order	感兴趣的序	排序或分组可利用的属性顺序	16
 internal node / nonleaf node	内部结点 / 非叶结点	存放键值与子树指针的导航结点	14
 intersect	交	两个关系元组的交集；intersect all 按重复数目的较小者保留重复。	3
 interval B+-tree	区间 B+ 树	专为一维区间索引设计、复杂性保证更好的索引	14
@@ -297,6 +315,9 @@ Java Server Pages	Java 服务器页面	在 HTML 中嵌入 Java 代码的服务�
 JDBC	JDBC	Java 语言的数据库访问 API	5
 join	连接	⋈，选择与笛卡尔积的合并	2
 join condition	连接条件	规定被连接元组如何匹配的谓词	4
+join enumeration	连接枚举	列出所有可能连接顺序的过程	16
+join minimization	连接最小化	消除冗余连接以简化查询的技术	16
+join order	连接顺序	多个关系连接时的先后次序	16
 join type	连接类型	内连接与左外连接、右外连接、全外连接	4
 journaling file system	日志文件系统	借助日志实现快速一致重启的文件系统	13
 JSON	JSON	JavaScript 对象表示法，一种半结构化的文本格式	8
@@ -318,6 +339,8 @@ lattice	格	多重继承形成的偏序结构	6
 lazy evaluation	惰性求值	仅在结果被需要时才执行计算	10
 leaf node	叶结点	存放索引项（或记录）的最底层结点	14
 left outer join	左外连接	只保留左侧关系中的不匹配元组	4
+left-deep join order	左深连接顺序	连接树左侧可嵌套、右侧为基关系的顺序	16
+left-deep join tree	左深连接树	连接树的右子树都是基关系的一类计划	16
 level	层	LSM 树中树所在的层级，对应 L0…Lk 的下标 k。	24
 linear hashing	线性散列	无需额外一层间接的动态散列，可能有更多溢出桶。	24
 linear probing	线性探测	开地址法中按循环顺序找下一个有空位的桶。	24
@@ -348,6 +371,7 @@ materialized view	物化视图	结果被实际存储的视图。	3
 maximum margin line	最大间隔线	到两类最近点距离最大的分割线	11
 mean time to failure, MTTF	平均无故障时间		12
 measure attribute	度量属性	存储可聚集定量信息的属性	11
+memoization	记忆化	缓存已算出的子计划以避免重复计算	16
 memtable	内存表	内存中的有序表，即本章的内存树 L0。	24
 merge join	归并连接	利用两个关系已排序的性质做归并的连接算法	15
 merge–purge	合并-清除	消除多来源地址列表中重复项的操作	11
@@ -357,11 +381,13 @@ minimum bounding rectangle (MBR)	最小外接矩形	边界框的正式名称。	
 mirroring	镜像	每块盘都复制一份的冗余方式，亦称影子。	12
 model-view-controller	模型-视图-控制器	把数据、界面与流程分离的架构模式，即 MVC	9
 MOLAP	多维 OLAP	用内存多维数组存放数据立方体的 OLAP	11
+most frequent value	最频繁值	出现频率特别高的取值，常单独统计	16
 MRU	最近最常使用	淘汰最近被使用块的策略	13
 MTTF / mean time to failure	平均无故障时间	平均可期望系统连续无故障运行的时间。	12
 multidimensional data	多维数据	用维属性与度量属性建模的数据	11
 multilevel index	多级索引	在索引之上再建索引，含两级或更多级	14
 multiple inheritance	多重继承	一个子类可以有多个父类，形成格	6
+multiquery optimization	多查询优化	对一组查询统一优化、共享公共计算	16
 multiset	多重集	允许包含重复元素的集合	2
 multiset relational algebra	多重集关系代数	允许重复的扩展关系代数，用于刻画 SQL 的语义。	3
 multitable clustering	多表聚簇	把多个关系的相关记录存于同一块	13
@@ -414,6 +440,7 @@ overflow chaining	溢出链	把溢出桶链接成链表，又称闭地址法	14
 overlapping specialization	重叠特化	一个实体可同时属于多个子实体集	6
 page	页	与块同义的存储单位，也指一个缓冲区块	13
 page directory	页目录	记录各页空间使用情况、用于定位空闲页的结构	13
+parametric query optimization	参数化查询优化	为不同参数预先规划好一组计划	16
 parity	奇偶校验	由一组块按位异或得到的冗余信息，可恢复单个丢失块。	12
 partial participation	部分参与	实体集中只有部分实体参与该联系集	6
 partitioning	分区	把关系按属性值划分为分别存储的更小关系	13
@@ -429,6 +456,7 @@ pipelined evaluation	流水线求值	运算结果直接交给上层、不落盘�
 pipelining	流水线	把运算结果直接交给上层运算、避免中间结果落盘	15
 pivot	透视	把某一属性的取值转为结果中的列	5
 pivot-table	透视表	交叉表的另一种称法	11
+plan caching	计划缓存	缓存已编译的执行计划供相同查询复用	16
 platter	盘片	磁盘中两面均覆有磁性材料的扁平圆形盘片。	12
 point query	点查询	检索搜索键取指定值的记录。	24
 population	总体	关联规则所针对的实例集合	11
@@ -466,6 +494,7 @@ query language	查询语言	DML 中涉及检索的部分	1
 query optimization	查询优化	选择代价最低的求值计划	1
 query processing	查询处理	把查询解析、优化并求值为结果的全过程	15
 query processor	查询处理器	编译并执行 DDL/DML	1
+query rewrite	查询重写	在不改变结果的前提下改写查询	16
 query-result caching	查询结果缓存	缓存查询结果，减少重复计算与数据库访问	9
 R-tree	R 树	用包围盒组织空间对象的平衡树	14
 RAID	独立磁盘冗余阵列	redundant arrays of independent disks，用多盘冗余与并行提升可靠性和性能。	12
@@ -544,8 +573,10 @@ sector	扇区	磁道细分出的最小可读写单位，通常 512 字节。	12
 seek time	寻道时间	把磁盘臂重新定位到目标磁道所需的时间。	12
 selection	选择	σ，按谓词选出元组	2
 selection operation	选择运算	按谓词挑出元组的运算及其实现算法	15
+selectivity	选择度	满足谓词的元组占全体的比例	16
 semi-structured data	半结构化数据	模式灵活、结构可嵌套的数据，如 JSON 与 XML	8
 semi-structured data model	半结构化数据模型	同类数据项可有不同属性集	1
+semijoin	半连接	只保留左关系中存在匹配元组的连接变体	16
 sentiment analysis	情感分析	判定文本的正面、负面或中性倾向	11
 sequential file	顺序文件	按查找键顺序存放并用指针链接记录的文件	13
 servlet	Servlet	Java 中处理 HTTP 请求的服务端组件	9
@@ -560,6 +591,7 @@ set operation	集合运算	union、intersect、except 等作用于关系的运�
 shadowing	影子	镜像的另一种叫法。	12
 sharding	分片	按键范围或散列把数据划分到多个节点	10
 shared lock	共享锁	允许多个进程同时持有的读锁	13
+shared scan	共享扫描	多条查询共用一次关系扫描	16
 shuffle	洗牌	按 key 把 map 输出分发到各 reducer 的过程	10
 shuffle step	洗牌步骤	按 reduce 键把 map 输出分发到各 reducer 的过程	10
 simple object access protocol	简单对象访问协议	基于 XML 的远程调用协议，即 SOAP	9
@@ -668,5 +700,6 @@ window function	窗口函数	在一组相关行（窗口）上求值的函数	5
 with check option	检查选项	置于视图定义末尾，拒绝不满足 where 条件的插入或更新	4
 with clause	with 子句	为当前查询定义临时关系的子句，由 SQL:1999 引入。	3
 word count	词频统计	统计每个词出现次数的经典 MapReduce 示例	10
+workload	工作负载	系统需要处理的一组查询与更新	16
 write amplification	写放大	插入一个条目所写入的总字节数除以条目大小。	24
 XML	XML	可扩展标记语言，用标签描述层次结构	8
