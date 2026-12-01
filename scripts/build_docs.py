@@ -36,7 +36,8 @@ VOLUMES = [
     {"no": "第三卷", "zh": "应用与大数据", "en": "Applications and Big Data"},
     {"no": "第四卷", "zh": "数据分析", "en": "Data Analytics"},
     {"no": "第五卷", "zh": "存储与索引", "en": "Storage and Indexing"},
-    {"no": "第六卷", "zh": "高级专题", "en": "Advanced Topics"},
+    {"no": "第六卷", "zh": "查询处理", "en": "Query Processing"},
+    {"no": "第七卷", "zh": "高级专题", "en": "Advanced Topics"},
 ]
 
 CHAPTERS = [
@@ -54,7 +55,8 @@ CHAPTERS = [
     {"num": 12, "src": "c12.md", "vol": 4, "zh": "物理存储系统", "en": "Physical Storage Systems"},
     {"num": 13, "src": "c13.md", "vol": 4, "zh": "数据存储结构", "en": "Data Storage Structures"},
     {"num": 14, "src": "c14.md", "vol": 4, "zh": "索引", "en": "Indexing"},
-    {"num": 24, "src": "c24.md", "vol": 5, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
+    {"num": 15, "src": "c15.md", "vol": 5, "zh": "查询处理", "en": "Query Processing"},
+    {"num": 24, "src": "c24.md", "vol": 6, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
 ]
 
 H_RE = re.compile(r'^(#{1,6})[ \t]+(.+?)[ \t]*#*[ \t]*$')

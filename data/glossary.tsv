@@ -35,7 +35,9 @@ bitmap index	位图索引	为每个取值维护一个比特数组的索引	14
 bitmap intersection	位图交集	对多个位图做逻辑与，用于多条件选择	14
 blob	blob	二进制大对象类型（保留原文）	4
 block	块	定长存储单元，既是分配单位也是传输单位	13
+block nested-loop join	块嵌套循环连接	以块为单位减少外层扫描次数的嵌套循环连接	15
 block-level striping	块级条带化	把逻辑块按 (i mod n) + 1 分散到多块磁盘上。	12
+blocking operation	阻塞运算	必须读完全部输入才能产生输出的运算	15
 Bloom filter	布隆过滤器	用位图高效判定某键不在某棵树中	14
 bottom-up construction	自底向上构造	由叶层逐层向上建树，用于初始为空的 B+ 树	14
 bounding box	包围盒	包含结点内全部对象的、平行于坐标轴的最小矩形	14
@@ -49,12 +51,14 @@ buffer manager	缓冲区管理器	在磁盘与主存间搬运并缓存数据	1
 buffer pool	缓冲池	可用于存放磁盘块副本的内存区域	13
 buffer tree	缓冲树	每个内部结点带缓冲区、批量下推更新的树	14
 buffering	缓冲	把读出的块暂存于内存以服务后续请求的技术。	12
+build input	构建输入	散列连接中用于建立散列表的输入关系	15
 bulk loading	批量装载	先排序再一次性建索引，避免逐项随机 I/O	14
 bulk synchronous processing	整体同步处理	按超步同步推进的图计算模型，即 BSP	10
 business intelligence (BI)	商业智能	与数据分析大体同义的宽泛说法	11
 business logic	业务逻辑	实现业务规则与计算的代码	9
 cache eviction	缓存淘汰	缓存满时按策略移除条目的过程	9
 cache line	缓存行	CPU 缓存与主存之间传输的连续字节块	13
+cache-conscious algorithm	缓存敏感算法	针对缓存层级与缺失代价设计的算法	15
 callable statement	可调用语句	用于调用 SQL 过程或函数的语句	5
 candidate key	候选码	不含仍是超码的真子集的超码	2
 canonical cover	正则覆盖	与 F 等价、且右边单一且无冗余属性的最小依赖集	7
@@ -103,6 +107,7 @@ continuous query	连续查询	持续运行、对新到数据不断求值的查�
 cookie	Cookie	服务器存放在浏览器中的小段状态数据	9
 correlated subquery	相关子查询	使用外层查询相关名（如 exists 中的 S.course id）的子查询。	3
 correlation name	相关名	给关系起的替代名（如 T、S），亦称表别名、相关变量或元组变量。	3
+cost estimate	代价估计	对执行计划所需磁盘访问、CPU 与传输开销的估算	15
 covering index	覆盖索引	额外存储非搜索码属性值，使查询无需回表	14
 cross join	交叉连接	笛卡尔积的同义表达，第 4 章介绍。	3
 cross-site request forgery	跨站请求伪造	诱使已登录用户的浏览器发出非预期请求	9
@@ -153,6 +158,8 @@ deep learning	深度学习	构建并训练多层神经网络的机器学习技�
 degree	度	关系的度，即属性数目，与元数同义	2
 deletion entry	删除条目	插入 LSM 树以标记某索引条目被删除的条目。	24
 deletion entry / update entry	删除项 / 更新项	LSM 树中表示删除或更新的特殊索引项	14
+demand-driven evaluation	需求驱动求值	由上层运算按需拉取数据的求值方式	15
+demand-driven pipeline	需求驱动流水线	由上层按需拉取数据的流水线	15
 denial-of-service attack	拒绝服务攻击	用大量请求耗尽服务资源的攻击	10
 dense index	稠密索引	为文件中每个搜索码值都设一个索引项	14
 dependency preservation	依赖保持	所有函数依赖都能在分解后的某个模式上检查	7
@@ -180,6 +187,8 @@ Document Object Model	文档对象模型	把 HTML/XML 文档表示为可编程�
 document store	文档存储	以 JSON/BSON 等文档为单位存放数据的存储	10
 domain	域	属性所允许取值的集合	2
 domain constraint	域约束	属性取值必须属于其域	1
+double buffering	双缓冲	在一块缓冲被处理时预取下一块的机制	15
+double-pipelined join	双流水线连接	两个输入都不必完全物化的连接算法	15
 drill-down	下钻	由粗粒度数据转向更细粒度数据	11
 duplicate	重复	关系或结果中出现的相同元组；SQL 默认保留重复，可用 distinct 消除。	3
 durability	持久性	提交后的结果持久保留	1
@@ -203,6 +212,7 @@ existence bitmap	存在位图	第 i 位表示记录 i 是否存在的位图，�
 existence dependent	存在依赖	弱实体集的存在依赖于标识性实体集	6
 extendible hashing	可扩充散列	通过分裂、合并桶并按需加倍桶地址表实现的动态散列。	24
 extent	区段	一次分配给文件的若干连续块。	12
+external sorting	外部排序	数据量超出内存时的排序—归并方法	15
 extract, transform and load，ETL	抽取-转换-装载		11
 extraneous attribute	无关属性	可从函数依赖中删去而不改变闭包的属性	7
 fact table	事实表	记录单个事件、通常极大的表	11
@@ -244,6 +254,7 @@ grouping sets	grouping sets	SQL 中显式列出所需分组的构造	11
 Hadoop Distributed File System	Hadoop 分布式文件系统	Hadoop 的分布式存储层，以块为单位多副本存放数据	10
 hash function	散列函数	从搜索码值集合到桶地址集合的函数	14
 hash index	散列索引	用散列函数把搜索码映射到桶的索引	14
+hash join	散列连接	按连接属性散列分区后逐分区连接的算法	15
 having clause	having 子句	在分组形成之后对分组施加条件的子句，其中可以使用聚集函数。	3
 heap file	堆文件	记录可放在文件中任何有空间位置的存储方式	13
 hierarchical clustering	层次聚类	在不同层次上把相关条目归并的聚类	11
@@ -252,6 +263,8 @@ HOLAP	混合 OLAP	内存与关系数据库混合存放的 OLAP	11
 hopping window	跳跃窗口	长度固定、按步长滑动且可重叠的窗口	10
 hot swapping	热插拔	在不断电的情况下更换故障磁盘。	12
 householding	按户归并	把同一住户的记录合并，使每户只寄一份邮件	11
+hybrid hash join	混合散列连接	部分分区常驻内存的散列连接变体	15
+hybrid merge join	混合归并连接	结合排序与索引的归并连接变体	15
 hybrid row/column store	混合行/列存储	同时提供行式与列式存储的数据库	13
 HyperText Markup Language	超文本标记语言	用标签描述网页结构的语言，即 HTML	9
 HyperText Transfer Protocol	超文本传输协议	Web 客户端与服务器之间传输请求与响应的协议，即 HTTP	9
@@ -263,11 +276,13 @@ index	索引	指向数据项的辅助数据结构	1
 index entry / index record	索引项 / 索引记录	由搜索码值和指向记录的指针组成	14
 index tuning wizard / advisor	索引调优向导 / 索引顾问	依据查询与更新频率推荐索引的工具	14
 index-sequential file	索引顺序文件	按某搜索码顺序存储并带聚簇索引的文件	14
+indexed nested-loop join	索引嵌套循环连接	内层关系带索引的嵌套循环连接	15
 indirection table	间接表	存放指向各物理数组指针的表	13
 information extraction	信息抽取	从非结构化文本生成结构化信息	11
 information retrieval	信息检索	在非结构化文本中定位相关文档的技术	8
 initialization vector	初始化向量	分组加密时与首块异或的随机值	9
 inner join	内连接	只保留匹配元组的连接，与本章 where 匹配的语义一致。	3
+inner relation	内层关系	嵌套循环连接中被反复扫描的关系	15
 instance	实例	某一时刻数据库中的信息集合	1
 integrity constraint	完整性约束	数据库必须满足的条件，如主码、外码和 not null。	3
 internal node / nonleaf node	内部结点 / 非叶结点	存放键值与子树指针的导航结点	14
@@ -276,6 +291,7 @@ interval B+-tree	区间 B+ 树	专为一维区间索引设计、复杂性保证�
 inverted index	倒排索引	从词项映射到包含该词项的文档或位置	8
 IOPS	每秒 I/O 操作数	磁盘每秒能满足的随机块访问次数。	12
 ISA relationship	ISA 联系	表示“是一种”的父类与子类联系	6
+iterator	迭代器	每次调用返回一个元组、支持流水线的接口	15
 Java Persistence API	Java 持久化 API	Java 中对象持久化的标准接口，即 JPA	9
 Java Server Pages	Java 服务器页面	在 HTML 中嵌入 Java 代码的服务端页面技术，即 JSP	9
 JDBC	JDBC	Java 语言的数据库访问 API	5
@@ -326,11 +342,14 @@ map task	map 任务	处理一个输入分片的 map 阶段任务	10
 mapping cardinality	映射基数	一个实体能与多少实体通过联系集相关联	6
 MapReduce	MapReduce	以 map 与 reduce 两阶段处理大规模数据的编程模型	10
 master node	主节点	调度任务、跟踪作业状态的节点	10
+materialization	物化	把中间结果写入临时关系后再供上层使用	15
+materialized evaluation	物化求值	把中间结果写入临时关系再求值的方式	15
 materialized view	物化视图	结果被实际存储的视图。	3
 maximum margin line	最大间隔线	到两类最近点距离最大的分割线	11
 mean time to failure, MTTF	平均无故障时间		12
 measure attribute	度量属性	存储可聚集定量信息的属性	11
 memtable	内存表	内存中的有序表，即本章的内存树 L0。	24
+merge join	归并连接	利用两个关系已排序的性质做归并的连接算法	15
 merge–purge	合并-清除	消除多来源地址列表中重复项的操作	11
 metadata	元数据	关于数据的数据	1
 minimal superkey	最小超码	不含多余属性的超码，即候选码	6
@@ -355,6 +374,7 @@ NAND flash	NAND 闪存	主要用于数据存储的闪存变体，按页读取。
 natural join	自然连接	对公共属性取相等值的隐式连接	2
 nearest neighbor query	最邻近查询	取回距给定位置最近的对象	14
 nested subquery	嵌套子查询	出现在外层查询 where 或 from 等子句中的子查询。	3
+nested-loop join	嵌套循环连接	对外层每个元组扫描内层关系的连接算法	15
 neural network	神经网络	多层神经元构成的模型	11
 no action	无动作	约束被违反时不采取补救动作	4
 node coalesce	结点合并	结点过空时与兄弟结点合并	14
@@ -387,6 +407,7 @@ open addressing / open hashing	开地址法 / 开散列	桶集合固定、把记
 ordered index	有序索引	按搜索码值的排序顺序存储索引项	14
 ordering	排序	用 order by 子句按属性升序或降序排列结果元组。	3
 outer join	外连接	用空值保留未匹配元组	2
+outer relation	外层关系	嵌套循环连接中被逐元组扫描的关系	15
 overflow block	溢出块	顺序文件中存放无法插入原块的新记录的块	13
 overflow bucket	溢出桶	桶已满时为该桶追加的桶	14
 overflow chaining	溢出链	把溢出桶链接成链表，又称闭地址法	14
@@ -404,6 +425,8 @@ physical level	物理层	描述数据实际如何存储	1
 physical schema	物理模式	物理层的数据库设计	1
 pin	钉住	标记块正在使用，使其不被淘汰	13
 pin count	钉住计数	记录块被钉住次数的计数器	13
+pipelined evaluation	流水线求值	运算结果直接交给上层、不落盘的求值方式	15
+pipelining	流水线	把运算结果直接交给上层运算、避免中间结果落盘	15
 pivot	透视	把某一属性的取值转为结果中的列	5
 pivot-table	透视表	交叉表的另一种称法	11
 platter	盘片	磁盘中两面均覆有磁性材料的扁平圆形盘片。	12
@@ -422,6 +445,8 @@ primary storage	主存储器	层次结构中最快的存储，如高速缓存与
 privacy	隐私	个人数据的收集、使用与保护	9
 private key	私钥	非对称加密中保密的密钥	9
 privilege	权限	具体的读、插、改、删等许可	4
+probe input	探测输入	散列连接中用于探测散列表的输入关系	15
+producer-driven pipeline	生产者驱动流水线	由下层主动推送数据的流水线	15
 Progressive Web App	渐进式 Web 应用	具备离线与类原生体验的 Web 应用，即 PWA	9
 projection	投影	Π，保留指定属性并去除重复	2
 property graph	属性图	顶点与边都可带属性的图模型	10
@@ -434,8 +459,12 @@ quadratic split	二次分裂	R 树结点分裂启发式，耗时与条目数的�
 quadtree	四叉树	每个结点把二维空间分为四个象限	14
 quaternary relationship set	四元联系集	涉及四个实体集的联系集	6
 query	查询	请求检索信息的语句	1
+query compilation	查询编译	把查询计划编译为机器码以加速执行	15
+query evaluation plan	查询求值计划	由关系代数运算构成的执行方案（算子树）	15
+query execution engine	查询执行引擎	按计划调度运算符、管理缓冲的执行部件	15
 query language	查询语言	DML 中涉及检索的部分	1
 query optimization	查询优化	选择代价最低的求值计划	1
+query processing	查询处理	把查询解析、优化并求值为结果的全过程	15
 query processor	查询处理器	编译并执行 DDL/DML	1
 query-result caching	查询结果缓存	缓存查询结果，减少重复计算与数据库访问	9
 R-tree	R 树	用包围盒组织空间对象的平衡树	14
@@ -500,6 +529,7 @@ row-level authorization	行级授权	在元组（行）粒度上限制访问	4
 row-level trigger	行级触发器	对每个受影响的元组各执行一次	5
 row-oriented	行式	把元组所有属性存放在一起的布局	13
 row-oriented storage	行式存储	一个元组的所有属性连续存放	11
+run	有序段	外部排序中已排好序的一段数据	15
 salt	盐	加密口令时附加的随机值	9
 scalar subquery	标量子查询	只返回单个属性、单个元组的子查询，可出现在任何允许返回值表达式的位置。	3
 schema	模式	数据库的整体设计；与程序的变量声明类比	1
@@ -513,6 +543,7 @@ section	课程段	课程的一次单独开设	2
 sector	扇区	磁道细分出的最小可读写单位，通常 512 字节。	12
 seek time	寻道时间	把磁盘臂重新定位到目标磁道所需的时间。	12
 selection	选择	σ，按谓词选出元组	2
+selection operation	选择运算	按谓词挑出元组的运算及其实现算法	15
 semi-structured data	半结构化数据	模式灵活、结构可嵌套的数据，如 JSON 与 XML	8
 semi-structured data model	半结构化数据模型	同类数据项可有不同属性集	1
 sentiment analysis	情感分析	判定文本的正面、负面或中性倾向	11
@@ -542,6 +573,7 @@ snowflake schema	雪花模式	维表自身还引用其他维表的模式	11
 solid-state disk (SSD)	固态盘	内部使用 NAND 闪存、对外提供面向块接口的存储设备。	12
 solid-state drive, SSD	固态盘		12
 sophisticated users	熟练用户	用查询语言或分析工具交互	1
+sort–merge	排序—归并	先分段排序再归并的外部排序	15
 source-driven architecture	源驱动体系结构	由数据源主动传送新数据的汇集方式	11
 space-filling curve	空间填充曲线	本章未涉及；按全书统一译法列出。	24
 Spark	Spark	基于内存与数据流的大数据计算引擎	10

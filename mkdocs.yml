@@ -90,7 +90,9 @@ nav:
       - 第 12 章　物理存储系统: chapters/ch12.md
       - 第 13 章　数据存储结构: chapters/ch13.md
       - 第 14 章　索引: chapters/ch14.md
-  - 第六卷　高级专题:
+  - 第六卷　查询处理:
+      - 第 15 章　查询处理: chapters/ch15.md
+  - 第七卷　高级专题:
       - 第 24 章　高级索引技术: chapters/ch24.md
   - 附录:
       - 术语表: glossary.md
@@ -105,7 +107,7 @@ extra:
       link: .
     - text: 目录
       link: contents/
-    - text: 六卷
+    - text: 七卷
       children:
         - text: 第一卷　关系模型与 SQL
           link: chapters/ch01/
@@ -117,7 +119,9 @@ extra:
           link: chapters/ch11/
         - text: 第五卷　存储与索引
           link: chapters/ch12/
-        - text: 第六卷　高级专题
+        - text: 第六卷　查询处理
+          link: chapters/ch15/
+        - text: 第七卷　高级专题
           link: chapters/ch24/
     - text: 附录
       children:

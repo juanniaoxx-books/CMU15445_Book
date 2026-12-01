@@ -188,8 +188,24 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-6">第六卷　高级专题</h2>
-<p class="toc-vol-en">Volume 6 · Advanced Topics</p>
+<h2 id="vol-6">第六卷　查询处理</h2>
+<p class="toc-vol-en">Volume 6 · Query Processing</p>
+<a class="toc-ch" href="../chapters/ch15/"><span class="toc-ch-no">第 15 章</span><span class="toc-ch-title">查询处理</span><span class="toc-ch-en">Query Processing</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch15/#151-概述">15.1 概述</a>
+<a href="../chapters/ch15/#152-查询代价的度量">15.2 查询代价的度量</a>
+<a href="../chapters/ch15/#153-选择运算">15.3 选择运算</a>
+<a href="../chapters/ch15/#154-排序">15.4 排序</a>
+<a href="../chapters/ch15/#155-连接运算">15.5 连接运算</a>
+<a href="../chapters/ch15/#156-其他运算">15.6 其他运算</a>
+<a href="../chapters/ch15/#157-表达式的求值">15.7 表达式的求值</a>
+<a href="../chapters/ch15/#158-主存中的查询处理">15.8 主存中的查询处理</a>
+<a href="../chapters/ch15/#159-小结">15.9 小结</a>
+</div>
+</div>
+<div class="toc-vol">
+<h2 id="vol-7">第七卷　高级专题</h2>
+<p class="toc-vol-en">Volume 7 · Advanced Topics</p>
 <a class="toc-ch" href="../chapters/ch24/"><span class="toc-ch-no">第 24 章</span><span class="toc-ch-title">高级索引技术</span><span class="toc-ch-en">Advanced Indexing Techniques</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch24/#241-布隆过滤器">24.1 布隆过滤器</a>

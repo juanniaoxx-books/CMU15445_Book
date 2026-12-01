@@ -638,7 +638,44 @@ hide:
 | volatile | 易失 | 断电或系统崩溃后内容即丢失的性质，如主存。 | 12 |
 | wear leveling | 磨损均衡 | 把擦除操作均匀分布到各物理块，以延长闪存寿命。 | 12 |
 
-<h2 id="g-vol-6">第六卷　高级专题</h2>
+<h2 id="g-vol-6">第六卷　查询处理</h2>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| block nested-loop join | 块嵌套循环连接 | 以块为单位减少外层扫描次数的嵌套循环连接 | 15 |
+| blocking operation | 阻塞运算 | 必须读完全部输入才能产生输出的运算 | 15 |
+| build input | 构建输入 | 散列连接中用于建立散列表的输入关系 | 15 |
+| cache-conscious algorithm | 缓存敏感算法 | 针对缓存层级与缺失代价设计的算法 | 15 |
+| cost estimate | 代价估计 | 对执行计划所需磁盘访问、CPU 与传输开销的估算 | 15 |
+| demand-driven evaluation | 需求驱动求值 | 由上层运算按需拉取数据的求值方式 | 15 |
+| demand-driven pipeline | 需求驱动流水线 | 由上层按需拉取数据的流水线 | 15 |
+| double buffering | 双缓冲 | 在一块缓冲被处理时预取下一块的机制 | 15 |
+| double-pipelined join | 双流水线连接 | 两个输入都不必完全物化的连接算法 | 15 |
+| external sorting | 外部排序 | 数据量超出内存时的排序—归并方法 | 15 |
+| hash join | 散列连接 | 按连接属性散列分区后逐分区连接的算法 | 15 |
+| hybrid hash join | 混合散列连接 | 部分分区常驻内存的散列连接变体 | 15 |
+| hybrid merge join | 混合归并连接 | 结合排序与索引的归并连接变体 | 15 |
+| indexed nested-loop join | 索引嵌套循环连接 | 内层关系带索引的嵌套循环连接 | 15 |
+| inner relation | 内层关系 | 嵌套循环连接中被反复扫描的关系 | 15 |
+| iterator | 迭代器 | 每次调用返回一个元组、支持流水线的接口 | 15 |
+| materialization | 物化 | 把中间结果写入临时关系后再供上层使用 | 15 |
+| materialized evaluation | 物化求值 | 把中间结果写入临时关系再求值的方式 | 15 |
+| merge join | 归并连接 | 利用两个关系已排序的性质做归并的连接算法 | 15 |
+| nested-loop join | 嵌套循环连接 | 对外层每个元组扫描内层关系的连接算法 | 15 |
+| outer relation | 外层关系 | 嵌套循环连接中被逐元组扫描的关系 | 15 |
+| pipelined evaluation | 流水线求值 | 运算结果直接交给上层、不落盘的求值方式 | 15 |
+| pipelining | 流水线 | 把运算结果直接交给上层运算、避免中间结果落盘 | 15 |
+| probe input | 探测输入 | 散列连接中用于探测散列表的输入关系 | 15 |
+| producer-driven pipeline | 生产者驱动流水线 | 由下层主动推送数据的流水线 | 15 |
+| query compilation | 查询编译 | 把查询计划编译为机器码以加速执行 | 15 |
+| query evaluation plan | 查询求值计划 | 由关系代数运算构成的执行方案（算子树） | 15 |
+| query execution engine | 查询执行引擎 | 按计划调度运算符、管理缓冲的执行部件 | 15 |
+| query processing | 查询处理 | 把查询解析、优化并求值为结果的全过程 | 15 |
+| run | 有序段 | 外部排序中已排好序的一段数据 | 15 |
+| selection operation | 选择运算 | 按谓词挑出元组的运算及其实现算法 | 15 |
+| sort–merge | 排序—归并 | 先分段排序再归并的外部排序 | 15 |
+
+<h2 id="g-vol-7">第七卷　高级专题</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
