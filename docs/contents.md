@@ -297,6 +297,18 @@ hide:
 <a href="../chapters/ch22/#229-分布式查询处理">22.9 分布式查询处理</a>
 <a href="../chapters/ch22/#2210-小结">22.10 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch23/"><span class="toc-ch-no">第 23 章</span><span class="toc-ch-title">并行与分布式事务处理</span><span class="toc-ch-en">Parallel and Distributed Transaction Processing</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch23/#231-分布式事务">23.1 分布式事务</a>
+<a href="../chapters/ch23/#232-提交协议">23.2 提交协议</a>
+<a href="../chapters/ch23/#233-分布式数据库中的并发控制">23.3 分布式数据库中的并发控制</a>
+<a href="../chapters/ch23/#234-副本">23.4 副本</a>
+<a href="../chapters/ch23/#235-扩展的并发控制协议">23.5 扩展的并发控制协议</a>
+<a href="../chapters/ch23/#236-弱一致性下的副本">23.6 弱一致性下的副本</a>
+<a href="../chapters/ch23/#237-协调器选举">23.7 协调器选举</a>
+<a href="../chapters/ch23/#238-分布式系统中的共识">23.8 分布式系统中的共识</a>
+<a href="../chapters/ch23/#239-小结">23.9 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-9">第九卷　高级专题</h2>

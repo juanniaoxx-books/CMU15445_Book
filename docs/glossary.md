@@ -814,45 +814,73 @@ hide:
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
+| anti-entropy | 反熵 | 节点间比对并修复副本差异的过程 | 23 |
 | asymmetric fragment-and-replicate | 非对称分片—复制 | 只复制一个关系的分片—复制方案 | 22 |
+| backup coordinator | 备用协调器 | 协调器故障时接管的节点 | 23 |
 | blocking operator | 阻塞运算符 | 必须读完输入才能产生输出的运算符 | 22 |
+| blocking problem | 阻塞问题 | 参与者等待协调器决定而无法推进 | 23 |
+| bully algorithm | 霸凌算法 | 按优先级选举协调器的算法 | 23 |
 | centralized database system | 集中式数据库系统 | 在单台机器上运行的数据库系统 | 20 |
 | client-server architecture | 客户-服务器体系结构 | 客户进程请求、服务器进程提供数据与服务 | 20 |
 | cloud service | 云服务 | 通过网络按需提供的计算与存储服务 | 20 |
 | consistent hashing | 一致性散列 | 把键与节点散列到同一环上的分区方案 | 21 |
+| coordinator | 协调器 | 负责协调分布式事务提交的节点 | 23 |
+| coordinator selection | 协调器选举 | 选出协调器并容忍其故障的算法 | 23 |
 | data partitioning | 数据分区 | 把关系划分为若干部分放到不同节点 | 21 |
 | data server | 数据服务器 | 向客户返回页或元组、由客户执行查询的服务器 | 20 |
 | data skew | 数据偏斜 | 数据在各分区之间分布不均 | 21 |
 | database-system architecture | 数据库系统体系结构 | 数据库系统所依托的硬件与软件结构 | 20 |
 | datanode | 数据节点 | HDFS 中存放数据块的节点 | 21 |
+| distributed consensus | 分布式共识 | 多个节点就某个值达成一致的算法 | 23 |
+| distributed deadlock detection | 分布式死锁检测 | 跨站点检测死锁的机制 | 23 |
 | distributed file system | 分布式文件系统 | 跨节点存储文件并提供统一访问的存储层 | 21 |
 | distributed hash table | 分布式散列表 | 以一致性散列实现的对等路由表 | 21 |
+| distributed lock manager | 分布式锁管理器 | 在多个节点间协调锁的组件 | 23 |
 | distributed query processing | 分布式查询处理 | 跨多个站点的查询处理 | 22 |
 | distributed system | 分布式系统 | 地理上分散、通过网络协作的多个站点 | 20 |
+| distributed transaction | 分布式事务 | 跨多个节点执行的事务 | 23 |
 | exchange operator | 交换运算符 | 在并行计划中重分区数据流的运算符 | 22 |
 | execution skew | 执行偏斜 | 负载在各节点之间分布不均 | 21 |
+| false cycle | 假环 | 局部等待图拼接造成的虚假环路 | 23 |
+| follower | 跟随者 | 共识协议中复制日志的节点 | 23 |
 | fragment-and-replicate | 分片—复制 | 把一个关系分片、另一个关系复制到各节点的连接方案 | 22 |
 | global index | 全局索引 | 覆盖全表、按索引键分区的索引 | 21 |
 | global primary index | 全局主索引 | 按主码分区、覆盖全表的索引 | 21 |
 | global secondary index | 全局辅助索引 | 按辅助键分区、覆盖全表的索引 | 21 |
+| global wait-for graph | 全局等待图 | 汇总各站点等待关系的图 | 23 |
 | hash partitioning | 散列分区 | 按分区属性的散列值划分数据 | 21 |
 | IaaS | 基础设施即服务 | 提供虚拟机与存储的云服务模式 | 20 |
+| in-doubt transaction | 存疑事务 | 已准备但提交决定未知的事务 | 23 |
 | interconnection network | 互连网络 | 并行系统中处理器与存储之间的连接结构 | 20 |
+| leader | 领导者 | 共识协议中负责接受请求的节点 | 23 |
+| lease | 租约 | 带期限的授权，到期自动失效 | 23 |
+| linearizability | 线性一致性 | 并发操作效果等同于某个实时顺序 | 23 |
 | local index | 本地索引 | 每个节点只索引本节点数据的索引 | 21 |
+| Merkle tree | Merkle 树 | 用哈希树高效比对副本差异的结构 | 23 |
 | namenode | 名字节点 | HDFS 中管理元数据的节点 | 21 |
 | PaaS | 平台即服务 | 提供运行环境与数据库平台的云服务模式 | 20 |
 | parallel external sort-merge | 并行外部排序—归并 | 并行版的外部排序 | 22 |
 | parallel index | 并行索引 | 分布在多个节点上的索引 | 21 |
 | parallel sort | 并行排序 | 在多个节点上完成的排序 | 22 |
+| participant | 参与者 | 分布式事务中执行局部操作的节点 | 23 |
 | partition table | 分区表 | 记录各分区所在节点的元数据 | 21 |
 | partitioned join | 分区连接 | 两个关系按连接属性分区后逐分区连接 | 22 |
 | partitioning vector | 分区向量 | 记录各分区边界取值的数组 | 21 |
+| Paxos | Paxos | 经典的分布式共识协议 | 23 |
+| persistent messaging | 持久消息传递 | 用持久队列保证消息不丢失的通信方式 | 23 |
+| primary copy | 主副本 | 唯一负责更新的副本 | 23 |
 | producer-consumer | 生产者—消费者 | 用缓冲区连接相邻运算符的流水线模型 | 22 |
 | query decomposition | 查询分解 | 把分布式查询拆成各站点子查询 | 22 |
 | query plan | 查询计划 | 描述运算顺序与算法的执行方案 | 22 |
+| quorum | 仲裁 | 读写需要满足的副本数条件 | 23 |
+| quorum consensus protocol | 仲裁共识协议 | 按读写仲裁保证一致性的协议 | 23 |
+| Raft | Raft | 以日志复制实现共识的协议 | 23 |
 | range partitioning | 范围分区 | 按分区属性的取值区间划分数据 | 21 |
 | range-partitioning sort | 范围分区排序 | 先按范围分区、再各节点局部排序 | 22 |
+| ready state | 就绪状态 | 参与者完成准备、等待最终决定的阶段 | 23 |
+| reconfiguration | 重配置 | 副本集成员变更并达成一致的过程 | 23 |
 | repartitioning | 重分区 | 按新的分区方式重新分布数据 | 22 |
+| replicated state machine | 复制状态机 | 用共识复制日志、使各副本执行相同命令 | 23 |
 | router | 路由器 | 接收请求并按分区表转发的组件 | 21 |
 | SaaS | 软件即服务 | 直接提供应用软件的云服务模式 | 20 |
 | scaleup | 规模扩展 | 资源与任务规模同比增加时保持性能的能力 | 20 |
@@ -863,6 +891,7 @@ hide:
 | speedup | 加速比 | 增加资源后处理同一任务的提速倍数 | 20 |
 | stream routing | 流路由 | 决定流数据发往哪些下游运算符 | 22 |
 | tablet | 子表 | 分区表中的一个分区单位 | 21 |
+| three-phase commit | 三阶段提交 | 减少阻塞的三阶段提交协议 | 23 |
 | transaction server | 事务服务器 | 执行事务并返回结果的服务器 | 20 |
 | virtual node | 虚拟节点 | 用多个虚拟节点均衡数据分布的机制 | 21 |
 
