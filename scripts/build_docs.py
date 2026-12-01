@@ -42,6 +42,7 @@ CHAPTERS = [
     {"num": 2, "src": "c2.md", "vol": 0, "zh": "关系模型简介", "en": "Introduction to the Relational Model"},
     {"num": 3, "src": "c3.md", "vol": 0, "zh": "SQL 简介", "en": "Introduction to SQL"},
     {"num": 4, "src": "c4.md", "vol": 0, "zh": "中级 SQL", "en": "Intermediate SQL"},
+    {"num": 5, "src": "c5.md", "vol": 0, "zh": "高级 SQL", "en": "Advanced SQL"},
     {"num": 11, "src": "c11.md", "vol": 1, "zh": "数据分析", "en": "Data Analytics"},
     {"num": 12, "src": "c12.md", "vol": 2, "zh": "物理存储系统", "en": "Physical Storage Systems"},
     {"num": 13, "src": "c13.md", "vol": 2, "zh": "数据存储结构", "en": "Data Storage Structures"},
@@ -54,6 +55,7 @@ ID_RE = re.compile(r'[ \t]*\{#([^}]+)\}[ \t]*$')
 FIG_RE = re.compile(r'^(?P<indent>[ ]{0,8})!\[(?P<alt>[^\]]*)\]\((?P<src>[^)\s]+)(?:\s+"[^"]*")?\)[ \t]*$')
 CAP_RE = re.compile(r'^(?P<indent>[ ]{0,8})\*(?P<cap>.+?)\*[ \t]*$')
 TABLE_RE = re.compile(r'^[ \t]*\|?[\s:|-]*-{3,}[\s:|-]*$')
+CAPONLY_RE = re.compile(r'^(?P<indent>[ ]{0,8})\*(?P<cap>图\s*\d+\.\d+[^*\n]*)\*[ \t]*$')
 SEC_RE = re.compile(r'^\d+\.\d+')
 TERM_RE = re.compile(r'\*\*([^*\n]{1,24})\*\*（([A-Za-z][^）\n]{0,80})）')
 LINK_RE = re.compile(r'\((?:/|\.\./)*(?:Book_Chinese/)?(c\d+)\.md(#[^)\s]*)?\)')
@@ -157,6 +159,13 @@ def transform_chapter(ch):
                     out.append(indent + '  <figcaption>%s</figcaption>' % html.escape(cap))
                 out.append(indent + "</figure>")
                 i = (cap_line + 1) if cap_line is not None else i + 1
+                continue
+
+            cm = CAPONLY_RE.match(line)
+            if cm:
+                indent = cm.group("indent") or ""
+                out.append(indent + '<p class="book-caption">%s</p>' % html.escape(cm.group("cap").strip()))
+                i += 1
                 continue
 
             hm = H_RE.match(line)

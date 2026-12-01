@@ -56,6 +56,46 @@ hide:
 <div class="gloss-item"><div class="g-head"><span class="g-zh">授权</span><span class="g-en">authorization</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
 <div class="gloss-item"><div class="g-head"><span class="g-zh">权限</span><span class="g-en">privilege</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
 <div class="gloss-item"><div class="g-head"><span class="g-zh">角色</span><span class="g-en">role</span></div><div class="g-src">第 4 章　中级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">动态 SQL</span><span class="g-en">dynamic SQL</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">嵌入式 SQL</span><span class="g-en">embedded SQL</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">结果集</span><span class="g-en">result set</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">预备语句</span><span class="g-en">prepared statement</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">SQL 注入</span><span class="g-en">SQL injection</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">可更新结果集</span><span class="g-en">updatable result set</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">定位器</span><span class="g-en">locator</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">行集</span><span class="g-en">row set</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">开放数据库互连</span><span class="g-en">Open Database Connectivity，ODBC</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">一致性级别</span><span class="g-en">conformance level</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">调用级接口</span><span class="g-en">call level interface，CLI</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">宿主语言</span><span class="g-en">host language</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">游标</span><span class="g-en">cursor</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">存储过程</span><span class="g-en">stored procedure</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">用户定义函数</span><span class="g-en">user-defined function</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">表函数</span><span class="g-en">table function</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">参数化视图</span><span class="g-en">parameterized view</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">持久存储模块</span><span class="g-en">Persistent Storage Module，PSM</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">复合语句</span><span class="g-en">compound statement</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">异常处理器</span><span class="g-en">exception handler</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">命令式编程语言</span><span class="g-en">imperative programming language</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">进程间通信</span><span class="g-en">interprocess communication</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">沙箱</span><span class="g-en">sandbox</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">外部语言例程</span><span class="g-en">external language routine</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">公共语言运行库</span><span class="g-en">Common Language Runtime，CLR</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">触发器</span><span class="g-en">trigger</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">事件</span><span class="g-en">event</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">条件</span><span class="g-en">condition</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">过渡变量</span><span class="g-en">transition variable</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">过渡表</span><span class="g-en">transition table</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">语句级触发器</span><span class="g-en">statement trigger</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">行级触发器</span><span class="g-en">row trigger</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">副本</span><span class="g-en">replica，也称复制品</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">数据库复制</span><span class="g-en">database replication</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">传递闭包</span><span class="g-en">transitive closure</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">不动点</span><span class="g-en">fixed point</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">单调的</span><span class="g-en">monotonic</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">窗口</span><span class="g-en">window</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">交叉表</span><span class="g-en">cross-tabulation，简称 cross-tab</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
+<div class="gloss-item"><div class="g-head"><span class="g-zh">透视属性</span><span class="g-en">pivot attribute</span></div><div class="g-src">第 5 章　高级 SQL</div></div>
 </div>
 <h2 id="g-vol-2">第二卷　数据分析</h2>
 <div class="glossary-grid">
@@ -67,7 +107,6 @@ hide:
 <div class="gloss-item"><div class="g-head"><span class="g-zh">星形模式</span><span class="g-en">star schema</span></div><div class="g-src">第 11 章　数据分析</div></div>
 <div class="gloss-item"><div class="g-head"><span class="g-zh">雪花模式</span><span class="g-en">snowflake schema</span></div><div class="g-src">第 11 章　数据分析</div></div>
 <div class="gloss-item"><div class="g-head"><span class="g-zh">数据湖</span><span class="g-en">data lake</span></div><div class="g-src">第 11 章　数据分析</div></div>
-<div class="gloss-item"><div class="g-head"><span class="g-zh">交叉表</span><span class="g-en">cross-tabulation，简称 cross-tab</span></div><div class="g-src">第 11 章　数据分析</div></div>
 <div class="gloss-item"><div class="g-head"><span class="g-zh">数据立方体</span><span class="g-en">data cube</span></div><div class="g-src">第 11 章　数据分析</div></div>
 <div class="gloss-item"><div class="g-head"><span class="g-zh">上卷</span><span class="g-en">roll-up</span></div><div class="g-src">第 11 章　数据分析</div></div>
 <div class="gloss-item"><div class="g-head"><span class="g-zh">下钻</span><span class="g-en">drill-down</span></div><div class="g-src">第 11 章　数据分析</div></div>

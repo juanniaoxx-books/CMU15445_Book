@@ -76,6 +76,7 @@ nav:
       - 第 2 章　关系模型简介: chapters/ch02.md
       - 第 3 章　SQL 简介: chapters/ch03.md
       - 第 4 章　中级 SQL: chapters/ch04.md
+      - 第 5 章　高级 SQL: chapters/ch05.md
   - 第二卷　数据分析:
       - 第 11 章　数据分析: chapters/ch11.md
   - 第三卷　存储与索引:

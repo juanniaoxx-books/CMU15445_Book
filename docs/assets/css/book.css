@@ -443,7 +443,27 @@ body {
 }
 
 .md-typeset div.highlight.language-python::before {
-  content: "Python";
+  content: "PYTHON";
+}
+
+.md-typeset div.highlight.language-java::before {
+  content: "JAVA";
+}
+
+.md-typeset div.highlight.language-json::before {
+  content: "JSON";
+}
+
+.md-typeset div.highlight.language-xml::before {
+  content: "XML";
+}
+
+.md-typeset div.highlight.language-bash::before {
+  content: "SHELL";
+}
+
+.md-typeset div.highlight.language-cpp::before {
+  content: "C++";
 }
 
 .md-typeset div.highlight pre {
@@ -689,6 +709,21 @@ body {
 [data-md-color-scheme="slate"] .md-typeset .book-figure img {
   background: #f2f2ef;
   border-color: #3a4350;
+}
+
+.md-typeset .book-caption {
+  text-align: center;
+  text-indent: 0;
+  font-family: var(--book-serif);
+  font-size: 14.2px;
+  line-height: 1.85;
+  color: #3f4a57;
+  margin: 0.9em auto 1.8em;
+  max-width: 92%;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .book-caption {
+  color: #a8b4c4;
 }
 
 .md-typeset .book-figure figcaption {

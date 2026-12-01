@@ -58,6 +58,15 @@ hide:
 <a href="../chapters/ch04/#47-授权">4.7 授权</a>
 <a href="../chapters/ch04/#48-本章小结">4.8 本章小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch05/"><span class="toc-ch-no">第 5 章</span><span class="toc-ch-title">高级 SQL</span><span class="toc-ch-en">Advanced SQL</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch05/#51-从编程语言访问-sql">5.1 从编程语言访问 SQL</a>
+<a href="../chapters/ch05/#52-函数与过程">5.2 函数与过程</a>
+<a href="../chapters/ch05/#53-触发器">5.3 触发器</a>
+<a href="../chapters/ch05/#54-递归查询">5.4 递归查询</a>
+<a href="../chapters/ch05/#55-高级聚集特性">5.5 高级聚集特性</a>
+<a href="../chapters/ch05/#56-小结">5.6 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-2">第二卷　数据分析</h2>
