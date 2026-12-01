@@ -105,6 +105,7 @@ nav:
   - 第九卷　高级专题:
       - 第 24 章　高级索引技术: chapters/ch24.md
       - 第 25 章　高级应用开发: chapters/ch25.md
+      - 第 26 章　区块链数据库: chapters/ch26.md
   - 附录:
       - 术语表: glossary.md
       - 关于本书: about.md

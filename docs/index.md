@@ -13,7 +13,7 @@ hide:
 <div class="cover-meta">
 <span>亚伯拉罕·西尔伯沙茨（Abraham Silberschatz）</span><span>亨利·F·科思（Henry F. Korth）</span><br>
 <span>S. 苏达尔尚（S. Sudarshan）</span><span>著</span><br>
-第七版 · McGraw-Hill, 2020 · 中文译注 · 二十四章选译
+第七版 · McGraw-Hill, 2020 · 中文译注 · 全 26 章
 </div>
 <div class="vol-grid">
 <!-- VOLUMES:START -->
@@ -25,12 +25,12 @@ hide:
 <a class="vol-card" href="chapters/ch15/"><div class="vol-no">第六卷</div><div class="vol-title">查询处理</div><div class="vol-en">Query Processing</div><div class="vol-chap">第 15 章　查询处理<br>第 16 章　查询优化</div></a>
 <a class="vol-card" href="chapters/ch17/"><div class="vol-no">第七卷</div><div class="vol-title">事务管理</div><div class="vol-en">Transaction Management</div><div class="vol-chap">第 17 章　事务<br>第 18 章　并发控制<br>第 19 章　恢复系统</div></a>
 <a class="vol-card" href="chapters/ch20/"><div class="vol-no">第八卷</div><div class="vol-title">并行与分布式</div><div class="vol-en">Parallel and Distributed Databases</div><div class="vol-chap">第 20 章　数据库系统体系结构<br>第 21 章　并行与分布式存储<br>第 22 章　并行与分布式查询处理<br>第 23 章　并行与分布式事务处理</div></a>
-<a class="vol-card" href="chapters/ch24/"><div class="vol-no">第九卷</div><div class="vol-title">高级专题</div><div class="vol-en">Advanced Topics</div><div class="vol-chap">第 24 章　高级索引技术<br>第 25 章　高级应用开发</div></a>
+<a class="vol-card" href="chapters/ch24/"><div class="vol-no">第九卷</div><div class="vol-title">高级专题</div><div class="vol-en">Advanced Topics</div><div class="vol-chap">第 24 章　高级索引技术<br>第 25 章　高级应用开发<br>第 26 章　区块链数据库</div></a>
 <!-- VOLUMES:END -->
 </div>
 <div class="cover-stats">
 <!-- STATS:START -->
-<span><b>25</b> 章</span><span><b>213</b> 节</span><span><b>67.6</b> 万字</span><span><b>287</b> 幅插图</span><span><b>42</b> 张表格</span>
+<span><b>26</b> 章</span><span><b>222</b> 节</span><span><b>69.9</b> 万字</span><span><b>288</b> 幅插图</span><span><b>42</b> 张表格</span>
 <!-- STATS:END -->
 </div>
 <div class="cover-actions">

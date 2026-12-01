@@ -68,6 +68,7 @@ CHAPTERS = [
     {"num": 23, "src": "c23.md", "vol": 7, "zh": "并行与分布式事务处理", "en": "Parallel and Distributed Transaction Processing"},
     {"num": 24, "src": "c24.md", "vol": 8, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
     {"num": 25, "src": "c25.md", "vol": 8, "zh": "高级应用开发", "en": "Advanced Application Development"},
+    {"num": 26, "src": "c26.md", "vol": 8, "zh": "区块链数据库", "en": "Blockchain Databases"},
 ]
 
 H_RE = re.compile(r'^(#{1,6})[ \t]+(.+?)[ \t]*#*[ \t]*$')

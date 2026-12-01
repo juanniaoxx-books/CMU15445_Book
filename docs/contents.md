@@ -331,4 +331,16 @@ hide:
 <a href="../chapters/ch25/#255-分布式目录系统">25.5 分布式目录系统</a>
 <a href="../chapters/ch25/#256-小结">25.6 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch26/"><span class="toc-ch-no">第 26 章</span><span class="toc-ch-title">区块链数据库</span><span class="toc-ch-en">Blockchain Databases</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch26/#261-概述">26.1 概述</a>
+<a href="../chapters/ch26/#262-区块链的性质">26.2 区块链的性质</a>
+<a href="../chapters/ch26/#263-用密码学哈希函数实现区块链性质">26.3 用密码学哈希函数实现区块链性质</a>
+<a href="../chapters/ch26/#264-共识">26.4 共识</a>
+<a href="../chapters/ch26/#265-区块链中的数据管理">26.5 区块链中的数据管理</a>
+<a href="../chapters/ch26/#266-智能合约">26.6 智能合约</a>
+<a href="../chapters/ch26/#267-性能增强">26.7 性能增强</a>
+<a href="../chapters/ch26/#268-新兴应用">26.8 新兴应用</a>
+<a href="../chapters/ch26/#269-小结">26.9 小结</a>
+</div>
 </div>
