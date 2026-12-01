@@ -230,6 +230,20 @@ hide:
 <a href="../chapters/ch17/#1710-作为-sql-语句的事务">17.10 作为 SQL 语句的事务</a>
 <a href="../chapters/ch17/#1711-小结">17.11 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch18/"><span class="toc-ch-no">第 18 章</span><span class="toc-ch-title">并发控制</span><span class="toc-ch-en">Concurrency Control</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch18/#181-基于封锁的协议">18.1 基于封锁的协议</a>
+<a href="../chapters/ch18/#182-死锁处理">18.2 死锁处理</a>
+<a href="../chapters/ch18/#183-多粒度">18.3 多粒度</a>
+<a href="../chapters/ch18/#184-插入操作删除操作与谓词读">18.4 插入操作、删除操作与谓词读</a>
+<a href="../chapters/ch18/#185-基于时间戳的协议">18.5 基于时间戳的协议</a>
+<a href="../chapters/ch18/#186-基于验证的协议">18.6 基于验证的协议</a>
+<a href="../chapters/ch18/#187-多版本方案">18.7 多版本方案</a>
+<a href="../chapters/ch18/#188-快照隔离">18.8 快照隔离</a>
+<a href="../chapters/ch18/#189-实践中的弱一致性级别">18.9 实践中的弱一致性级别</a>
+<a href="../chapters/ch18/#1810-并发控制的高级话题">18.10 并发控制的高级话题</a>
+<a href="../chapters/ch18/#1811-小结">18.11 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-8">第八卷　高级专题</h2>

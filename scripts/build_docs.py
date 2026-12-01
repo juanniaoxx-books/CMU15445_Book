@@ -59,6 +59,7 @@ CHAPTERS = [
     {"num": 15, "src": "c15.md", "vol": 5, "zh": "查询处理", "en": "Query Processing"},
     {"num": 16, "src": "c16.md", "vol": 5, "zh": "查询优化", "en": "Query Optimization"},
     {"num": 17, "src": "c17.md", "vol": 6, "zh": "事务", "en": "Transactions"},
+    {"num": 18, "src": "c18.md", "vol": 6, "zh": "并发控制", "en": "Concurrency Control"},
     {"num": 24, "src": "c24.md", "vol": 7, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
 ]
 

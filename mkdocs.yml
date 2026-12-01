@@ -95,6 +95,7 @@ nav:
       - 第 16 章　查询优化: chapters/ch16.md
   - 第七卷　事务管理:
       - 第 17 章　事务: chapters/ch17.md
+      - 第 18 章　并发控制: chapters/ch18.md
   - 第八卷　高级专题:
       - 第 24 章　高级索引技术: chapters/ch24.md
   - 附录:
