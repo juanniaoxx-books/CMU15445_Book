@@ -42,8 +42,8 @@ hide:
 <a href="../chapters/ch03/#34-附加的基本运算">3.4 附加的基本运算</a>
 <a href="../chapters/ch03/#35-集合运算">3.5 集合运算</a>
 <a href="../chapters/ch03/#36-空值">3.6 空值</a>
-<a href="../chapters/ch03/#聚集函数">3.7 聚集函数</a>
-<a href="../chapters/ch03/#嵌套子查询">3.8 嵌套子查询</a>
+<a href="../chapters/ch03/#37-聚集函数">3.7 聚集函数</a>
+<a href="../chapters/ch03/#38-嵌套子查询">3.8 嵌套子查询</a>
 <a href="../chapters/ch03/#39-数据库的修改">3.9 数据库的修改</a>
 <a href="../chapters/ch03/#310-本章小结">3.10 本章小结</a>
 </div>
@@ -53,7 +53,7 @@ hide:
 <a href="../chapters/ch04/#42-视图">4.2 视图</a>
 <a href="../chapters/ch04/#43-事务">4.3 事务</a>
 <a href="../chapters/ch04/#44-完整性约束">4.4 完整性约束</a>
-<a href="../chapters/ch04/#SQL数据类型与模式">4.5 SQL 数据类型与模式</a>
+<a href="../chapters/ch04/#45-sql-数据类型与模式">4.5 SQL 数据类型与模式</a>
 <a href="../chapters/ch04/#46-sql-中的索引定义">4.6 SQL 中的索引定义</a>
 <a href="../chapters/ch04/#47-授权">4.7 授权</a>
 <a href="../chapters/ch04/#48-本章小结">4.8 本章小结</a>
