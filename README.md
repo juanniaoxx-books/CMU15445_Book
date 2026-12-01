@@ -4,6 +4,16 @@
 
 在线地址（部署后）：<https://wearybird.github.io/dbsc-zh/>
 
+## 预览
+
+| 封面 | 正文 |
+| --- | --- |
+| ![封面](screenshots/home.jpg) | ![正文](screenshots/chapter.jpg) |
+
+| 完整目录 | 深色模式 |
+| --- | --- |
+| ![目录](screenshots/contents.jpg) | ![深色模式](screenshots/dark.jpg) |
+
 ## 目录结构
 
 ```
