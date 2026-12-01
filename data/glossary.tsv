@@ -65,6 +65,7 @@ columnar storage	列式存储	列式存储的另一种称呼	13
 commit	提交	使事务的更新在数据库中永久化	4
 compaction	合并	把多层、多棵树归并为一棵的过程；本章称 merge。	24
 compatible relation	相容关系	属性数目相同且对应属性类型相同的关系	2
+completeness constraint	完备性约束	规定高层实体是否必须属于某个低层实体集	6
 composite attribute	复合属性	可再分为若干子属性的属性	6
 composite key / composite search key	复合码 / 复合搜索码	由多个属性组成的搜索码，按字典序比较	14
 composition	复合	把关系运算组合成关系代数表达式	2
@@ -74,6 +75,7 @@ concurrency-control manager	并发控制管理器	控制并发事务的相互作
 confidence	置信度	前件为真时后件为真的比例	11
 consistency	一致性	事务保持数据库约束	1
 constraint	约束	对数据库状态施加的限制，违反约束的更新会被拒绝。	3
+containment relationship	包含关系	高层实体集包含低层实体集的关系	6
 correlated subquery	相关子查询	使用外层查询相关名（如 exists 中的 S.course id）的子查询。	3
 correlation name	相关名	给关系起的替代名（如 T、S），亦称表别名、相关变量或元组变量。	3
 covering index	覆盖索引	额外存储非搜索码属性值，使查询无需回表	14
@@ -130,6 +132,7 @@ dimension table	维表	供事实表外码引用、描述维取值的表	11
 directory	目录	其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。	24
 dirty bit	脏位	标记块自上次写回后是否被修改	13
 discriminator	分辨符	弱实体集用以区分同一标识实体下各实体的属性	6
+disjoint specialization	不相交特化	一个实体至多属于一个子实体集	6
 disk arm	磁盘臂	承载所有读写头并使其一起移动的组件。	12
 disk block	磁盘块	存储分配和检索的逻辑单位，通常 4 到 16 千字节。	12
 disk head / read-write head	磁头／读写头	悬浮于盘片表面上方、用于读写扇区的部件。	12
@@ -156,6 +159,7 @@ evict	淘汰	把块从缓冲区中移出	13
 except	差	出现在第一个输入而不出现在第二个输入中的元组；except all 按重复数目之差保留重复。	3
 exclusive lock	排他锁	同一时刻只允许一个进程持有的写锁	13
 existence bitmap	存在位图	第 i 位表示记录 i 是否存在的位图，补运算与删除都要用到。	24
+existence dependent	存在依赖	弱实体集的存在依赖于标识性实体集	6
 extendible hashing	可扩充散列	通过分裂、合并桶并按需加倍桶地址表实现的动态散列。	24
 extent	区段	一次分配给文件的若干连续块。	12
 extract, transform and load，ETL	抽取-转换-装载		11
@@ -197,6 +201,8 @@ HOLAP	混合 OLAP	内存与关系数据库混合存放的 OLAP	11
 hot swapping	热插拔	在不断电的情况下更换故障磁盘。	12
 householding	按户归并	把同一住户的记录合并，使每户只寄一份邮件	11
 hybrid row/column store	混合行/列存储	同时提供行式与列式存储的数据库	13
+identifying attribute	标识属性	弱实体集主码中用于区分的属性	6
+identifying entity set	标识性实体集	弱实体集所依赖的强实体集	6
 identifying relationship	识别联系	把弱实体集与其标识性实体集联系起来的联系	6
 imperative	命令式	以运算序列描述计算的查询语言类别	2
 index	索引	指向数据项的辅助数据结构	1
@@ -212,6 +218,7 @@ internal node / nonleaf node	内部结点 / 非叶结点	存放键值与子树�
 intersect	交	两个关系元组的交集；intersect all 按重复数目的较小者保留重复。	3
 interval B+-tree	区间 B+ 树	专为一维区间索引设计、复杂性保证更好的索引	14
 IOPS	每秒 I/O 操作数	磁盘每秒能满足的随机块访问次数。	12
+ISA relationship	ISA 联系	表示“是一种”的父类与子类联系	6
 JDBC	JDBC	Java 语言的数据库访问 API	5
 join	连接	⋈，选择与笛卡尔积的合并	2
 join condition	连接条件	规定被连接元组如何匹配的谓词	4
@@ -226,6 +233,7 @@ knowledge graph	知识图谱	表示实体及其关系的图	11
 large object	大对象	存放照片、图像、视频等大数据项的类型	4
 late materialization	延迟物化	推迟重建元组直到确实需要其值	13
 latent failure / bit rot	潜在故障／位衰减	先前写入成功的扇区后来变为不可读。	12
+lattice	格	多重继承形成的偏序结构	6
 leaf node	叶结点	存放索引项（或记录）的最底层结点	14
 left outer join	左外连接	只保留左侧关系中的不匹配元组	4
 level	层	LSM 树中树所在的层级，对应 L0…Lk 的下标 k。	24
@@ -252,6 +260,7 @@ measure attribute	度量属性	存储可聚集定量信息的属性	11
 memtable	内存表	内存中的有序表，即本章的内存树 L0。	24
 merge–purge	合并-清除	消除多来源地址列表中重复项的操作	11
 metadata	元数据	关于数据的数据	1
+minimal superkey	最小超码	不含多余属性的超码，即候选码	6
 minimum bounding rectangle (MBR)	最小外接矩形	边界框的正式名称。	24
 mirroring	镜像	每块盘都复制一份的冗余方式，亦称影子。	12
 MOLAP	多维 OLAP	用内存多维数组存放数据立方体的 OLAP	11
@@ -259,6 +268,7 @@ MRU	最近最常使用	淘汰最近被使用块的策略	13
 MTTF / mean time to failure	平均无故障时间	平均可期望系统连续无故障运行的时间。	12
 multidimensional data	多维数据	用维属性与度量属性建模的数据	11
 multilevel index	多级索引	在索引之上再建索引，含两级或更多级	14
+multiple inheritance	多重继承	一个子类可以有多个父类，形成格	6
 multiset	多重集	允许包含重复元素的集合	2
 multiset relational algebra	多重集关系代数	允许重复的扩展关系代数，用于刻画 SQL 的语义。	3
 multitable clustering	多表聚簇	把多个关系的相关记录存于同一块	13
@@ -295,6 +305,7 @@ outer join	外连接	用空值保留未匹配元组	2
 overflow block	溢出块	顺序文件中存放无法插入原块的新记录的块	13
 overflow bucket	溢出桶	桶已满时为该桶追加的桶	14
 overflow chaining	溢出链	把溢出桶链接成链表，又称闭地址法	14
+overlapping specialization	重叠特化	一个实体可同时属于多个子实体集	6
 page	页	与块同义的存储单位，也指一个缓冲区块	13
 page directory	页目录	记录各页空间使用情况、用于定位空闲页的结构	13
 parity	奇偶校验	由一组块按位异或得到的冗余信息，可恢复单个丢失块。	12
@@ -325,6 +336,7 @@ privilege	权限	具体的读、插、改、删等许可	4
 projection	投影	Π，保留指定属性并去除重复	2
 quadratic split	二次分裂	R 树结点分裂启发式，耗时与条目数的平方成正比。	24
 quadtree	四叉树	每个结点把二维空间分为四个象限	14
+quaternary relationship set	四元联系集	涉及四个实体集的联系集	6
 query	查询	请求检索信息的语句	1
 query language	查询语言	DML 中涉及检索的部分	1
 query optimization	查询优化	选择代价最低的求值计划	1
@@ -366,6 +378,7 @@ revoke	收回	撤销先前授予的权限	4
 right outer join	右外连接	只保留右侧关系中的不匹配元组	4
 ROLAP	关系 OLAP	基于关系数据库的 OLAP	11
 role	角色	一组权限的集合，可授予用户或其他角色	4
+role indicator	角色指示符	在联系集上标明实体所扮演角色的记号	6
 roll-up	上卷	由细粒度数据聚集得到粗粒度数据	11
 rollback	回滚	撤销事务已执行的全部更新	4
 rolling merge	滚动合并	持续把 L<sub>i</sub> 的若干页增量并入 L<sub>i+1</sub> 的合并方式。	24
@@ -399,6 +412,7 @@ set null	置空	约束被违反时把引用字段置为空值	4
 set operation	集合运算	union、intersect、except 等作用于关系的运算。	3
 shadowing	影子	镜像的另一种叫法。	12
 shared lock	共享锁	允许多个进程同时持有的读锁	13
+single inheritance	单继承	一个子类只有一个父类	6
 skew	偏斜	记录在各桶间分布不均	14
 slicing	切片	固定某些维的取值以查看数据立方体的一部分	11
 slotted page	分槽页	用页头槽项间接定位块内变长记录的结构	13
@@ -425,8 +439,10 @@ stored procedure	存储过程	存储在数据库中、可被调用的过程	5
 string operation	字符串运算	连接、取子串、求长度、大小写转换、trim 等字符串函数以及 like 匹配。	3
 stripe	条带	ORC 文件中一个列式表示单元	13
 striping	条带化	把数据分散到多块磁盘上以提高传输速率。	12
+subclass	子类	特化得到的下层实体集	6
 subquery	子查询	嵌套在另一个查询内部的 select-from-where 表达式。	3
 subschema	子模式	视图层的模式	1
+superclass	超类	泛化得到的上层实体集	6
 superkey	超码	能唯一标识元组的属性集	2
 support	支持度	总体中同时满足前件与后件的比例	11
 support vector machine (SVM)	支持向量机	选择最大间隔线的分类器	11
@@ -443,6 +459,7 @@ theta join	θ 连接	⋈_θ，带谓词 θ 的连接	2
 three-tier architecture	三层体系结构	客户端—应用服务器—数据库	1
 three-valued logic	三值逻辑	真值取 true、false、unknown 的逻辑体系。	3
 time interval	时间区间	由起止时间及其开闭性确定的时段	14
+time slot	时间段	一节课的开始时间、结束时间与星期	6
 tombstone	墓碑标记	标记删除的条目，对应本章的删除条目（deletion entry）。	24
 toss-immediate	立即丢弃	块用完最后一次即释放其缓冲区空间	13
 total participation	全部参与	实体集中的每个实体都参与该联系集	6

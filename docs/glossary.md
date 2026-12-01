@@ -209,22 +209,39 @@ hide:
 |---|---|---|---|
 | attribute inheritance | 属性继承 | 子实体集自动拥有上层实体集的属性 | 6 |
 | binary relationship | 二元联系 | 涉及两个实体集的联系 | 6 |
+| completeness constraint | 完备性约束 | 规定高层实体是否必须属于某个低层实体集 | 6 |
 | composite attribute | 复合属性 | 可再分为若干子属性的属性 | 6 |
 | conceptual design | 概念设计 | 用高层模型（如 E-R 模型）刻画企业数据 | 6 |
+| containment relationship | 包含关系 | 高层实体集包含低层实体集的关系 | 6 |
 | derived attribute | 派生属性 | 取值由其他属性计算得到的属性 | 6 |
 | discriminator | 分辨符 | 弱实体集用以区分同一标识实体下各实体的属性 | 6 |
+| disjoint specialization | 不相交特化 | 一个实体至多属于一个子实体集 | 6 |
 | entity set | 实体集 | 具有相同性质（属性）的实体的集合 | 6 |
+| existence dependent | 存在依赖 | 弱实体集的存在依赖于标识性实体集 | 6 |
 | generalization | 泛化 | 把若干实体集的共同特征合并为上层实体集 | 6 |
+| identifying attribute | 标识属性 | 弱实体集主码中用于区分的属性 | 6 |
+| identifying entity set | 标识性实体集 | 弱实体集所依赖的强实体集 | 6 |
 | identifying relationship | 识别联系 | 把弱实体集与其标识性实体集联系起来的联系 | 6 |
+| ISA relationship | ISA 联系 | 表示“是一种”的父类与子类联系 | 6 |
+| lattice | 格 | 多重继承形成的偏序结构 | 6 |
 | logical design | 逻辑设计 | 把概念模型映射为具体数据模型的模式 | 6 |
 | mapping cardinality | 映射基数 | 一个实体能与多少实体通过联系集相关联 | 6 |
+| minimal superkey | 最小超码 | 不含多余属性的超码，即候选码 | 6 |
+| multiple inheritance | 多重继承 | 一个子类可以有多个父类，形成格 | 6 |
 | multivalued attribute | 多值属性 | 一个实体可以有多个取值的属性 | 6 |
+| overlapping specialization | 重叠特化 | 一个实体可同时属于多个子实体集 | 6 |
 | partial participation | 部分参与 | 实体集中只有部分实体参与该联系集 | 6 |
 | physical design | 物理设计 | 决定数据在存储介质上的组织与访问方式 | 6 |
+| quaternary relationship set | 四元联系集 | 涉及四个实体集的联系集 | 6 |
 | redundancy | 冗余 | 模式或图中重复表达的信息 | 6 |
 | relationship set | 联系集 | 若干实体集之间的关联 | 6 |
+| role indicator | 角色指示符 | 在联系集上标明实体所扮演角色的记号 | 6 |
+| single inheritance | 单继承 | 一个子类只有一个父类 | 6 |
 | specialization | 特化 | 在实体集内按区分特征划分出子实体集 | 6 |
+| subclass | 子类 | 特化得到的下层实体集 | 6 |
+| superclass | 超类 | 泛化得到的上层实体集 | 6 |
 | ternary relationship | 三元联系 | 涉及三个实体集的联系 | 6 |
+| time slot | 时间段 | 一节课的开始时间、结束时间与星期 | 6 |
 | total participation | 全部参与 | 实体集中的每个实体都参与该联系集 | 6 |
 | UML class diagram | UML 类图 | 用统一建模语言表示的类与关联 | 6 |
 | weak entity set | 弱实体集 | 没有足够属性构成主码、依赖标识性实体集的实体集 | 6 |
