@@ -2,6 +2,7 @@ en	zh	note	chapter
 access time	访问时间	寻道时间与旋转延迟之和，即从发出请求到数据传输开始的时间。	12
 aggregate function	聚集函数	以值集合（或多重集）为输入、返回单个值的函数，如 avg、min、max、sum、count。	3
 aggregation	聚集	在取值集合或分组上计算函数	2
+Ajax	Ajax	不刷新页面即可与服务器交换数据的客户端技术	9
 application performance	应用性能	应用对请求的响应时间与吞吐能力	9
 application server	应用服务器	承载业务逻辑的中间层	1
 arity	元数	关系的属性数目	2
@@ -58,6 +59,7 @@ canonical cover	正则覆盖	与 F 等价、且右边单一且无冗余属性的
 Cartesian product	笛卡尔积	×，元组拼接	2
 cascade	级联	把删除或更新传播到引用元组	4
 cascading revocation	级联收回	收回权限时连带收回经其转授的权限	4
+cascading stylesheet	层叠样式表	控制网页呈现样式的规则集，即 CSS	9
 catalog	目录	命名层次的最上层，可包含模式	4
 centroid	质心	各维坐标取簇内所有点平均值的点	11
 certification authority	认证机构	签发并管理数字证书的机构	9
@@ -76,6 +78,7 @@ column store	列存储	使用列式存储的数据库	13
 column-oriented storage	列式存储	每个属性单独存放在一个文件中	11
 columnar storage	列式存储	列式存储的另一种称呼	13
 commit	提交	使事务的更新在数据库中永久化	4
+common gateway interface	公共网关接口	早期让 Web 服务器调用外部程序的接口，即 CGI	9
 compaction	合并	把多层、多棵树归并为一棵的过程；本章称 merge。	24
 compatible relation	相容关系	属性数目相同且对应属性类型相同的关系	2
 completeness constraint	完备性约束	规定高层实体是否必须属于某个低层实体集	6
@@ -87,6 +90,7 @@ conceptual design	概念设计	用高层模型（如 E-R 模型）刻画企业�
 concurrency-control manager	并发控制管理器	控制并发事务的相互作用	1
 confidence	置信度	前件为真时后件为真的比例	11
 connection pool	连接池	复用数据库连接的缓冲池，避免频繁建立连接	9
+connection pool manager	连接池管理器	统一分配与回收数据库连接的组件	9
 consistency	一致性	事务保持数据库约束	1
 constraint	约束	对数据库状态施加的限制，违反约束的更新会被拒绝。	3
 containment relationship	包含关系	高层实体集包含低层实体集的关系	6
@@ -159,6 +163,7 @@ disk block	磁盘块	存储分配和检索的逻辑单位，通常 4 到 16 千�
 disk head / read-write head	磁头／读写头	悬浮于盘片表面上方、用于读写扇区的部件。	12
 disk-arm scheduling	磁盘臂调度	对访问磁道的顺序排序，以减少磁盘臂移动。	12
 distinct type	distinct 类型	不允许隐式相互赋值的用户定义类型	4
+Document Object Model	文档对象模型	把 HTML/XML 文档表示为可编程对象树的接口，即 DOM	9
 domain	域	属性所允许取值的集合	2
 domain constraint	域约束	属性取值必须属于其域	1
 drill-down	下钻	由粗粒度数据转向更细粒度数据	11
@@ -228,6 +233,8 @@ HOLAP	混合 OLAP	内存与关系数据库混合存放的 OLAP	11
 hot swapping	热插拔	在不断电的情况下更换故障磁盘。	12
 householding	按户归并	把同一住户的记录合并，使每户只寄一份邮件	11
 hybrid row/column store	混合行/列存储	同时提供行式与列式存储的数据库	13
+HyperText Markup Language	超文本标记语言	用标签描述网页结构的语言，即 HTML	9
+HyperText Transfer Protocol	超文本传输协议	Web 客户端与服务器之间传输请求与响应的协议，即 HTTP	9
 identifying attribute	标识属性	弱实体集主码中用于区分的属性	6
 identifying entity set	标识性实体集	弱实体集所依赖的强实体集	6
 identifying relationship	识别联系	把弱实体集与其标识性实体集联系起来的联系	6
@@ -249,6 +256,8 @@ interval B+-tree	区间 B+ 树	专为一维区间索引设计、复杂性保证�
 inverted index	倒排索引	从词项映射到包含该词项的文档或位置	8
 IOPS	每秒 I/O 操作数	磁盘每秒能满足的随机块访问次数。	12
 ISA relationship	ISA 联系	表示“是一种”的父类与子类联系	6
+Java Persistence API	Java 持久化 API	Java 中对象持久化的标准接口，即 JPA	9
+Java Server Pages	Java 服务器页面	在 HTML 中嵌入 Java 代码的服务端页面技术，即 JSP	9
 JDBC	JDBC	Java 语言的数据库访问 API	5
 join	连接	⋈，选择与笛卡尔积的合并	2
 join condition	连接条件	规定被连接元组如何匹配的谓词	4
@@ -298,6 +307,7 @@ metadata	元数据	关于数据的数据	1
 minimal superkey	最小超码	不含多余属性的超码，即候选码	6
 minimum bounding rectangle (MBR)	最小外接矩形	边界框的正式名称。	24
 mirroring	镜像	每块盘都复制一份的冗余方式，亦称影子。	12
+model-view-controller	模型-视图-控制器	把数据、界面与流程分离的架构模式，即 MVC	9
 MOLAP	多维 OLAP	用内存多维数组存放数据立方体的 OLAP	11
 MRU	最近最常使用	淘汰最近被使用块的策略	13
 MTTF / mean time to failure	平均无故障时间	平均可期望系统连续无故障运行的时间。	12
@@ -333,6 +343,7 @@ NVRAM	非易失随机存取存储器	断电不丢失的 RAM，用于非易失写
 object identifier	对象标识	对象的唯一标识，独立于其属性取值	8
 object orientation	面向对象	以对象、类与继承组织数据的设计方式	8
 object-based data model	基于对象的数据模型	融合封装、方法与对象标识	1
+object-relational mapping	对象-关系映射	在关系元组与程序对象之间自动转换的技术，即 ORM	9
 object-relational system	对象关系系统	在关系数据库中加入对象特性的系统	8
 occupancy	占用率	结点中实际存放的项数与其容量的比值	14
 ODBC	ODBC	最初面向 C 语言的开放数据库连接 API	5
@@ -381,6 +392,7 @@ primary storage	主存储器	层次结构中最快的存储，如高速缓存与
 privacy	隐私	个人数据的收集、使用与保护	9
 private key	私钥	非对称加密中保密的密钥	9
 privilege	权限	具体的读、插、改、删等许可	4
+Progressive Web App	渐进式 Web 应用	具备离线与类原生体验的 Web 应用，即 PWA	9
 projection	投影	Π，保留指定属性并去除重复	2
 public key	公钥	非对称加密中公开的密钥	9
 quadratic split	二次分裂	R 树结点分裂启发式，耗时与条目数的平方成正比。	24
@@ -425,6 +437,7 @@ reorganization	重组	重建文件或索引以恢复顺序性与空间利用率	
 repetition of information	信息重复	同一事实在多个元组中重复出现，导致更新异常	7
 replacement strategy	替换策略	决定淘汰哪个块的规则	13
 report generator	报表生成器	从数据库生成格式化汇总报表的工具	11
+Representation State Transfer	表述性状态转移	以资源与统一接口为核心的 Web 服务风格，即 REST	9
 restrict	限制	存在级联影响时拒绝收回操作	4
 result set	结果集	查询返回的元组集合，可逐行取用	5
 revoke	收回	撤销先前授予的权限	4
@@ -463,13 +476,16 @@ semi-structured data model	半结构化数据模型	同类数据项可有不同�
 sentiment analysis	情感分析	判定文本的正面、负面或中性倾向	11
 sequential file	顺序文件	按查找键顺序存放并用指针链接记录的文件	13
 servlet	Servlet	Java 中处理 HTTP 请求的服务端组件	9
+servlet container	Servlet 容器	运行 Servlet、管理其生命周期的服务器组件	9
 session	会话	同一用户多次请求之间保持的状态	9
+session identifier	会话标识符	Cookie 中标识一次会话的值	9
 set difference	差	−，需相容关系	2
 set intersection	交	∩，需相容关系	2
 set null	置空	约束被违反时把引用字段置为空值	4
 set operation	集合运算	union、intersect、except 等作用于关系的运算。	3
 shadowing	影子	镜像的另一种叫法。	12
 shared lock	共享锁	允许多个进程同时持有的读锁	13
+simple object access protocol	简单对象访问协议	基于 XML 的远程调用协议，即 SOAP	9
 single inheritance	单继承	一个子类只有一个父类	6
 single sign-on	单点登录	一次认证后访问多个应用	9
 skew	偏斜	记录在各桶间分布不均	14
@@ -542,6 +558,7 @@ two-layer architecture	两层体系结构	界面层直接访问数据层的结�
 two-tier architecture	两层体系结构	客户端应用直接调用数据库	1
 type inheritance	类型继承	子类型自动拥有父类型的属性与方法	8
 UML class diagram	UML 类图	用统一建模语言表示的类与关联	6
+uniform resource locator	统一资源定位符	标识网上资源位置的字符串，即 URL	9
 union	并	∪，需相容关系	2
 unique	唯一	声明所列属性构成超码	4
 uniquifier attribute	唯一化属性	与搜索码组成唯一复合码的附加属性	14

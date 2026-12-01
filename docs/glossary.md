@@ -270,47 +270,63 @@ hide:
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
+| Ajax | Ajax | 不刷新页面即可与服务器交换数据的客户端技术 | 9 |
 | application performance | 应用性能 | 应用对请求的响应时间与吞吐能力 | 9 |
 | asymmetric-key encryption | 非对称密钥加密 | 加密与解密使用不同密钥 | 9 |
 | audit trail | 审计追踪 | 记录敏感操作的日志链 | 9 |
 | authentication | 认证 | 确认用户身份的过程 | 9 |
 | business logic | 业务逻辑 | 实现业务规则与计算的代码 | 9 |
 | cache eviction | 缓存淘汰 | 缓存满时按策略移除条目的过程 | 9 |
+| cascading stylesheet | 层叠样式表 | 控制网页呈现样式的规则集，即 CSS | 9 |
 | certification authority | 认证机构 | 签发并管理数字证书的机构 | 9 |
 | challenge-response | 质询-响应 | 服务器发出随机质询、客户端用密钥应答的认证方式 | 9 |
 | clear text | 明文 | 未加密的原始数据 | 9 |
+| common gateway interface | 公共网关接口 | 早期让 Web 服务器调用外部程序的接口，即 CGI | 9 |
 | connection pool | 连接池 | 复用数据库连接的缓冲池，避免频繁建立连接 | 9 |
+| connection pool manager | 连接池管理器 | 统一分配与回收数据库连接的组件 | 9 |
 | cookie | Cookie | 服务器存放在浏览器中的小段状态数据 | 9 |
 | cross-site request forgery | 跨站请求伪造 | 诱使已登录用户的浏览器发出非预期请求 | 9 |
 | cross-site scripting | 跨站脚本 | 把脚本注入页面并在他人浏览器中执行 | 9 |
 | dictionary attack | 字典攻击 | 逐一尝试常见口令以猜测用户口令 | 9 |
 | digital certificate | 数字证书 | 由认证机构签发、绑定身份与公钥的凭证 | 9 |
 | digital signature | 数字签名 | 用私钥生成、可用公钥验证的签名 | 9 |
+| Document Object Model | 文档对象模型 | 把 HTML/XML 文档表示为可编程对象树的接口，即 DOM | 9 |
 | encryption | 加密 | 用密钥把明文变换为密文 | 9 |
 | fine-grained authorization | 细粒度授权 | 授权到具体记录或字段 | 9 |
+| HyperText Markup Language | 超文本标记语言 | 用标签描述网页结构的语言，即 HTML | 9 |
+| HyperText Transfer Protocol | 超文本传输协议 | Web 客户端与服务器之间传输请求与响应的协议，即 HTTP | 9 |
 | information retrieval | 信息检索 | 在非结构化文本中定位相关文档的技术 | 8 |
 | initialization vector | 初始化向量 | 分组加密时与首块异或的随机值 | 9 |
 | inverted index | 倒排索引 | 从词项映射到包含该词项的文档或位置 | 8 |
+| Java Persistence API | Java 持久化 API | Java 中对象持久化的标准接口，即 JPA | 9 |
+| Java Server Pages | Java 服务器页面 | 在 HTML 中嵌入 Java 代码的服务端页面技术，即 JSP | 9 |
 | JSON | JSON | JavaScript 对象表示法，一种半结构化的文本格式 | 8 |
 | keyword query | 关键词查询 | 以若干词项表达检索需求 | 8 |
 | man-in-the-middle attack | 中间人攻击 | 攻击者截获并可能篡改双方通信 | 9 |
+| model-view-controller | 模型-视图-控制器 | 把数据、界面与流程分离的架构模式，即 MVC | 9 |
 | nonrepudiation | 不可否认性 | 签名者事后无法否认其签名 | 9 |
 | object identifier | 对象标识 | 对象的唯一标识，独立于其属性取值 | 8 |
 | object orientation | 面向对象 | 以对象、类与继承组织数据的设计方式 | 8 |
+| object-relational mapping | 对象-关系映射 | 在关系元组与程序对象之间自动转换的技术，即 ORM | 9 |
 | object-relational system | 对象关系系统 | 在关系数据库中加入对象特性的系统 | 8 |
 | one-time password | 一次性口令 | 每次使用后即失效的口令 | 9 |
 | path expression | 路径表达式 | 用路径定位嵌套数据中的字段 | 8 |
 | presentation logic | 表示逻辑 | 生成并格式化用户界面的代码 | 9 |
 | privacy | 隐私 | 个人数据的收集、使用与保护 | 9 |
 | private key | 私钥 | 非对称加密中保密的密钥 | 9 |
+| Progressive Web App | 渐进式 Web 应用 | 具备离线与类原生体验的 Web 应用，即 PWA | 9 |
 | public key | 公钥 | 非对称加密中公开的密钥 | 9 |
 | query-result caching | 查询结果缓存 | 缓存查询结果，减少重复计算与数据库访问 | 9 |
 | region query | 区域查询 | 找出与给定区域相交的空间对象 | 8 |
 | relevance ranking | 相关度排序 | 按文档与查询的相关程度排序结果 | 8 |
+| Representation State Transfer | 表述性状态转移 | 以资源与统一接口为核心的 Web 服务风格，即 REST | 9 |
 | salt | 盐 | 加密口令时附加的随机值 | 9 |
 | semi-structured data | 半结构化数据 | 模式灵活、结构可嵌套的数据，如 JSON 与 XML | 8 |
 | servlet | Servlet | Java 中处理 HTTP 请求的服务端组件 | 9 |
+| servlet container | Servlet 容器 | 运行 Servlet、管理其生命周期的服务器组件 | 9 |
 | session | 会话 | 同一用户多次请求之间保持的状态 | 9 |
+| session identifier | 会话标识符 | Cookie 中标识一次会话的值 | 9 |
+| simple object access protocol | 简单对象访问协议 | 基于 XML 的远程调用协议，即 SOAP | 9 |
 | single sign-on | 单点登录 | 一次认证后访问多个应用 | 9 |
 | spatial data | 空间数据 | 描述点、线、区域等几何对象的数据 | 8 |
 | SQL injection | SQL 注入 | 把恶意 SQL 片段注入应用拼接的语句 | 9 |
@@ -320,6 +336,7 @@ hide:
 | two-factor authentication | 双因素认证 | 结合口令与另一种凭证的认证 | 9 |
 | two-layer architecture | 两层体系结构 | 界面层直接访问数据层的结构 | 9 |
 | type inheritance | 类型继承 | 子类型自动拥有父类型的属性与方法 | 8 |
+| uniform resource locator | 统一资源定位符 | 标识网上资源位置的字符串，即 URL | 9 |
 | web service | Web 服务 | 通过 HTTP 暴露的、可供其他程序调用的服务 | 9 |
 | XML | XML | 可扩展标记语言，用标签描述层次结构 | 8 |
 
