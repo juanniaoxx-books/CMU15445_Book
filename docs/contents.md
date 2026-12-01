@@ -125,6 +125,16 @@ hide:
 <a href="../chapters/ch09/#99-加密及其应用">9.9 加密及其应用</a>
 <a href="../chapters/ch09/#910-小结">9.10 小结</a>
 </div>
+<a class="toc-ch" href="../chapters/ch10/"><span class="toc-ch-no">第 10 章</span><span class="toc-ch-title">大数据</span><span class="toc-ch-en">Big Data</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch10/#101-动机">10.1 动机</a>
+<a href="../chapters/ch10/#102-大数据存储系统">10.2 大数据存储系统</a>
+<a href="../chapters/ch10/#103-mapreduce-范式">10.3 MapReduce 范式</a>
+<a href="../chapters/ch10/#104-超越-mapreduce代数运算">10.4 超越 MapReduce：代数运算</a>
+<a href="../chapters/ch10/#105-流数据">10.5 流数据</a>
+<a href="../chapters/ch10/#106-图数据库">10.6 图数据库</a>
+<a href="../chapters/ch10/#107-小结">10.7 小结</a>
+</div>
 </div>
 <div class="toc-vol">
 <h2 id="vol-4">第四卷　数据分析</h2>

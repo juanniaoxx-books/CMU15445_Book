@@ -275,24 +275,34 @@ hide:
 | asymmetric-key encryption | 非对称密钥加密 | 加密与解密使用不同密钥 | 9 |
 | audit trail | 审计追踪 | 记录敏感操作的日志链 | 9 |
 | authentication | 认证 | 确认用户身份的过程 | 9 |
+| big data | 大数据 | 数据量、形态与速度超出传统关系数据库处理能力的数据 | 10 |
 | business logic | 业务逻辑 | 实现业务规则与计算的代码 | 9 |
 | cache eviction | 缓存淘汰 | 缓存满时按策略移除条目的过程 | 9 |
 | cascading stylesheet | 层叠样式表 | 控制网页呈现样式的规则集，即 CSS | 9 |
 | certification authority | 认证机构 | 签发并管理数字证书的机构 | 9 |
 | challenge-response | 质询-响应 | 服务器发出随机质询、客户端用密钥应答的认证方式 | 9 |
 | clear text | 明文 | 未加密的原始数据 | 9 |
+| column-family store | 列族存储 | 按列族组织稀疏数据的存储 | 10 |
 | common gateway interface | 公共网关接口 | 早期让 Web 服务器调用外部程序的接口，即 CGI | 9 |
 | connection pool | 连接池 | 复用数据库连接的缓冲池，避免频繁建立连接 | 9 |
 | connection pool manager | 连接池管理器 | 统一分配与回收数据库连接的组件 | 9 |
 | cookie | Cookie | 服务器存放在浏览器中的小段状态数据 | 9 |
 | cross-site request forgery | 跨站请求伪造 | 诱使已登录用户的浏览器发出非预期请求 | 9 |
 | cross-site scripting | 跨站脚本 | 把脚本注入页面并在他人浏览器中执行 | 9 |
+| Cypher | Cypher | 面向属性图的查询语言 | 10 |
+| dataflow engine | 数据流引擎 | 以有向无环图组织算子、按数据流执行的引擎 | 10 |
 | dictionary attack | 字典攻击 | 逐一尝试常见口令以猜测用户口令 | 9 |
 | digital certificate | 数字证书 | 由认证机构签发、绑定身份与公钥的凭证 | 9 |
 | digital signature | 数字签名 | 用私钥生成、可用公钥验证的签名 | 9 |
+| directed acyclic graph | 有向无环图 | 流处理中描述算子与数据流向的图 | 10 |
 | Document Object Model | 文档对象模型 | 把 HTML/XML 文档表示为可编程对象树的接口，即 DOM | 9 |
+| document store | 文档存储 | 以 JSON/BSON 等文档为单位存放数据的存储 | 10 |
 | encryption | 加密 | 用密钥把明文变换为密文 | 9 |
+| fault tolerance | 容错 | 节点失败时重新执行任务、保证作业完成的能力 | 10 |
 | fine-grained authorization | 细粒度授权 | 授权到具体记录或字段 | 9 |
+| graph database | 图数据库 | 以顶点与边为核心数据模型的数据库 | 10 |
+| graph store | 图存储 | 以顶点与边组织数据的存储 | 10 |
+| Hadoop Distributed File System | Hadoop 分布式文件系统 | Hadoop 的分布式存储层，以块为单位多副本存放数据 | 10 |
 | HyperText Markup Language | 超文本标记语言 | 用标签描述网页结构的语言，即 HTML | 9 |
 | HyperText Transfer Protocol | 超文本传输协议 | Web 客户端与服务器之间传输请求与响应的协议，即 HTTP | 9 |
 | information retrieval | 信息检索 | 在非结构化文本中定位相关文档的技术 | 8 |
@@ -301,10 +311,15 @@ hide:
 | Java Persistence API | Java 持久化 API | Java 中对象持久化的标准接口，即 JPA | 9 |
 | Java Server Pages | Java 服务器页面 | 在 HTML 中嵌入 Java 代码的服务端页面技术，即 JSP | 9 |
 | JSON | JSON | JavaScript 对象表示法，一种半结构化的文本格式 | 8 |
+| key-value pair | 键值对 | map 阶段输出的中间数据单位 | 10 |
+| key-value store | 键值存储 | 按键取值的一类 NoSQL 存储 | 10 |
 | keyword query | 关键词查询 | 以若干词项表达检索需求 | 8 |
 | man-in-the-middle attack | 中间人攻击 | 攻击者截获并可能篡改双方通信 | 9 |
+| map function | map 函数 | 把输入记录转换为若干键值对的函数 | 10 |
+| MapReduce | MapReduce | 以 map 与 reduce 两阶段处理大规模数据的编程模型 | 10 |
 | model-view-controller | 模型-视图-控制器 | 把数据、界面与流程分离的架构模式，即 MVC | 9 |
 | nonrepudiation | 不可否认性 | 签名者事后无法否认其签名 | 9 |
+| NoSQL | NoSQL | 不以关系模型为核心的数据库系统的统称 | 10 |
 | object identifier | 对象标识 | 对象的唯一标识，独立于其属性取值 | 8 |
 | object orientation | 面向对象 | 以对象、类与继承组织数据的设计方式 | 8 |
 | object-relational mapping | 对象-关系映射 | 在关系元组与程序对象之间自动转换的技术，即 ORM | 9 |
@@ -315,21 +330,31 @@ hide:
 | privacy | 隐私 | 个人数据的收集、使用与保护 | 9 |
 | private key | 私钥 | 非对称加密中保密的密钥 | 9 |
 | Progressive Web App | 渐进式 Web 应用 | 具备离线与类原生体验的 Web 应用，即 PWA | 9 |
+| property graph | 属性图 | 顶点与边都可带属性的图模型 | 10 |
 | public key | 公钥 | 非对称加密中公开的密钥 | 9 |
+| publish-subscribe | 发布-订阅 | 生产者发布消息、多个消费者订阅的消息分发方式 | 10 |
 | query-result caching | 查询结果缓存 | 缓存查询结果，减少重复计算与数据库访问 | 9 |
+| RDD | RDD | 弹性分布式数据集的简称 | 10 |
+| reduce function | reduce 函数 | 对同一键的一组值做归约的函数 | 10 |
 | region query | 区域查询 | 找出与给定区域相交的空间对象 | 8 |
 | relevance ranking | 相关度排序 | 按文档与查询的相关程度排序结果 | 8 |
+| replication | 副本 | 在多个节点保存数据副本以提高可用性与读吞吐 | 10 |
 | Representation State Transfer | 表述性状态转移 | 以资源与统一接口为核心的 Web 服务风格，即 REST | 9 |
+| resilient distributed dataset | 弹性分布式数据集 | Spark 中以不可变分区集合表示的内存数据抽象 | 10 |
 | salt | 盐 | 加密口令时附加的随机值 | 9 |
 | semi-structured data | 半结构化数据 | 模式灵活、结构可嵌套的数据，如 JSON 与 XML | 8 |
 | servlet | Servlet | Java 中处理 HTTP 请求的服务端组件 | 9 |
 | servlet container | Servlet 容器 | 运行 Servlet、管理其生命周期的服务器组件 | 9 |
 | session | 会话 | 同一用户多次请求之间保持的状态 | 9 |
 | session identifier | 会话标识符 | Cookie 中标识一次会话的值 | 9 |
+| sharding | 分片 | 按键范围或散列把数据划分到多个节点 | 10 |
+| shuffle | 洗牌 | 按 key 把 map 输出分发到各 reducer 的过程 | 10 |
 | simple object access protocol | 简单对象访问协议 | 基于 XML 的远程调用协议，即 SOAP | 9 |
 | single sign-on | 单点登录 | 一次认证后访问多个应用 | 9 |
+| Spark | Spark | 基于内存与数据流的大数据计算引擎 | 10 |
 | spatial data | 空间数据 | 描述点、线、区域等几何对象的数据 | 8 |
 | SQL injection | SQL 注入 | 把恶意 SQL 片段注入应用拼接的语句 | 9 |
+| streaming data | 流数据 | 持续到达、需即时处理的数据 | 10 |
 | symmetric-key encryption | 对称密钥加密 | 加密与解密使用同一密钥 | 9 |
 | textual data | 文本数据 | 以自然语言文本为主体的数据 | 8 |
 | three-layer architecture | 三层体系结构 | 界面层、业务逻辑层与数据层的划分 | 9 |
@@ -338,6 +363,7 @@ hide:
 | type inheritance | 类型继承 | 子类型自动拥有父类型的属性与方法 | 8 |
 | uniform resource locator | 统一资源定位符 | 标识网上资源位置的字符串，即 URL | 9 |
 | web service | Web 服务 | 通过 HTTP 暴露的、可供其他程序调用的服务 | 9 |
+| window | 窗口 | 流处理中对最近一段时间或若干条记录的划分 | 10 |
 | XML | XML | 可扩展标记语言，用标签描述层次结构 | 8 |
 
 <h2 id="g-vol-4">第四卷　数据分析</h2>

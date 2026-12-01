@@ -25,6 +25,7 @@ B-tree	B 树	搜索码值只存一次、非叶结点另带记录指针的平衡�
 B-tree file organization	B 树文件组织	用 B 树族（本书为 B+ 树）的叶层直接存放记录	14
 backpropagation	反向传播	按预测误差微调网络权值的训练算法	11
 Bayes' theorem	贝叶斯定理	由先验与条件概率计算后验概率的公式	11
+big data	大数据	数据量、形态与速度超出传统关系数据库处理能力的数据	10
 binary relationship	二元联系	涉及两个实体集的联系	6
 bit array	位数组	位图的本体，元素为 0/1 的数组。	24
 bit-level striping	位级条带化	把每个字节的各个比特分散到多块磁盘上，实践中不再使用。	12
@@ -75,6 +76,7 @@ clustering	聚类	把相似的点归入同一簇的任务	11
 clustering index	聚簇索引	搜索码顺序与文件顺序一致的索引	14
 collaborative filtering	协同过滤	用户互相协作为彼此筛选信息的推荐方式	11
 column store	列存储	使用列式存储的数据库	13
+column-family store	列族存储	按列族组织稀疏数据的存储	10
 column-oriented storage	列式存储	每个属性单独存放在一个文件中	11
 columnar storage	列式存储	列式存储的另一种称呼	13
 commit	提交	使事务的更新在数据库中永久化	4
@@ -107,6 +109,7 @@ cube	立方体	按属性所有子集生成分组	5
 current role	当前角色	会话中作为授权者的角色	4
 curve fitting	曲线拟合	找出拟合数据的曲线	11
 cylinder	柱面	所有盘片上编号相同的磁道的总称。	12
+Cypher	Cypher	面向属性图的查询语言	10
 dashboard	仪表盘	同屏展示多个关键指标图表的界面	11
 data abstraction	数据抽象	隐藏存储与维护细节	1
 data analytics	数据分析	处理数据以得出结论	1
@@ -135,6 +138,7 @@ database instance	数据库实例	数据库在某一时刻的数据快照	2
 database schema	数据库模式	数据库的逻辑设计	2
 database-management system (DBMS)	数据库管理系统	相互关联的数据集合 + 访问这些数据的程序	1
 database-management system, DBMS	数据库管理系统		1
+dataflow engine	数据流引擎	以有向无环图组织算子、按数据流执行的引擎	10
 decision support	决策支持	侧重报表与聚集、不含机器学习的分析	11
 decision tree	决策树	内部结点为谓词、叶结点为类别的分类树	11
 declarative	声明式	只描述所需信息的查询语言类别	2
@@ -154,6 +158,7 @@ digital certificate	数字证书	由认证机构签发、绑定身份与公钥�
 digital signature	数字签名	用私钥生成、可用公钥验证的签名	9
 dimension attribute	维属性	度量与汇总结果据以分组、观察的维	11
 dimension table	维表	供事实表外码引用、描述维取值的表	11
+directed acyclic graph	有向无环图	流处理中描述算子与数据流向的图	10
 directory	目录	其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。	24
 dirty bit	脏位	标记块自上次写回后是否被修改	13
 discriminator	分辨符	弱实体集用以区分同一标识实体下各实体的属性	6
@@ -164,6 +169,7 @@ disk head / read-write head	磁头／读写头	悬浮于盘片表面上方、用
 disk-arm scheduling	磁盘臂调度	对访问磁道的顺序排序，以减少磁盘臂移动。	12
 distinct type	distinct 类型	不允许隐式相互赋值的用户定义类型	4
 Document Object Model	文档对象模型	把 HTML/XML 文档表示为可编程对象树的接口，即 DOM	9
+document store	文档存储	以 JSON/BSON 等文档为单位存放数据的存储	10
 domain	域	属性所允许取值的集合	2
 domain constraint	域约束	属性取值必须属于其域	1
 drill-down	下钻	由粗粒度数据转向更细粒度数据	11
@@ -194,6 +200,7 @@ extraneous attribute	无关属性	可从函数依赖中删去而不改变闭包�
 fact table	事实表	记录单个事件、通常极大的表	11
 false positive	假阳性	元素不在集合中，却被判定为“可能存在”。	24
 fanout	扇出	一个结点中指针（孩子）的数目	14
+fault tolerance	容错	节点失败时重新执行任务、保证作业完成的能力	10
 feature	特征	作为模型输入的实例属性	11
 file	文件	由操作系统维护、逻辑上为记录序列的存储单位	13
 file header	文件头	文件开头存放文件级信息的若干字节	13
@@ -221,8 +228,11 @@ fuzzy lookup	模糊查找	借助近似匹配纠正名称、地址等错误	11
 generalization	泛化	把若干实体集的共同特征合并为上层实体集	6
 global depth	全局深度	其他文献对本章 i 的称法，即桶地址表所用的散列位数。	24
 grant	授予	把权限赋予用户或角色	4
+graph database	图数据库	以顶点与边为核心数据模型的数据库	10
+graph store	图存储	以顶点与边组织数据的存储	10
 group by	分组	按指定属性把元组划入若干分组的子句。	3
 grouping sets	grouping sets	SQL 中显式列出所需分组的构造	11
+Hadoop Distributed File System	Hadoop 分布式文件系统	Hadoop 的分布式存储层，以块为单位多副本存放数据	10
 hash function	散列函数	从搜索码值集合到桶地址集合的函数	14
 hash index	散列索引	用散列函数把搜索码映射到桶的索引	14
 having clause	having 子句	在分组形成之后对分组施加条件的子句，其中可以使用聚集函数。	3
@@ -268,6 +278,8 @@ k-d tree	k-d 树	逐层轮换维度二分空间的树	14
 k-d-B tree	k-d-B 树	允许内部结点有多个孩子的 k-d 树	14
 kernel function	核函数	对输入点做变换以找出非线性分隔曲线	11
 key	码	主码、候选码、超码的统称	2
+key-value pair	键值对	map 阶段输出的中间数据单位	10
+key-value store	键值存储	按键取值的一类 NoSQL 存储	10
 keyword query	关键词查询	以若干词项表达检索需求	8
 knowledge discovery in databases (KDD)	数据库知识发现	数据挖掘所属的更大过程	11
 knowledge graph	知识图谱	表示实体及其关系的图	11
@@ -296,7 +308,9 @@ LSM tree	日志结构合并树	由内存树与多层磁盘树组成、写优化�
 magnetic disk	磁盘	数据长期在线存储的主要介质，亦称硬盘驱动器（HDD）。	12
 main-memory database	主存数据库	全部数据驻留内存并据此优化的数据库	13
 man-in-the-middle attack	中间人攻击	攻击者截获并可能篡改双方通信	9
+map function	map 函数	把输入记录转换为若干键值对的函数	10
 mapping cardinality	映射基数	一个实体能与多少实体通过联系集相关联	6
+MapReduce	MapReduce	以 map 与 reduce 两阶段处理大规模数据的编程模型	10
 materialized view	物化视图	结果被实际存储的视图。	3
 maximum margin line	最大间隔线	到两类最近点距离最大的分割线	11
 mean time to failure, MTTF	平均无故障时间		12
@@ -336,6 +350,7 @@ nonrepudiation	不可否认性	签名者事后无法否认其签名	9
 nonunique search key	非唯一搜索码	允许多个记录取同一值的搜索码	14
 normal form	范式	关系模式满足的一类约束条件	7
 normalization	规范化	把模式分解为满足某种范式的一系列模式	7
+NoSQL	NoSQL	不以关系模型为核心的数据库系统的统称	10
 not null	非空	禁止属性取空值的约束	4
 null	空值	表示取值未知或不存在	2
 null bitmap	空值位图	指出记录中哪些属性为空值	13
@@ -394,7 +409,9 @@ private key	私钥	非对称加密中保密的密钥	9
 privilege	权限	具体的读、插、改、删等许可	4
 Progressive Web App	渐进式 Web 应用	具备离线与类原生体验的 Web 应用，即 PWA	9
 projection	投影	Π，保留指定属性并去除重复	2
+property graph	属性图	顶点与边都可带属性的图模型	10
 public key	公钥	非对称加密中公开的密钥	9
+publish-subscribe	发布-订阅	生产者发布消息、多个消费者订阅的消息分发方式	10
 quadratic split	二次分裂	R 树结点分裂启发式，耗时与条目数的平方成正比。	24
 quadtree	四叉树	每个结点把二维空间分为四个象限	14
 quaternary relationship set	四元联系集	涉及四个实体集的联系集	6
@@ -407,12 +424,14 @@ R-tree	R 树	用包围盒组织空间对象的平衡树	14
 RAID	独立磁盘冗余阵列	redundant arrays of independent disks，用多盘冗余与并行提升可靠性和性能。	12
 range query	范围查询	检索搜索键值落在给定区间内的记录。	24
 ranking	排名	用 rank、dense_rank、row_number 等为行排序编号	5
+RDD	RDD	弹性分布式数据集的简称	10
 read-ahead	预读	访问某块时提前把同磁道后续块读入内存。	12
 record	记录	文件中逻辑上的一条数据，通常小于一个块	13
 recovery	恢复	崩溃后把数据库恢复到一致状态	13
 recovery manager	恢复管理器	检测故障并恢复数据库	1
 recursive view	递归视图	在定义中引用自身的视图	5
 redistribution	重新分配	在结点与兄弟之间搬移项以避免分裂或合并	14
+reduce function	reduce 函数	对同一键的一组值做归约的函数	10
 redundancy	冗余	模式或图中重复表达的信息	6
 redundant arrays of independent disks, RAID	独立磁盘冗余阵列		12
 referenced relation	被引用关系	被外码引用的关系 r₂	2
@@ -436,8 +455,10 @@ reordering of writes	写重排	实际写盘顺序与逻辑写顺序不同	13
 reorganization	重组	重建文件或索引以恢复顺序性与空间利用率	14
 repetition of information	信息重复	同一事实在多个元组中重复出现，导致更新异常	7
 replacement strategy	替换策略	决定淘汰哪个块的规则	13
+replication	副本	在多个节点保存数据副本以提高可用性与读吞吐	10
 report generator	报表生成器	从数据库生成格式化汇总报表的工具	11
 Representation State Transfer	表述性状态转移	以资源与统一接口为核心的 Web 服务风格，即 REST	9
+resilient distributed dataset	弹性分布式数据集	Spark 中以不可变分区集合表示的内存数据抽象	10
 restrict	限制	存在级联影响时拒绝收回操作	4
 result set	结果集	查询返回的元组集合，可逐行取用	5
 revoke	收回	撤销先前授予的权限	4
@@ -484,7 +505,9 @@ set intersection	交	∩，需相容关系	2
 set null	置空	约束被违反时把引用字段置为空值	4
 set operation	集合运算	union、intersect、except 等作用于关系的运算。	3
 shadowing	影子	镜像的另一种叫法。	12
+sharding	分片	按键范围或散列把数据划分到多个节点	10
 shared lock	共享锁	允许多个进程同时持有的读锁	13
+shuffle	洗牌	按 key 把 map 输出分发到各 reducer 的过程	10
 simple object access protocol	简单对象访问协议	基于 XML 的远程调用协议，即 SOAP	9
 single inheritance	单继承	一个子类只有一个父类	6
 single sign-on	单点登录	一次认证后访问多个应用	9
@@ -497,6 +520,7 @@ solid-state drive, SSD	固态盘		12
 sophisticated users	熟练用户	用查询语言或分析工具交互	1
 source-driven architecture	源驱动体系结构	由数据源主动传送新数据的汇集方式	11
 space-filling curve	空间填充曲线	本章未涉及；按全书统一译法列出。	24
+Spark	Spark	基于内存与数据流的大数据计算引擎	10
 sparse index	稀疏索引	只为部分搜索码值设索引项，仅可用于聚簇索引	14
 spatial data	空间数据	描述点、线、区域等几何对象的数据	8
 spatial index	空间索引	为二维及以上空间数据建立的索引	14
@@ -513,6 +537,7 @@ storage class memory	存储级内存	可按字节或字直接访问的非易失�
 storage manager	存储管理器	底层数据与应用程序/查询之间的接口	1
 storage media	存储介质	承载数据的物理介质，按速度、单位数据成本与可靠性分类。	12
 stored procedure	存储过程	存储在数据库中、可被调用的过程	5
+streaming data	流数据	持续到达、需即时处理的数据	10
 string operation	字符串运算	连接、取子串、求长度、大小写转换、trim 等字符串函数以及 like 匹配。	3
 stripe	条带	ORC 文件中一个列式表示单元	13
 striping	条带化	把数据分散到多块磁盘上以提高传输速率。	12
@@ -578,6 +603,7 @@ volatile	易失	断电或系统崩溃后内容即丢失的性质，如主存。	
 weak entity set	弱实体集	没有足够属性构成主码、依赖标识性实体集的实体集	6
 wear leveling	磨损均衡	把擦除操作均匀分布到各物理块，以延长闪存寿命。	12
 web service	Web 服务	通过 HTTP 暴露的、可供其他程序调用的服务	9
+window	窗口	流处理中对最近一段时间或若干条记录的划分	10
 window function	窗口函数	在一组相关行（窗口）上求值的函数	5
 with check option	检查选项	置于视图定义末尾，拒绝不满足 where 条件的插入或更新	4
 with clause	with 子句	为当前查询定义临时关系的子句，由 SQL:1999 引入。	3
