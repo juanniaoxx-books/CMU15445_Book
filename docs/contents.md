@@ -102,8 +102,20 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-3">第三卷　数据分析</h2>
-<p class="toc-vol-en">Volume 3 · Data Analytics</p>
+<h2 id="vol-3">第三卷　应用与大数据</h2>
+<p class="toc-vol-en">Volume 3 · Applications and Big Data</p>
+<a class="toc-ch" href="../chapters/ch08/"><span class="toc-ch-no">第 8 章</span><span class="toc-ch-title">复杂数据类型</span><span class="toc-ch-en">Complex Data Types</span></a>
+<div class="toc-secs">
+<a href="../chapters/ch08/#81-半结构化数据">8.1 半结构化数据</a>
+<a href="../chapters/ch08/#82-面向对象">8.2 面向对象</a>
+<a href="../chapters/ch08/#83-文本数据">8.3 文本数据</a>
+<a href="../chapters/ch08/#84-空间数据">8.4 空间数据</a>
+<a href="../chapters/ch08/#85-小结">8.5 小结</a>
+</div>
+</div>
+<div class="toc-vol">
+<h2 id="vol-4">第四卷　数据分析</h2>
+<p class="toc-vol-en">Volume 4 · Data Analytics</p>
 <a class="toc-ch" href="../chapters/ch11/"><span class="toc-ch-no">第 11 章</span><span class="toc-ch-title">数据分析</span><span class="toc-ch-en">Data Analytics</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch11/#111-数据分析概述">11.1 数据分析概述</a>
@@ -114,8 +126,8 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-4">第四卷　存储与索引</h2>
-<p class="toc-vol-en">Volume 4 · Storage and Indexing</p>
+<h2 id="vol-5">第五卷　存储与索引</h2>
+<p class="toc-vol-en">Volume 5 · Storage and Indexing</p>
 <a class="toc-ch" href="../chapters/ch12/"><span class="toc-ch-no">第 12 章</span><span class="toc-ch-title">物理存储系统</span><span class="toc-ch-en">Physical Storage Systems</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch12/#121-物理存储介质概述">12.1 物理存储介质概述</a>
@@ -153,8 +165,8 @@ hide:
 </div>
 </div>
 <div class="toc-vol">
-<h2 id="vol-5">第五卷　高级专题</h2>
-<p class="toc-vol-en">Volume 5 · Advanced Topics</p>
+<h2 id="vol-6">第六卷　高级专题</h2>
+<p class="toc-vol-en">Volume 6 · Advanced Topics</p>
 <a class="toc-ch" href="../chapters/ch24/"><span class="toc-ch-no">第 24 章</span><span class="toc-ch-title">高级索引技术</span><span class="toc-ch-en">Advanced Indexing Techniques</span></a>
 <div class="toc-secs">
 <a href="../chapters/ch24/#241-布隆过滤器">24.1 布隆过滤器</a>

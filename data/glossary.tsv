@@ -220,12 +220,14 @@ index tuning wizard / advisor	索引调优向导 / 索引顾问	依据查询与�
 index-sequential file	索引顺序文件	按某搜索码顺序存储并带聚簇索引的文件	14
 indirection table	间接表	存放指向各物理数组指针的表	13
 information extraction	信息抽取	从非结构化文本生成结构化信息	11
+information retrieval	信息检索	在非结构化文本中定位相关文档的技术	8
 inner join	内连接	只保留匹配元组的连接，与本章 where 匹配的语义一致。	3
 instance	实例	某一时刻数据库中的信息集合	1
 integrity constraint	完整性约束	数据库必须满足的条件，如主码、外码和 not null。	3
 internal node / nonleaf node	内部结点 / 非叶结点	存放键值与子树指针的导航结点	14
 intersect	交	两个关系元组的交集；intersect all 按重复数目的较小者保留重复。	3
 interval B+-tree	区间 B+ 树	专为一维区间索引设计、复杂性保证更好的索引	14
+inverted index	倒排索引	从词项映射到包含该词项的文档或位置	8
 IOPS	每秒 I/O 操作数	磁盘每秒能满足的随机块访问次数。	12
 ISA relationship	ISA 联系	表示“是一种”的父类与子类联系	6
 JDBC	JDBC	Java 语言的数据库访问 API	5
@@ -233,10 +235,12 @@ join	连接	⋈，选择与笛卡尔积的合并	2
 join condition	连接条件	规定被连接元组如何匹配的谓词	4
 join type	连接类型	内连接与左外连接、右外连接、全外连接	4
 journaling file system	日志文件系统	借助日志实现快速一致重启的文件系统	13
+JSON	JSON	JavaScript 对象表示法，一种半结构化的文本格式	8
 k-d tree	k-d 树	逐层轮换维度二分空间的树	14
 k-d-B tree	k-d-B 树	允许内部结点有多个孩子的 k-d 树	14
 kernel function	核函数	对输入点做变换以找出非线性分隔曲线	11
 key	码	主码、候选码、超码的统称	2
+keyword query	关键词查询	以若干词项表达检索需求	8
 knowledge discovery in databases (KDD)	数据库知识发现	数据挖掘所属的更大过程	11
 knowledge graph	知识图谱	表示实体及其关系的图	11
 large object	大对象	存放照片、图像、视频等大数据项的类型	4
@@ -305,7 +309,10 @@ not null	非空	禁止属性取空值的约束	4
 null	空值	表示取值未知或不存在	2
 null bitmap	空值位图	指出记录中哪些属性为空值	13
 NVRAM	非易失随机存取存储器	断电不丢失的 RAM，用于非易失写缓冲。	12
+object identifier	对象标识	对象的唯一标识，独立于其属性取值	8
+object orientation	面向对象	以对象、类与继承组织数据的设计方式	8
 object-based data model	基于对象的数据模型	融合封装、方法与对象标识	1
+object-relational system	对象关系系统	在关系数据库中加入对象特性的系统	8
 occupancy	占用率	结点中实际存放的项数与其容量的比值	14
 ODBC	ODBC	最初面向 C 语言的开放数据库连接 API	5
 OLAP	联机分析处理	online analytical processing，交互式多维分析	11
@@ -326,6 +333,7 @@ page directory	页目录	记录各页空间使用情况、用于定位空闲页�
 parity	奇偶校验	由一组块按位异或得到的冗余信息，可恢复单个丢失块。	12
 partial participation	部分参与	实体集中只有部分实体参与该联系集	6
 partitioning	分区	把关系按属性值划分为分别存储的更小关系	13
+path expression	路径表达式	用路径定位嵌套数据中的字段	8
 pattern matching	模式匹配	用 like 运算符与 %、_ 通配符对字符串进行的匹配。	3
 physical data independence	物理数据独立性	应用不依赖物理模式	1
 physical design	物理设计	决定数据在存储介质上的组织与访问方式	6
@@ -374,6 +382,7 @@ referential integrity	参照完整性	外码值必须存在于被参照关系中
 referential integrity constraint	参照完整性约束		4
 referential-integrity constraint	参照完整性约束		2
 region quadtree	区域四叉树	存储栅格数据，按区域内数组值是否全同决定是否细分。	24
+region query	区域查询	找出与给定区域相交的空间对象	8
 regression	回归	预测一个值而非一个类别的任务	11
 relation	关系	表和关系是同义词	2
 relation instance	关系实例	关系在某一时刻所含的一组元组	2
@@ -382,6 +391,7 @@ relational algebra	关系代数	以关系为输入输出的一组运算	2
 relational database	关系数据库		2
 relational model	关系模型	用表（关系）表示数据	1
 relationship set	联系集	若干实体集之间的关联	6
+relevance ranking	相关度排序	按文档与查询的相关程度排序结果	8
 rename	更名	ρ，为关系或属性命名	2
 reordering of writes	写重排	实际写盘顺序与逻辑写顺序不同	13
 reorganization	重组	重建文件或索引以恢复顺序性与空间利用率	14
@@ -420,6 +430,7 @@ section	课程段	课程的一次单独开设	2
 sector	扇区	磁道细分出的最小可读写单位，通常 512 字节。	12
 seek time	寻道时间	把磁盘臂重新定位到目标磁道所需的时间。	12
 selection	选择	σ，按谓词选出元组	2
+semi-structured data	半结构化数据	模式灵活、结构可嵌套的数据，如 JSON 与 XML	8
 semi-structured data model	半结构化数据模型	同类数据项可有不同属性集	1
 sentiment analysis	情感分析	判定文本的正面、负面或中性倾向	11
 sequential file	顺序文件	按查找键顺序存放并用指针链接记录的文件	13
@@ -440,6 +451,7 @@ sophisticated users	熟练用户	用查询语言或分析工具交互	1
 source-driven architecture	源驱动体系结构	由数据源主动传送新数据的汇集方式	11
 space-filling curve	空间填充曲线	本章未涉及；按全书统一译法列出。	24
 sparse index	稀疏索引	只为部分搜索码值设索引项，仅可用于聚簇索引	14
+spatial data	空间数据	描述点、线、区域等几何对象的数据	8
 spatial index	空间索引	为二维及以上空间数据建立的索引	14
 spatial join	空间连接	按空间相交条件做的连接；四叉树实现比 R 树简单。	24
 specialization	特化	在实体集内按区分特征划分出子实体集	6
@@ -472,6 +484,7 @@ ternary relationship	三元联系	涉及三个实体集的联系	6
 tertiary storage / offline storage	第三级存储器／脱机存储器	层次结构中最低层，如磁带与光盘库。	12
 test set	测试集	用于检验模型预测效果的实例集合	11
 text mining	文本挖掘	把数据挖掘技术用于文本文档	11
+textual data	文本数据	以自然语言文本为主体的数据	8
 theta join	θ 连接	⋈_θ，带谓词 θ 的连接	2
 third normal form	第三范式	对每个非平凡函数依赖 α → β，α 是超码或 β 的每个属性都属于某个候选码	7
 three-tier architecture	三层体系结构	客户端—应用服务器—数据库	1
@@ -491,6 +504,7 @@ transitive closure	传递闭包	由关系反复复合得到的关系	5
 trigger	触发器	在指定事件发生时自动执行的动作	5
 tuple	元组	表中的一行	2
 two-tier architecture	两层体系结构	客户端应用直接调用数据库	1
+type inheritance	类型继承	子类型自动拥有父类型的属性与方法	8
 UML class diagram	UML 类图	用统一建模语言表示的类与关联	6
 union	并	∪，需相容关系	2
 unique	唯一	声明所列属性构成超码	4
@@ -514,3 +528,4 @@ window function	窗口函数	在一组相关行（窗口）上求值的函数	5
 with check option	检查选项	置于视图定义末尾，拒绝不满足 where 条件的插入或更新	4
 with clause	with 子句	为当前查询定义临时关系的子句，由 SQL:1999 引入。	3
 write amplification	写放大	插入一个条目所写入的总字节数除以条目大小。	24
+XML	XML	可扩展标记语言，用标签描述层次结构	8

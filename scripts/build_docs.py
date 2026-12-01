@@ -33,9 +33,10 @@ IMAGES_OUT = DOCS / "images"
 VOLUMES = [
     {"no": "第一卷", "zh": "关系模型与 SQL", "en": "Relational Model and SQL"},
     {"no": "第二卷", "zh": "数据库设计", "en": "Database Design"},
-    {"no": "第三卷", "zh": "数据分析", "en": "Data Analytics"},
-    {"no": "第四卷", "zh": "存储与索引", "en": "Storage and Indexing"},
-    {"no": "第五卷", "zh": "高级专题", "en": "Advanced Topics"},
+    {"no": "第三卷", "zh": "应用与大数据", "en": "Applications and Big Data"},
+    {"no": "第四卷", "zh": "数据分析", "en": "Data Analytics"},
+    {"no": "第五卷", "zh": "存储与索引", "en": "Storage and Indexing"},
+    {"no": "第六卷", "zh": "高级专题", "en": "Advanced Topics"},
 ]
 
 CHAPTERS = [
@@ -46,11 +47,12 @@ CHAPTERS = [
     {"num": 5, "src": "c5.md", "vol": 0, "zh": "高级 SQL", "en": "Advanced SQL"},
     {"num": 6, "src": "c6.md", "vol": 1, "zh": "使用 E-R 模型的数据库设计", "en": "Database Design Using the E-R Model"},
     {"num": 7, "src": "c7.md", "vol": 1, "zh": "关系数据库设计", "en": "Relational Database Design"},
-    {"num": 11, "src": "c11.md", "vol": 2, "zh": "数据分析", "en": "Data Analytics"},
-    {"num": 12, "src": "c12.md", "vol": 3, "zh": "物理存储系统", "en": "Physical Storage Systems"},
-    {"num": 13, "src": "c13.md", "vol": 3, "zh": "数据存储结构", "en": "Data Storage Structures"},
-    {"num": 14, "src": "c14.md", "vol": 3, "zh": "索引", "en": "Indexing"},
-    {"num": 24, "src": "c24.md", "vol": 4, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
+    {"num": 8, "src": "c8.md", "vol": 2, "zh": "复杂数据类型", "en": "Complex Data Types"},
+    {"num": 11, "src": "c11.md", "vol": 3, "zh": "数据分析", "en": "Data Analytics"},
+    {"num": 12, "src": "c12.md", "vol": 4, "zh": "物理存储系统", "en": "Physical Storage Systems"},
+    {"num": 13, "src": "c13.md", "vol": 4, "zh": "数据存储结构", "en": "Data Storage Structures"},
+    {"num": 14, "src": "c14.md", "vol": 4, "zh": "索引", "en": "Indexing"},
+    {"num": 24, "src": "c24.md", "vol": 5, "zh": "高级索引技术", "en": "Advanced Indexing Techniques"},
 ]
 
 H_RE = re.compile(r'^(#{1,6})[ \t]+(.+?)[ \t]*#*[ \t]*$')

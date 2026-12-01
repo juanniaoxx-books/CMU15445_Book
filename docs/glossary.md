@@ -266,7 +266,27 @@ hide:
 | valid time | 有效时间 | 事实在现实世界中成立的时间区间 | 7 |
 | weak entity set | 弱实体集 | 没有足够属性构成主码、依赖标识性实体集的实体集 | 6 |
 
-<h2 id="g-vol-3">第三卷　数据分析</h2>
+<h2 id="g-vol-3">第三卷　应用与大数据</h2>
+
+| English | 中文 | 说明 | 章 |
+|---|---|---|---|
+| information retrieval | 信息检索 | 在非结构化文本中定位相关文档的技术 | 8 |
+| inverted index | 倒排索引 | 从词项映射到包含该词项的文档或位置 | 8 |
+| JSON | JSON | JavaScript 对象表示法，一种半结构化的文本格式 | 8 |
+| keyword query | 关键词查询 | 以若干词项表达检索需求 | 8 |
+| object identifier | 对象标识 | 对象的唯一标识，独立于其属性取值 | 8 |
+| object orientation | 面向对象 | 以对象、类与继承组织数据的设计方式 | 8 |
+| object-relational system | 对象关系系统 | 在关系数据库中加入对象特性的系统 | 8 |
+| path expression | 路径表达式 | 用路径定位嵌套数据中的字段 | 8 |
+| region query | 区域查询 | 找出与给定区域相交的空间对象 | 8 |
+| relevance ranking | 相关度排序 | 按文档与查询的相关程度排序结果 | 8 |
+| semi-structured data | 半结构化数据 | 模式灵活、结构可嵌套的数据，如 JSON 与 XML | 8 |
+| spatial data | 空间数据 | 描述点、线、区域等几何对象的数据 | 8 |
+| textual data | 文本数据 | 以自然语言文本为主体的数据 | 8 |
+| type inheritance | 类型继承 | 子类型自动拥有父类型的属性与方法 | 8 |
+| XML | XML | 可扩展标记语言，用标签描述层次结构 | 8 |
+
+<h2 id="g-vol-4">第四卷　数据分析</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
@@ -342,7 +362,7 @@ hide:
 | text mining | 文本挖掘 | 把数据挖掘技术用于文本文档 | 11 |
 | training set | 训练集 | 类别已知、用于学习模型的实例集合 | 11 |
 
-<h2 id="g-vol-4">第四卷　存储与索引</h2>
+<h2 id="g-vol-5">第五卷　存储与索引</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
@@ -509,7 +529,7 @@ hide:
 | volatile | 易失 | 断电或系统崩溃后内容即丢失的性质，如主存。 | 12 |
 | wear leveling | 磨损均衡 | 把擦除操作均匀分布到各物理块，以延长闪存寿命。 | 12 |
 
-<h2 id="g-vol-5">第五卷　高级专题</h2>
+<h2 id="g-vol-6">第六卷　高级专题</h2>
 
 | English | 中文 | 说明 | 章 |
 |---|---|---|---|
