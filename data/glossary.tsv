@@ -50,6 +50,7 @@ buffer pool	缓冲池	可用于存放磁盘块副本的内存区域	13
 buffer tree	缓冲树	每个内部结点带缓冲区、批量下推更新的树	14
 buffering	缓冲	把读出的块暂存于内存以服务后续请求的技术。	12
 bulk loading	批量装载	先排序再一次性建索引，避免逐项随机 I/O	14
+bulk synchronous processing	整体同步处理	按超步同步推进的图计算模型，即 BSP	10
 business intelligence (BI)	商业智能	与数据分析大体同义的宽泛说法	11
 business logic	业务逻辑	实现业务规则与计算的代码	9
 cache eviction	缓存淘汰	缓存满时按策略移除条目的过程	9
@@ -79,11 +80,13 @@ column store	列存储	使用列式存储的数据库	13
 column-family store	列族存储	按列族组织稀疏数据的存储	10
 column-oriented storage	列式存储	每个属性单独存放在一个文件中	11
 columnar storage	列式存储	列式存储的另一种称呼	13
+combiner	合并函数	在 map 端对中间结果做局部归约的函数	10
 commit	提交	使事务的更新在数据库中永久化	4
 common gateway interface	公共网关接口	早期让 Web 服务器调用外部程序的接口，即 CGI	9
 compaction	合并	把多层、多棵树归并为一棵的过程；本章称 merge。	24
 compatible relation	相容关系	属性数目相同且对应属性类型相同的关系	2
 completeness constraint	完备性约束	规定高层实体是否必须属于某个低层实体集	6
+complex event processing	复杂事件处理	在事件流上匹配模式并触发动作的技术	10
 composite attribute	复合属性	可再分为若干子属性的属性	6
 composite key / composite search key	复合码 / 复合搜索码	由多个属性组成的搜索码，按字典序比较	14
 composition	复合	把关系运算组合成关系代数表达式	2
@@ -96,6 +99,7 @@ connection pool manager	连接池管理器	统一分配与回收数据库连接�
 consistency	一致性	事务保持数据库约束	1
 constraint	约束	对数据库状态施加的限制，违反约束的更新会被拒绝。	3
 containment relationship	包含关系	高层实体集包含低层实体集的关系	6
+continuous query	连续查询	持续运行、对新到数据不断求值的查询	10
 cookie	Cookie	服务器存放在浏览器中的小段状态数据	9
 correlated subquery	相关子查询	使用外层查询相关名（如 exists 中的 S.course id）的子查询。	3
 correlation name	相关名	给关系起的替代名（如 T、S），亦称表别名、相关变量或元组变量。	3
@@ -123,9 +127,11 @@ data manipulation language (DML)	数据操纵语言	查询、插入、删除和�
 data mining	数据挖掘	知识发现与大规模高效实现	1
 data model	数据模型	描述数据、关系、语义与约束的概念工具	1
 data redundancy	数据冗余	同一信息在多地重复	1
+data sink	数据汇	流处理中接收输出的终点	10
 data type	数据类型	char、varchar、int、numeric 等属性取值类型。	3
 data warehouse	数据仓库	单一站点上按统一模式汇集多个来源数据的仓储	11
 data warehousing	数据仓库技术	构建与维护数据仓库的技术与过程	11
+data-at-rest	静态数据	已持久存储、不再变化的数据	10
 data-definition language (DDL)	数据定义语言	指定模式与数据属性	1
 data-definition language, DDL	数据定义语言		1
 data-manipulation language (DML)	数据操纵语言	表达查询与更新	1
@@ -147,6 +153,7 @@ deep learning	深度学习	构建并训练多层神经网络的机器学习技�
 degree	度	关系的度，即属性数目，与元数同义	2
 deletion entry	删除条目	插入 LSM 树以标记某索引条目被删除的条目。	24
 deletion entry / update entry	删除项 / 更新项	LSM 树中表示删除或更新的特殊索引项	14
+denial-of-service attack	拒绝服务攻击	用大量请求耗尽服务资源的攻击	10
 dense index	稠密索引	为文件中每个搜索码值都设一个索引项	14
 dependency preservation	依赖保持	所有函数依赖都能在分解后的某个模式上检查	7
 derived attribute	派生属性	取值由其他属性计算得到的属性	6
@@ -161,6 +168,7 @@ dimension table	维表	供事实表外码引用、描述维取值的表	11
 directed acyclic graph	有向无环图	流处理中描述算子与数据流向的图	10
 directory	目录	其他文献对桶地址表的称法；其规模由全局深度（global depth，本章的 i）决定。	24
 dirty bit	脏位	标记块自上次写回后是否被修改	13
+discretized stream	离散化流	把流按小批次切分后当作 RDD 序列处理	10
 discriminator	分辨符	弱实体集用以区分同一标识实体下各实体的属性	6
 disjoint specialization	不相交特化	一个实体至多属于一个子实体集	6
 disk arm	磁盘臂	承载所有读写头并使其一起移动的组件。	12
@@ -231,6 +239,7 @@ grant	授予	把权限赋予用户或角色	4
 graph database	图数据库	以顶点与边为核心数据模型的数据库	10
 graph store	图存储	以顶点与边组织数据的存储	10
 group by	分组	按指定属性把元组划入若干分组的子句。	3
+grouping key	分组键	reduce 阶段按此键把中间结果分组	10
 grouping sets	grouping sets	SQL 中显式列出所需分组的构造	11
 Hadoop Distributed File System	Hadoop 分布式文件系统	Hadoop 的分布式存储层，以块为单位多副本存放数据	10
 hash function	散列函数	从搜索码值集合到桶地址集合的函数	14
@@ -240,6 +249,7 @@ heap file	堆文件	记录可放在文件中任何有空间位置的存储方式
 hierarchical clustering	层次聚类	在不同层次上把相关条目归并的聚类	11
 hierarchy	层次	同一属性不同细节层次的等级组织	11
 HOLAP	混合 OLAP	内存与关系数据库混合存放的 OLAP	11
+hopping window	跳跃窗口	长度固定、按步长滑动且可重叠的窗口	10
 hot swapping	热插拔	在不断电的情况下更换故障磁盘。	12
 householding	按户归并	把同一住户的记录合并，使每户只寄一份邮件	11
 hybrid row/column store	混合行/列存储	同时提供行式与列式存储的数据库	13
@@ -283,10 +293,13 @@ key-value store	键值存储	按键取值的一类 NoSQL 存储	10
 keyword query	关键词查询	以若干词项表达检索需求	8
 knowledge discovery in databases (KDD)	数据库知识发现	数据挖掘所属的更大过程	11
 knowledge graph	知识图谱	表示实体及其关系的图	11
+lambda architecture	λ 架构	批处理层与流处理层并用的架构	10
+lambda expression	lambda 表达式	可作为值传递的匿名函数	10
 large object	大对象	存放照片、图像、视频等大数据项的类型	4
 late materialization	延迟物化	推迟重建元组直到确实需要其值	13
 latent failure / bit rot	潜在故障／位衰减	先前写入成功的扇区后来变为不可读。	12
 lattice	格	多重继承形成的偏序结构	6
+lazy evaluation	惰性求值	仅在结果被需要时才执行计算	10
 leaf node	叶结点	存放索引项（或记录）的最底层结点	14
 left outer join	左外连接	只保留左侧关系中的不匹配元组	4
 level	层	LSM 树中树所在的层级，对应 L0…Lk 的下标 k。	24
@@ -309,8 +322,10 @@ magnetic disk	磁盘	数据长期在线存储的主要介质，亦称硬盘驱�
 main-memory database	主存数据库	全部数据驻留内存并据此优化的数据库	13
 man-in-the-middle attack	中间人攻击	攻击者截获并可能篡改双方通信	9
 map function	map 函数	把输入记录转换为若干键值对的函数	10
+map task	map 任务	处理一个输入分片的 map 阶段任务	10
 mapping cardinality	映射基数	一个实体能与多少实体通过联系集相关联	6
 MapReduce	MapReduce	以 map 与 reduce 两阶段处理大规模数据的编程模型	10
+master node	主节点	调度任务、跟踪作业状态的节点	10
 materialized view	物化视图	结果被实际存储的视图。	3
 maximum margin line	最大间隔线	到两类最近点距离最大的分割线	11
 mean time to failure, MTTF	平均无故障时间		12
@@ -410,8 +425,11 @@ privilege	权限	具体的读、插、改、删等许可	4
 Progressive Web App	渐进式 Web 应用	具备离线与类原生体验的 Web 应用，即 PWA	9
 projection	投影	Π，保留指定属性并去除重复	2
 property graph	属性图	顶点与边都可带属性的图模型	10
+pseudocode	伪代码	描述算法逻辑、不针对具体语言的写法	10
+pub-sub system	发布-订阅系统	生产者发布主题、消费者订阅主题的消息系统	10
 public key	公钥	非对称加密中公开的密钥	9
 publish-subscribe	发布-订阅	生产者发布消息、多个消费者订阅的消息分发方式	10
+punctuation	标点	标记流中一段时间内不再有数据到来的信号	10
 quadratic split	二次分裂	R 树结点分裂启发式，耗时与条目数的平方成正比。	24
 quadtree	四叉树	每个结点把二维空间分为四个象限	14
 quaternary relationship set	四元联系集	涉及四个实体集的联系集	6
@@ -432,6 +450,8 @@ recovery manager	恢复管理器	检测故障并恢复数据库	1
 recursive view	递归视图	在定义中引用自身的视图	5
 redistribution	重新分配	在结点与兄弟之间搬移项以避免分裂或合并	14
 reduce function	reduce 函数	对同一键的一组值做归约的函数	10
+reduce key	reduce 键	map 输出中用于分组的键	10
+reduce task	reduce 任务	处理一组键的 reduce 阶段任务	10
 redundancy	冗余	模式或图中重复表达的信息	6
 redundant arrays of independent disks, RAID	独立磁盘冗余阵列		12
 referenced relation	被引用关系	被外码引用的关系 r₂	2
@@ -453,6 +473,7 @@ relevance ranking	相关度排序	按文档与查询的相关程度排序结果	
 rename	更名	ρ，为关系或属性命名	2
 reordering of writes	写重排	实际写盘顺序与逻辑写顺序不同	13
 reorganization	重组	重建文件或索引以恢复顺序性与空间利用率	14
+repartition	重新分区	改变数据在分区之间分布的操作	10
 repetition of information	信息重复	同一事实在多个元组中重复出现，导致更新异常	7
 replacement strategy	替换策略	决定淘汰哪个块的规则	13
 replication	副本	在多个节点保存数据副本以提高可用性与读吞吐	10
@@ -500,6 +521,7 @@ servlet	Servlet	Java 中处理 HTTP 请求的服务端组件	9
 servlet container	Servlet 容器	运行 Servlet、管理其生命周期的服务器组件	9
 session	会话	同一用户多次请求之间保持的状态	9
 session identifier	会话标识符	Cookie 中标识一次会话的值	9
+session window	会话窗口	按活动间隙切分的窗口	10
 set difference	差	−，需相容关系	2
 set intersection	交	∩，需相容关系	2
 set null	置空	约束被违反时把引用字段置为空值	4
@@ -508,11 +530,13 @@ shadowing	影子	镜像的另一种叫法。	12
 sharding	分片	按键范围或散列把数据划分到多个节点	10
 shared lock	共享锁	允许多个进程同时持有的读锁	13
 shuffle	洗牌	按 key 把 map 输出分发到各 reducer 的过程	10
+shuffle step	洗牌步骤	按 reduce 键把 map 输出分发到各 reducer 的过程	10
 simple object access protocol	简单对象访问协议	基于 XML 的远程调用协议，即 SOAP	9
 single inheritance	单继承	一个子类只有一个父类	6
 single sign-on	单点登录	一次认证后访问多个应用	9
 skew	偏斜	记录在各桶间分布不均	14
 slicing	切片	固定某些维的取值以查看数据立方体的一部分	11
+sliding window	滑动窗口	以事件为触发、覆盖最近一段数据的窗口	10
 slotted page	分槽页	用页头槽项间接定位块内变长记录的结构	13
 snowflake schema	雪花模式	维表自身还引用其他维表的模式	11
 solid-state disk (SSD)	固态盘	内部使用 NAND 闪存、对外提供面向块接口的存储设备。	12
@@ -533,6 +557,7 @@ star schema	星形模式	一个事实表加多个维表构成的模式	11
 statement-level trigger	语句级触发器	对每条触发语句执行一次	5
 static hashing	静态散列	桶数在索引创建时固定	14
 stepped-merge index	阶梯合并索引	每层允许多棵树、满 b 棵再合并的 LSM 变体	14
+storage adapter	存储适配器	把作业连接到具体存储系统的组件	10
 storage class memory	存储级内存	可按字节或字直接访问的非易失内存，如 3D-XPoint。	12
 storage manager	存储管理器	底层数据与应用程序/查询之间的接口	1
 storage media	存储介质	承载数据的物理介质，按速度、单位数据成本与可靠性分类。	12
@@ -546,6 +571,7 @@ subquery	子查询	嵌套在另一个查询内部的 select-from-where 表达式
 subschema	子模式	视图层的模式	1
 superclass	超类	泛化得到的上层实体集	6
 superkey	超码	能唯一标识元组的属性集	2
+superstep	超步	整体同步处理中一次迭代的全部计算	10
 support	支持度	总体中同时满足前件与后件的比例	11
 support vector machine (SVM)	支持向量机	选择最大间隔线的分类器	11
 symmetric-key encryption	对称密钥加密	加密与解密使用同一密钥	9
@@ -567,6 +593,7 @@ three-valued logic	三值逻辑	真值取 true、false、unknown 的逻辑体系
 time interval	时间区间	由起止时间及其开闭性确定的时段	14
 time slot	时间段	一节课的开始时间、结束时间与星期	6
 tombstone	墓碑标记	标记删除的条目，对应本章的删除条目（deletion entry）。	24
+topic	主题	发布-订阅系统中消息的分类通道	10
 toss-immediate	立即丢弃	块用完最后一次即释放其缓冲区空间	13
 total participation	全部参与	实体集中的每个实体都参与该联系集	6
 track	磁道	盘片表面逻辑划分出的同心圆。	12
@@ -577,6 +604,7 @@ transfer rate	传输速率	数据从磁盘检索或存入磁盘的速率。	12
 transition table	迁移表	触发器内引用受影响元组的临时表	5
 transitive closure	传递闭包	由关系反复复合得到的关系	5
 trigger	触发器	在指定事件发生时自动执行的动作	5
+tumbling window	滚动窗口	长度固定且不重叠的时间窗口	10
 tuple	元组	表中的一行	2
 two-factor authentication	双因素认证	结合口令与另一种凭证的认证	9
 two-layer architecture	两层体系结构	界面层直接访问数据层的结构	9
@@ -607,5 +635,6 @@ window	窗口	流处理中对最近一段时间或若干条记录的划分	10
 window function	窗口函数	在一组相关行（窗口）上求值的函数	5
 with check option	检查选项	置于视图定义末尾，拒绝不满足 where 条件的插入或更新	4
 with clause	with 子句	为当前查询定义临时关系的子句，由 SQL:1999 引入。	3
+word count	词频统计	统计每个词出现次数的经典 MapReduce 示例	10
 write amplification	写放大	插入一个条目所写入的总字节数除以条目大小。	24
 XML	XML	可扩展标记语言，用标签描述层次结构	8
