@@ -60,10 +60,13 @@ def figure_rect(page, cap_block):
         for r in page.get_image_rects(img[0]):
             if r.y1 <= cap_y + 2 and r.y0 >= boundary - 24:
                 rects.append(r)
+    header_zone = page.rect.y0 + 50
     for b in blocks:
         if b[6] != 0:
             continue
         r = pymupdf.Rect(b[:4])
+        if r.y0 < header_zone:
+            continue  # 跳过页眉区域，避免把章名页眉裁进插图
         if r.y1 <= cap_y - 1 and r.y0 >= boundary - 4 and b[4].strip() and not b[4].lstrip().startswith("Figure"):
             rects.append(r)
 
