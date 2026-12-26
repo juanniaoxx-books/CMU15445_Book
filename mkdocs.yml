@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -76,35 +77,177 @@ nav:
       - 第 2 章　关系模型简介: chapters/ch02.md
       - 第 3 章　SQL 简介: chapters/ch03.md
       - 第 4 章　中级 SQL: chapters/ch04.md
-      - 第 5 章　高级 SQL: chapters/ch05.md
+      - 第 5 章　高级 SQL:
+          - "章首与导读": chapters/ch05/index.md
+          - "5.1 从编程语言访问 SQL": chapters/ch05/51-从编程语言访问-sql.md
+          - "5.2 函数与过程": chapters/ch05/52-函数与过程.md
+          - "5.3 触发器": chapters/ch05/53-触发器.md
+          - "5.4 递归查询": chapters/ch05/54-递归查询.md
+          - "5.5 高级聚集特性": chapters/ch05/55-高级聚集特性.md
+          - "5.6 小结": chapters/ch05/56-小结.md
   - 第二卷　数据库设计:
-      - 第 6 章　使用 E-R 模型的数据库设计: chapters/ch06.md
-      - 第 7 章　关系数据库设计: chapters/ch07.md
+      - 第 6 章　使用 E-R 模型的数据库设计:
+          - "章首与导读": chapters/ch06/index.md
+          - "6.1 设计过程概述": chapters/ch06/61-设计过程概述.md
+          - "6.2 实体-联系模型": chapters/ch06/62-实体-联系模型.md
+          - "6.3 复杂属性": chapters/ch06/63-复杂属性.md
+          - "6.4 映射基数": chapters/ch06/64-映射基数.md
+          - "6.5 主码": chapters/ch06/65-主码.md
+          - "6.6 去除实体集中的冗余属性": chapters/ch06/66-去除实体集中的冗余属性.md
+          - "6.7 把 E-R 图归约为关系模式": chapters/ch06/67-把-e-r-图归约为关系模式.md
+          - "6.8 扩展的 E-R 特性": chapters/ch06/68-扩展的-e-r-特性.md
+          - "6.9 E-R 设计中的问题": chapters/ch06/69-e-r-设计中的问题.md
+          - "6.10 数据建模的其他记号": chapters/ch06/610-数据建模的其他记号.md
+          - "6.11 数据库设计的其他方面": chapters/ch06/611-数据库设计的其他方面.md
+          - "6.12 小结": chapters/ch06/612-小结.md
+      - 第 7 章　关系数据库设计:
+          - "章首与导读": chapters/ch07/index.md
+          - "7.1 好的关系设计的特征": chapters/ch07/71-好的关系设计的特征.md
+          - "7.2 用函数依赖进行分解": chapters/ch07/72-用函数依赖进行分解.md
+          - "7.3 范式": chapters/ch07/73-范式.md
+          - "7.4 函数依赖理论": chapters/ch07/74-函数依赖理论.md
+          - "7.5 用函数依赖进行分解的算法": chapters/ch07/75-用函数依赖进行分解的算法.md
+          - "7.6 用多值依赖进行分解": chapters/ch07/76-用多值依赖进行分解.md
+          - "7.7 更多范式": chapters/ch07/77-更多范式.md
+          - "7.8 原子域与第一范式": chapters/ch07/78-原子域与第一范式.md
+          - "7.9 数据库设计过程": chapters/ch07/79-数据库设计过程.md
+          - "7.10 时态数据建模": chapters/ch07/710-时态数据建模.md
+          - "7.11 小结": chapters/ch07/711-小结.md
   - 第三卷　应用与大数据:
       - 第 8 章　复杂数据类型: chapters/ch08.md
-      - 第 9 章　应用开发: chapters/ch09.md
-      - 第 10 章　大数据: chapters/ch10.md
+      - 第 9 章　应用开发:
+          - "章首与导读": chapters/ch09/index.md
+          - "9.1 应用程序与用户界面": chapters/ch09/91-应用程序与用户界面.md
+          - "9.2 Web 基础": chapters/ch09/92-web-基础.md
+          - "9.3 Servlet": chapters/ch09/93-servlet.md
+          - "9.4 其他服务器端框架": chapters/ch09/94-其他服务器端框架.md
+          - "9.5 客户端代码与 Web 服务": chapters/ch09/95-客户端代码与-web-服务.md
+          - "9.6 应用体系结构": chapters/ch09/96-应用体系结构.md
+          - "9.7 应用性能": chapters/ch09/97-应用性能.md
+          - "9.8 应用安全": chapters/ch09/98-应用安全.md
+          - "9.9 加密及其应用": chapters/ch09/99-加密及其应用.md
+          - "9.10 小结": chapters/ch09/910-小结.md
+      - 第 10 章　大数据:
+          - "章首与导读": chapters/ch10/index.md
+          - "10.1 动机": chapters/ch10/101-动机.md
+          - "10.2 大数据存储系统": chapters/ch10/102-大数据存储系统.md
+          - "10.3 MapReduce 范式": chapters/ch10/103-mapreduce-范式.md
+          - "10.4 超越 MapReduce：代数运算": chapters/ch10/104-超越-mapreduce代数运算.md
+          - "10.5 流数据": chapters/ch10/105-流数据.md
+          - "10.6 图数据库": chapters/ch10/106-图数据库.md
+          - "10.7 小结": chapters/ch10/107-小结.md
   - 第四卷　数据分析:
       - 第 11 章　数据分析: chapters/ch11.md
   - 第五卷　存储与索引:
       - 第 12 章　物理存储系统: chapters/ch12.md
       - 第 13 章　数据存储结构: chapters/ch13.md
-      - 第 14 章　索引: chapters/ch14.md
+      - 第 14 章　索引:
+          - "章首与导读": chapters/ch14/index.md
+          - "14.1 基本概念": chapters/ch14/141-基本概念.md
+          - "14.2 有序索引": chapters/ch14/142-有序索引.md
+          - "14.3 B+ 树索引文件": chapters/ch14/143-b-树索引文件.md
+          - "14.4 B+ 树的扩展": chapters/ch14/144-b-树的扩展.md
+          - "14.5 散列索引": chapters/ch14/145-散列索引.md
+          - "14.6 多键访问": chapters/ch14/146-多键访问.md
+          - "14.7 索引的创建": chapters/ch14/147-索引的创建.md
+          - "14.8 写优化的索引结构": chapters/ch14/148-写优化的索引结构.md
+          - "14.9 位图索引": chapters/ch14/149-位图索引.md
+          - "14.10 空间数据与时态数据的索引": chapters/ch14/1410-空间数据与时态数据的索引.md
+          - "14.11 小结": chapters/ch14/1411-小结.md
   - 第六卷　查询处理:
-      - 第 15 章　查询处理: chapters/ch15.md
-      - 第 16 章　查询优化: chapters/ch16.md
+      - 第 15 章　查询处理:
+          - "章首与导读": chapters/ch15/index.md
+          - "15.1 概述": chapters/ch15/151-概述.md
+          - "15.2 查询代价的度量": chapters/ch15/152-查询代价的度量.md
+          - "15.3 选择运算": chapters/ch15/153-选择运算.md
+          - "15.4 排序": chapters/ch15/154-排序.md
+          - "15.5 连接运算": chapters/ch15/155-连接运算.md
+          - "15.6 其他运算": chapters/ch15/156-其他运算.md
+          - "15.7 表达式的求值": chapters/ch15/157-表达式的求值.md
+          - "15.8 主存中的查询处理": chapters/ch15/158-主存中的查询处理.md
+          - "15.9 小结": chapters/ch15/159-小结.md
+      - 第 16 章　查询优化:
+          - "章首与导读": chapters/ch16/index.md
+          - "16.1 概述": chapters/ch16/161-概述.md
+          - "16.2 关系表达式的变换": chapters/ch16/162-关系表达式的变换.md
+          - "16.3 表达式结果的统计估计": chapters/ch16/163-表达式结果的统计估计.md
+          - "16.4 求值计划的选择": chapters/ch16/164-求值计划的选择.md
+          - "16.5 物化视图": chapters/ch16/165-物化视图.md
+          - "16.6 查询优化的高级话题": chapters/ch16/166-查询优化的高级话题.md
+          - "16.7 小结": chapters/ch16/167-小结.md
   - 第七卷　事务管理:
       - 第 17 章　事务: chapters/ch17.md
-      - 第 18 章　并发控制: chapters/ch18.md
-      - 第 19 章　恢复系统: chapters/ch19.md
+      - 第 18 章　并发控制:
+          - "章首与导读": chapters/ch18/index.md
+          - "18.1 基于封锁的协议": chapters/ch18/181-基于封锁的协议.md
+          - "18.2 死锁处理": chapters/ch18/182-死锁处理.md
+          - "18.3 多粒度": chapters/ch18/183-多粒度.md
+          - "18.4 插入操作、删除操作与谓词读": chapters/ch18/184-插入操作删除操作与谓词读.md
+          - "18.5 基于时间戳的协议": chapters/ch18/185-基于时间戳的协议.md
+          - "18.6 基于验证的协议": chapters/ch18/186-基于验证的协议.md
+          - "18.7 多版本方案": chapters/ch18/187-多版本方案.md
+          - "18.8 快照隔离": chapters/ch18/188-快照隔离.md
+          - "18.9 实践中的弱一致性级别": chapters/ch18/189-实践中的弱一致性级别.md
+          - "18.10 并发控制的高级话题": chapters/ch18/1810-并发控制的高级话题.md
+          - "18.11 小结": chapters/ch18/1811-小结.md
+      - 第 19 章　恢复系统:
+          - "章首与导读": chapters/ch19/index.md
+          - "19.1 故障分类": chapters/ch19/191-故障分类.md
+          - "19.2 存储": chapters/ch19/192-存储.md
+          - "19.3 恢复与原子性": chapters/ch19/193-恢复与原子性.md
+          - "19.4 恢复算法": chapters/ch19/194-恢复算法.md
+          - "19.5 缓冲区管理": chapters/ch19/195-缓冲区管理.md
+          - "19.6 非易失存储丢失时的故障": chapters/ch19/196-非易失存储丢失时的故障.md
+          - "19.7 用远程备份实现高可用": chapters/ch19/197-用远程备份实现高可用.md
+          - "19.8 早期锁释放与逻辑撤销操作": chapters/ch19/198-早期锁释放与逻辑撤销操作.md
+          - "19.9 ARIES": chapters/ch19/199-aries.md
+          - "19.10 主存数据库中的恢复": chapters/ch19/1910-主存数据库中的恢复.md
+          - "19.11 小结": chapters/ch19/1911-小结.md
   - 第八卷　并行与分布式:
-      - 第 20 章　数据库系统体系结构: chapters/ch20.md
+      - 第 20 章　数据库系统体系结构:
+          - "章首与导读": chapters/ch20/index.md
+          - "20.1 概述": chapters/ch20/201-概述.md
+          - "20.2 集中式数据库系统": chapters/ch20/202-集中式数据库系统.md
+          - "20.3 服务器系统体系结构": chapters/ch20/203-服务器系统体系结构.md
+          - "20.4 并行系统": chapters/ch20/204-并行系统.md
+          - "20.5 分布式系统": chapters/ch20/205-分布式系统.md
+          - "20.6 并行与分布式系统中的事务处理": chapters/ch20/206-并行与分布式系统中的事务处理.md
+          - "20.7 基于云的服务": chapters/ch20/207-基于云的服务.md
+          - "20.8 小结": chapters/ch20/208-小结.md
       - 第 21 章　并行与分布式存储: chapters/ch21.md
-      - 第 22 章　并行与分布式查询处理: chapters/ch22.md
-      - 第 23 章　并行与分布式事务处理: chapters/ch23.md
+      - 第 22 章　并行与分布式查询处理:
+          - "章首与导读": chapters/ch22/index.md
+          - "22.1 概述": chapters/ch22/221-概述.md
+          - "22.2 并行排序": chapters/ch22/222-并行排序.md
+          - "22.3 并行连接": chapters/ch22/223-并行连接.md
+          - "22.4 其他运算": chapters/ch22/224-其他运算.md
+          - "22.5 查询计划的并行求值": chapters/ch22/225-查询计划的并行求值.md
+          - "22.6 共享内存体系结构上的查询处理": chapters/ch22/226-共享内存体系结构上的查询处理.md
+          - "22.7 并行执行的查询优化": chapters/ch22/227-并行执行的查询优化.md
+          - "22.8 流数据的并行处理": chapters/ch22/228-流数据的并行处理.md
+          - "22.9 分布式查询处理": chapters/ch22/229-分布式查询处理.md
+          - "22.10 小结": chapters/ch22/2210-小结.md
+      - 第 23 章　并行与分布式事务处理:
+          - "章首与导读": chapters/ch23/index.md
+          - "23.1 分布式事务": chapters/ch23/231-分布式事务.md
+          - "23.2 提交协议": chapters/ch23/232-提交协议.md
+          - "23.3 分布式数据库中的并发控制": chapters/ch23/233-分布式数据库中的并发控制.md
+          - "23.4 副本": chapters/ch23/234-副本.md
+          - "23.5 扩展的并发控制协议": chapters/ch23/235-扩展的并发控制协议.md
+          - "23.6 弱一致性下的副本": chapters/ch23/236-弱一致性下的副本.md
+          - "23.7 协调器选举": chapters/ch23/237-协调器选举.md
+          - "23.8 分布式系统中的共识": chapters/ch23/238-分布式系统中的共识.md
+          - "23.9 小结": chapters/ch23/239-小结.md
   - 第九卷　高级专题:
       - 第 24 章　高级索引技术: chapters/ch24.md
-      - 第 25 章　高级应用开发: chapters/ch25.md
+      - 第 25 章　高级应用开发:
+          - "章首与导读": chapters/ch25/index.md
+          - "25.1 性能调优": chapters/ch25/251-性能调优.md
+          - "25.2 性能基准测试": chapters/ch25/252-性能基准测试.md
+          - "25.3 应用开发中的其他问题": chapters/ch25/253-应用开发中的其他问题.md
+          - "25.4 标准化": chapters/ch25/254-标准化.md
+          - "25.5 分布式目录系统": chapters/ch25/255-分布式目录系统.md
+          - "25.6 小结": chapters/ch25/256-小结.md
       - 第 26 章　区块链数据库: chapters/ch26.md
   - 附录:
       - 术语表: glossary.md
@@ -153,3 +296,4 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
